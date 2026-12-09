@@ -1,0 +1,2255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HARSH CHAUHAN | Official Billing &amp; Service Portal</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+              950: '#172554',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .page-fade {
+      animation: pageFadeIn 0.25s ease-out;
+    }
+    @keyframes pageFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-slide {
+      transition: opacity 0.6s ease-in-out, transform 0.6s ease-in-out;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen antialiased selection:bg-brand-600 selection:text-white">
+
+  <!-- Top Contact & Service Area Strip -->
+  <div class="bg-brand-950 text-white text-xs py-2.5 px-4 border-b border-brand-900">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4">
+        <a href="tel:+919050446640" class="inline-flex items-center gap-1.5 hover:text-brand-200 transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-brand-300"></i>
+          <span>+91 90504 46640</span>
+        </a>
+        <span class="hidden sm:inline text-brand-800">|</span>
+        <a href="mailto:support@kanhaandsons.com" class="inline-flex items-center gap-1.5 hover:text-brand-200 transition">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-brand-300"></i>
+          <span>support@kanhaandsons.com</span>
+        </a>
+      </div>
+      <div class="text-brand-200 text-center sm:text-right font-medium">
+        Free delivery in North Carolina, South Carolina, Florida, Indiana, Ohio &amp; Kentucky
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#/home" data-route="home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-brand-900 flex items-center justify-center text-white font-extrabold text-lg shadow-md group-hover:scale-105 transition-transform">
+            HC
+          </div>
+          <div>
+            <span class="block text-lg md:text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-brand-700 transition">
+              HARSH CHAUHAN
+            </span>
+            <span class="block text-[11px] font-medium text-slate-500 tracking-wider uppercase">
+              Billing &amp; Service Portal
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Menu (Exact Required Items) -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-1.5" aria-label="Main Navigation">
+          <a href="#/home" data-route="home" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">Home</a>
+          <a href="#/bills" data-route="bills" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">Bills</a>
+          <a href="#/pay-bill" data-route="pay-bill" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">Pay Bill</a>
+          <a href="#/blog" data-route="blog" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">Blog</a>
+          <a href="#/shop" data-route="shop" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">Shop</a>
+          <a href="#/account" data-route="account" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">Account</a>
+          <a href="#/cart" data-route="cart" class="nav-link relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-brand-600 hover:bg-brand-50 transition">
+            <span>Cart</span>
+            <span id="desktop-cart-badge" class="inline-flex items-center justify-center px-1.5 py-0.5 text-xs font-bold leading-none text-brand-700 bg-brand-100 rounded-full">0</span>
+          </a>
+          <a href="#/contact" data-route="contact" class="ml-2 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-600 hover:bg-brand-700 shadow-sm hover:shadow transition">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+            <span>Contact</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button & Cart Shortcut -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <a href="#/cart" data-route="cart" class="relative p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition" aria-label="Cart">
+            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+            <span id="mobile-cart-badge" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center w-5 h-5 text-[11px] font-bold text-white bg-brand-600 rounded-full">0</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500" aria-label="Open Navigation Menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu-drawer" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1 shadow-xl">
+      <a href="#/home" data-route="home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Home</a>
+      <a href="#/bills" data-route="bills" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Bills</a>
+      <a href="#/pay-bill" data-route="pay-bill" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Pay Bill</a>
+      <a href="#/blog" data-route="blog" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Blog</a>
+      <a href="#/shop" data-route="shop" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Shop</a>
+      <a href="#/account" data-route="account" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">Account</a>
+      <a href="#/cart" data-route="cart" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-700">
+        <span>Cart</span>
+        <span class="px-2 py-0.5 text-xs font-bold bg-brand-100 text-brand-700 rounded-full">0</span>
+      </a>
+      <div class="pt-2">
+        <a href="#/contact" data-route="contact" class="mobile-nav-link flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl text-base font-semibold text-white bg-brand-600 hover:bg-brand-700 shadow">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          <span>Contact</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Main Dynamic Route Outlet -->
+  <main id="app-root" class="flex-grow"></main>
+
+  <!-- Modal Backdrop & Panel -->
+  <div id="modal-backdrop" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div id="modal-panel" class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8 transform transition-all"></div>
+  </div>
+
+  <!-- Footer Section (Exact Required Structure, Links & Contact Details) -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+
+        <!-- Column 1: Brand & Contact Details -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center text-white font-extrabold text-lg">
+              HC
+            </div>
+            <div>
+              <h2 class="text-xl font-extrabold text-white tracking-tight">HARSH CHAUHAN</h2>
+              <p class="text-xs text-slate-400">Official Billing &amp; Customer Portal</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+            Dedicated to clear statement management, online digital payments, and reliable customer service with free delivery across our six primary service states.
+          </p>
+          <ul class="space-y-3 pt-2 text-sm">
+            <li class="flex items-start gap-3">
+              <i data-lucide="user" class="w-4 h-4 text-brand-400 shrink-0 mt-1"></i>
+              <span class="text-slate-200 font-medium">HARSH CHAUHAN</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-400 shrink-0 mt-1"></i>
+              <span class="text-slate-300 leading-relaxed">
+                H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India
+              </span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-400 shrink-0"></i>
+              <a href="tel:+919050446640" class="hover:text-white transition">+91 90504 46640</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-400 shrink-0"></i>
+              <a href="mailto:support@kanhaandsons.com" class="hover:text-white transition">support@kanhaandsons.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 2: Shop (Exact Required Links) -->
+        <div class="lg:col-span-3 space-y-4">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-white">Shop</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#/shop" data-route="shop" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Shop All</a></li>
+            <li><a href="#/cart" data-route="cart" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Cart</a></li>
+            <li><a href="#/account" data-route="account" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Account</a></li>
+            <li><a href="#/checkout" data-route="checkout" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Checkout</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Company & Policies (Exact Required Links) -->
+        <div class="lg:col-span-4 space-y-4">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-white">Company &amp; Policies</h3>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5 text-sm">
+            <li><a href="#/about" data-route="about" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>About Us</a></li>
+            <li><a href="#/contact" data-route="contact" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Contact Us</a></li>
+            <li><a href="#/how-it-works" data-route="how-it-works" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>How It Works</a></li>
+            <li><a href="#/privacy-policy" data-route="privacy-policy" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Privacy Policy</a></li>
+            <li><a href="#/terms" data-route="terms" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Terms &amp; Conditions</a></li>
+            <li><a href="#/disclaimer" data-route="disclaimer" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Disclaimer</a></li>
+            <li><a href="#/shipping-policy" data-route="shipping-policy" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>Shipping Policy</a></li>
+            <li><a href="#/return-policy" data-route="return-policy" class="footer-link hover:text-brand-400 transition flex items-center gap-2"><i data-lucide="chevron-right" class="w-3.5 h-3.5 text-slate-600"></i>30-Day Return Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year">2026</span> HARSH CHAUHAN. All rights reserved.</p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="#/privacy-policy" data-route="privacy-policy" class="hover:text-white transition">Privacy Policy</a>
+          <span>&bull;</span>
+          <a href="#/terms" data-route="terms" class="hover:text-white transition">Terms &amp; Conditions</a>
+          <span>&bull;</span>
+          <a href="#/shipping-policy" data-route="shipping-policy" class="hover:text-white transition">Shipping Policy</a>
+          <span>&bull;</span>
+          <a href="#/return-policy" data-route="return-policy" class="hover:text-white transition">30-Day Return Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Script -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ==========================================
+      // 1. STATE & DATA CONFIGURATION
+      // ==========================================
+      const STORAGE_KEYS = {
+        BILLS: 'hc_dynamic_bills_v1',
+        USER: 'hc_dynamic_user_v1',
+        PAYMENTS: 'hc_dynamic_payments_v1',
+        INQUIRIES: 'hc_dynamic_inquiries_v1'
+      };
+
+      const SERVICE_AREAS = [
+        { state: 'North Carolina', code: 'NC', note: 'Free delivery' },
+        { state: 'South Carolina', code: 'SC', note: 'Free delivery' },
+        { state: 'Florida', code: 'FL', note: 'Free delivery' },
+        { state: 'Indiana', code: 'IN', note: 'Free delivery' },
+        { state: 'Ohio', code: 'OH', note: 'Free delivery' },
+        { state: 'Kentucky', code: 'KY', note: 'Free delivery' }
+      ];
+
+      const DEFAULT_BILLS = [
+        {
+          id: 'HC-INV-2026-1041',
+          accountNumber: 'ACC-88412',
+          customerName: 'Rohan Sharma',
+          email: 'rohan.sharma@example.com',
+          billingPeriod: 'December 2026',
+          dueDate: '2026-12-28',
+          amount: 145.00,
+          status: 'Pending',
+          description: 'Monthly Account & Regional Dispatch Statement'
+        },
+        {
+          id: 'HC-INV-2026-1038',
+          accountNumber: 'ACC-88412',
+          customerName: 'Rohan Sharma',
+          email: 'rohan.sharma@example.com',
+          billingPeriod: 'November 2026',
+          dueDate: '2026-11-28',
+          amount: 145.00,
+          status: 'Paid',
+          paidDate: '2026-11-20',
+          transactionId: 'TXN-9940182',
+          description: 'Monthly Account & Regional Dispatch Statement'
+        },
+        {
+          id: 'HC-INV-2026-1029',
+          accountNumber: 'ACC-77219',
+          customerName: 'Michael Vance',
+          email: 'm.vance@example.com',
+          billingPeriod: 'December 2026',
+          dueDate: '2026-12-05',
+          amount: 280.50,
+          status: 'Overdue',
+          description: 'Priority Service & Delivery Statement (North Carolina)'
+        },
+        {
+          id: 'HC-INV-2026-1024',
+          accountNumber: 'ACC-65104',
+          customerName: 'Hannah Brooks',
+          email: 'hannah.brooks@example.com',
+          billingPeriod: 'December 2026',
+          dueDate: '2026-12-30',
+          amount: 95.00,
+          status: 'Pending',
+          description: 'Account Service Statement (Ohio)'
+        }
+      ];
+
+      const HERO_SLIDES = [
+        {
+          badge: 'OFFICIAL BILLING & STATEMENT PORTAL',
+          title: 'Track Every Statement & Settle Bills Online With Ease',
+          subtitle: 'Look up open or past statements in seconds, verify due dates, and complete online payments with instant digital receipts from HARSH CHAUHAN.',
+          primaryText: 'View Bills Directory',
+          primaryRoute: 'bills',
+          primaryIcon: 'file-text',
+          secondaryText: 'Pay Bill Online',
+          secondaryRoute: 'pay-bill',
+          bgClass: 'from-brand-950 via-blue-900 to-brand-800',
+          highlight: 'Instant Digital Receipts'
+        },
+        {
+          badge: 'FREE DELIVERY SERVICE AREAS',
+          title: 'Zero Additional Delivery Charge Across Six States',
+          subtitle: 'We deliver to customers in North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky without an additional delivery charge.',
+          primaryText: 'Shipping Policy',
+          primaryRoute: 'shipping-policy',
+          primaryIcon: 'truck',
+          secondaryText: 'Checkout Info',
+          secondaryRoute: 'checkout',
+          bgClass: 'from-blue-950 via-brand-900 to-blue-800',
+          highlight: '6 States • Free delivery'
+        },
+        {
+          badge: 'ACCOUNT & PAYMENT HISTORY',
+          title: 'Manage Your Account Profile & Settlement Records',
+          subtitle: 'Keep your preferred service state up to date, review recent online payment confirmations, and navigate all portal tools seamlessly.',
+          primaryText: 'Open Account',
+          primaryRoute: 'account',
+          primaryIcon: 'user-check',
+          secondaryText: 'How It Works',
+          secondaryRoute: 'how-it-works',
+          bgClass: 'from-brand-900 via-blue-800 to-brand-950',
+          highlight: 'Persistent Local State'
+        },
+        {
+          badge: 'DIRECT CUSTOMER SUPPORT',
+          title: 'Responsive Assistance From HARSH CHAUHAN',
+          subtitle: 'Call +91 90504 46640 or email support@kanhaandsons.com for statement guidance, policy details, and account assistance.',
+          primaryText: 'Contact Us',
+          primaryRoute: 'contact',
+          primaryIcon: 'headphones',
+          secondaryText: '30-Day Return Policy',
+          secondaryRoute: 'return-policy',
+          bgClass: 'from-blue-900 via-brand-950 to-blue-800',
+          highlight: 'Direct Support Desk'
+        }
+      ];
+
+      const FAQ_ITEMS = [
+        {
+          id: 'faq-1',
+          category: 'Billing & Payments',
+          question: 'How can I check my bill status and pay a statement online?',
+          answer: 'Visit the Bills page to search by Bill ID, Account Number, or customer name. Click "Pay Now" on any Pending or Overdue bill—or open Pay Bill directly—to complete payment online and view a printable receipt.'
+        },
+        {
+          id: 'faq-2',
+          category: 'Service Areas',
+          question: 'Which states qualify for delivery without an additional delivery charge?',
+          answer: 'We deliver to customers in North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky without an additional delivery charge (Free delivery).'
+        },
+        {
+          id: 'faq-3',
+          category: 'Shop & Cart',
+          question: 'Why are Shop and Cart showing no product items?',
+          answer: 'This portal does not list retail products. Shop All, Cart, Account, and Checkout remain dedicated dynamic views without any product catalog items.'
+        },
+        {
+          id: 'faq-4',
+          category: 'Policies & Returns',
+          question: 'How does the 30-Day Return Policy work?',
+          answer: 'Customers have 30 days from delivery or statement settlement to request a return or billing review by contacting support@kanhaandsons.com or calling +91 90504 46640.'
+        },
+        {
+          id: 'faq-5',
+          category: 'Contact & Office',
+          question: 'Where is HARSH CHAUHAN located and how do I reach support?',
+          answer: 'Our address is H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India. You can call +91 90504 46640 or email support@kanhaandsons.com.'
+        }
+      ];
+
+      const BLOG_POSTS = [
+        {
+          id: 'digital-billing-clarity',
+          title: 'Keeping Track of Monthly Statements & Digital Receipts',
+          category: 'Billing',
+          date: 'December 5, 2026',
+          readTime: '4 min read',
+          author: 'HARSH CHAUHAN',
+          excerpt: 'How to search statements, filter by status, pay online, and retain clear transaction records.',
+          content: `
+            <p class="mb-4">Staying organized with recurring statements starts with clear visibility. Inside the <strong>HARSH CHAUHAN</strong> portal, you can search bills by ID or account number, filter by <strong>Pending</strong>, <strong>Overdue</strong>, or <strong>Paid</strong>, and settle balances online.</p>
+            <p>Every online payment updates your statement status and generates a digital receipt with a unique transaction reference.</p>
+          `
+        },
+        {
+          id: 'service-area-delivery-guide',
+          title: 'Free Delivery Across Six Dedicated Service Areas',
+          category: 'Service Areas',
+          date: 'November 28, 2026',
+          readTime: '3 min read',
+          author: 'Operations Desk',
+          excerpt: 'Review our zero-additional-charge delivery coverage for North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky.',
+          content: `
+            <p class="mb-4">We deliver to customers in <strong>North Carolina</strong>, <strong>South Carolina</strong>, <strong>Florida</strong>, <strong>Indiana</strong>, <strong>Ohio</strong>, and <strong>Kentucky</strong> without an additional delivery charge.</p>
+            <p>You can check your state on the Home page or view complete details on the <strong>Shipping Policy</strong> page.</p>
+          `
+        },
+        {
+          id: 'clear-policies-and-returns',
+          title: 'Understanding Our 30-Day Return Policy & Customer Support',
+          category: 'Policies',
+          date: 'November 18, 2026',
+          readTime: '4 min read',
+          author: 'Support Team',
+          excerpt: 'A quick guide to our 30-Day Return Policy, privacy practices, and direct contact channels.',
+          content: `
+            <p class="mb-4">Our <strong>30-Day Return Policy</strong> provides a clear 30-day window to reach out for return review or billing assistance.</p>
+            <p>Contact us anytime at <strong>+91 90504 46640</strong> or <strong>support@kanhaandsons.com</strong>.</p>
+          `
+        }
+      ];
+
+      // ==========================================
+      // 2. LOCALSTORAGE STATE HELPERS
+      // ==========================================
+      function loadJson(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (err) {
+          return fallback;
+        }
+      }
+
+      function saveJson(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch (err) {
+          console.error('Failed saving to localStorage:', err);
+        }
+      }
+
+      function getBills() {
+        const existing = loadJson(STORAGE_KEYS.BILLS, null);
+        if (!existing) {
+          saveJson(STORAGE_KEYS.BILLS, DEFAULT_BILLS);
+          return [...DEFAULT_BILLS];
+        }
+        return existing;
+      }
+
+      function saveBills(bills) {
+        saveJson(STORAGE_KEYS.BILLS, bills);
+      }
+
+      function getUser() {
+        return loadJson(STORAGE_KEYS.USER, null);
+      }
+
+      function saveUser(user) {
+        if (user) {
+          saveJson(STORAGE_KEYS.USER, user);
+        } else {
+          try {
+            localStorage.removeItem(STORAGE_KEYS.USER);
+          } catch (err) {}
+        }
+      }
+
+      function getPayments() {
+        return loadJson(STORAGE_KEYS.PAYMENTS, []);
+      }
+
+      function addPaymentRecord(record) {
+        const list = getPayments();
+        list.unshift(record);
+        saveJson(STORAGE_KEYS.PAYMENTS, list);
+      }
+
+      function addInquiryRecord(record) {
+        const list = loadJson(STORAGE_KEYS.INQUIRIES, []);
+        list.unshift(record);
+        saveJson(STORAGE_KEYS.INQUIRIES, list);
+      }
+
+      let prefillBillId = '';
+      let currentSlideIndex = 0;
+      let heroSliderTimer = null;
+
+      function stopHeroSlider() {
+        if (heroSliderTimer) {
+          clearInterval(heroSliderTimer);
+          heroSliderTimer = null;
+        }
+      }
+
+      // ==========================================
+      // 3. TOASTS & MODAL HELPERS
+      // ==========================================
+      function showToast(message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        const toast = document.createElement('div');
+        const styleMap = {
+          success: 'bg-emerald-600 text-white border-emerald-700',
+          error: 'bg-red-600 text-white border-red-700',
+          info: 'bg-slate-900 text-white border-slate-700'
+        };
+        const iconMap = {
+          success: 'check-circle-2',
+          error: 'alert-circle',
+          info: 'info'
+        };
+
+        toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-xl shadow-lg border text-sm font-medium transform transition-all duration-300 translate-y-2 opacity-0 ${styleMap[type] || styleMap.success}`;
+        toast.innerHTML = `
+          <i data-lucide="${iconMap[type] || 'check-circle-2'}" class="w-4 h-4 shrink-0"></i>
+          <span>${message}</span>
+        `;
+        container.appendChild(toast);
+        if (window.lucide) lucide.createIcons();
+
+        requestAnimationFrame(() => {
+          toast.classList.remove('translate-y-2', 'opacity-0');
+        });
+
+        setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-2');
+          setTimeout(() => toast.remove(), 300);
+        }, 3200);
+      }
+
+      function openModal(html) {
+        const backdrop = document.getElementById('modal-backdrop');
+        const panel = document.getElementById('modal-panel');
+        panel.innerHTML = html;
+        backdrop.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function closeModal() {
+        const backdrop = document.getElementById('modal-backdrop');
+        backdrop.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      document.getElementById('modal-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'modal-backdrop') closeModal();
+      });
+
+      // ==========================================
+      // 4. PAGE VIEWS (16 SEPARATE ROUTES)
+      // ==========================================
+
+      function renderHome() {
+        const bills = getBills();
+        const openBillsCount = bills.filter(b => b.status !== 'Paid').length;
+        const paidBillsCount = bills.filter(b => b.status === 'Paid').length;
+
+        const capabilities = [
+          {
+            icon: 'file-text',
+            color: 'bg-brand-50 text-brand-600',
+            title: 'Statement Lookup & Filtering',
+            desc: 'Search bills by Bill ID, account number, or customer name and filter by Pending, Overdue, or Paid status.',
+            route: 'bills',
+            cta: 'Go to Bills'
+          },
+          {
+            icon: 'credit-card',
+            color: 'bg-emerald-50 text-emerald-600',
+            title: 'Online Bill Settlement',
+            desc: 'Pay statements online with instant status updates in localStorage and a printable receipt.',
+            route: 'pay-bill',
+            cta: 'Pay a Bill'
+          },
+          {
+            icon: 'truck',
+            color: 'bg-sky-50 text-sky-600',
+            title: 'Free Delivery Service Areas',
+            desc: 'Customers in North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky receive free delivery.',
+            route: 'shipping-policy',
+            cta: 'Shipping Policy'
+          },
+          {
+            icon: 'user-check',
+            color: 'bg-indigo-50 text-indigo-600',
+            title: 'Account & Payment Log',
+            desc: 'Save your profile and preferred service state, and review your recorded online payments.',
+            route: 'account',
+            cta: 'Manage Account'
+          },
+          {
+            icon: 'book-open',
+            color: 'bg-amber-50 text-amber-600',
+            title: 'Guides & Blog Articles',
+            desc: 'Filter articles by category and read full guides in a dedicated modal reader.',
+            route: 'blog',
+            cta: 'Read Blog'
+          },
+          {
+            icon: 'headphones',
+            color: 'bg-rose-50 text-rose-600',
+            title: 'Direct Support Desk',
+            desc: 'Reach HARSH CHAUHAN directly at +91 90504 46640 or support@kanhaandsons.com.',
+            route: 'contact',
+            cta: 'Contact Us'
+          }
+        ];
+
+        return `
+          <div class="page-fade">
+            <!-- 1. Auto-Sliding Hero Carousel -->
+            <section id="hero-carousel-wrapper" class="relative overflow-hidden bg-brand-950 text-white select-none" aria-label="Hero Highlights Slider">
+              <div id="hero-slides-track" class="relative min-h-[520px] sm:min-h-[560px]">
+                ${HERO_SLIDES.map((slide, idx) => `
+                  <div data-slide-index="${idx}" class="hero-slide ${idx === 0 ? 'opacity-100 z-10 relative' : 'opacity-0 z-0 absolute inset-0 pointer-events-none'} bg-gradient-to-br ${slide.bgClass} min-h-[520px] sm:min-h-[560px] flex items-center">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:22px_22px]"></div>
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 w-full">
+                      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <div class="lg:col-span-7 space-y-6">
+                          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-brand-100 text-xs font-bold tracking-wider uppercase backdrop-blur-sm">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                            <span>${slide.badge}</span>
+                          </div>
+                          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">
+                            ${slide.title}
+                          </h1>
+                          <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+                            ${slide.subtitle}
+                          </p>
+                          <div class="flex flex-wrap items-center gap-4 pt-2">
+                            <a href="#/${slide.primaryRoute}" data-route="${slide.primaryRoute}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-brand-950 font-bold text-sm hover:bg-brand-50 shadow-lg transition">
+                              <i data-lucide="${slide.primaryIcon}" class="w-4 h-4 text-brand-700"></i>
+                              <span>${slide.primaryText}</span>
+                            </a>
+                            <a href="#/${slide.secondaryRoute}" data-route="${slide.secondaryRoute}" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-sm backdrop-blur-sm transition">
+                              <span>${slide.secondaryText}</span>
+                              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                          </div>
+                          <div class="pt-1 text-xs text-brand-200 flex items-center gap-2">
+                            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+                            <span>${slide.highlight}</span>
+                          </div>
+                        </div>
+
+                        <div class="lg:col-span-5">
+                          ${idx === 0 ? `
+                            <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-200/80">
+                              <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+                                <div>
+                                  <h2 class="text-lg font-bold text-slate-900">Quick Bill Lookup</h2>
+                                  <p class="text-xs text-slate-500">Search by Bill ID or Account Number</p>
+                                </div>
+                                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center">
+                                  <i data-lucide="search" class="w-5 h-5"></i>
+                                </div>
+                              </div>
+                              <form id="home-quick-lookup-form" class="mt-5 space-y-4">
+                                <div>
+                                  <label for="quick-bill-id" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Bill ID or Account Number</label>
+                                  <input type="text" id="quick-bill-id" placeholder="e.g. HC-INV-2026-1041" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                                </div>
+                                <button type="submit" class="w-full py-3 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2">
+                                  <span>Look Up Statement</span>
+                                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                              </form>
+                              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                                <span>${openBillsCount} open statements</span>
+                                <a href="#/bills" data-route="bills" class="text-brand-600 font-semibold hover:underline">View All Bills &rarr;</a>
+                              </div>
+                            </div>
+                          ` : `
+                            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-white/20 shadow-2xl space-y-5">
+                              <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-wider text-brand-200">Portal Overview</span>
+                                <span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-xs font-bold">Live Portal</span>
+                              </div>
+                              <div class="grid grid-cols-2 gap-4">
+                                <div class="p-4 rounded-xl bg-white/10 border border-white/10">
+                                  <div class="text-2xl font-extrabold text-white">6 States</div>
+                                  <div class="text-xs text-brand-200 mt-0.5">Free delivery</div>
+                                </div>
+                                <div class="p-4 rounded-xl bg-white/10 border border-white/10">
+                                  <div class="text-2xl font-extrabold text-white">${paidBillsCount} Paid</div>
+                                  <div class="text-xs text-brand-200 mt-0.5">Settled bills</div>
+                                </div>
+                              </div>
+                              <div class="p-4 rounded-xl bg-slate-950/40 border border-white/10 text-xs text-slate-200 space-y-1">
+                                <div class="font-bold text-white">HARSH CHAUHAN</div>
+                                <div>Phone: +91 90504 46640</div>
+                                <div>Email: support@kanhaandsons.com</div>
+                              </div>
+                            </div>
+                          `}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <!-- Prev / Next Controls -->
+              <button type="button" id="hero-prev-btn" aria-label="Previous Slide" class="hidden sm:flex absolute left-4 lg:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white border border-white/25 backdrop-blur-md items-center justify-center transition focus:outline-none">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+              </button>
+              <button type="button" id="hero-next-btn" aria-label="Next Slide" class="hidden sm:flex absolute right-4 lg:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white border border-white/25 backdrop-blur-md items-center justify-center transition focus:outline-none">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+              </button>
+
+              <!-- Indicator Dots -->
+              <div class="absolute bottom-5 left-0 right-0 z-20 flex items-center justify-center gap-3 px-4">
+                <div class="flex items-center gap-2 bg-slate-950/45 backdrop-blur-md px-3.5 py-2 rounded-full border border-white/15">
+                  ${HERO_SLIDES.map((_, idx) => `
+                    <button type="button" data-slide-dot="${idx}" aria-label="Go to slide ${idx + 1}" class="hero-dot h-2.5 rounded-full transition-all duration-300 ${idx === 0 ? 'w-8 bg-white' : 'w-2.5 bg-white/45 hover:bg-white/75'}"></button>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
+
+            <!-- 2. Quick Stats & Navigation Strip -->
+            <section class="bg-white border-b border-slate-200 shadow-sm">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                  <a href="#/bills" data-route="bills" class="group p-4 rounded-2xl bg-slate-50 hover:bg-brand-50 border border-slate-200 hover:border-brand-300 transition flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0">
+                      <i data-lucide="file-text" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold uppercase text-slate-500 group-hover:text-brand-600">Open Bills</div>
+                      <div class="text-lg font-extrabold text-slate-900">${openBillsCount} Statements</div>
+                    </div>
+                  </a>
+                  <a href="#/pay-bill" data-route="pay-bill" class="group p-4 rounded-2xl bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-300 transition flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                      <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold uppercase text-slate-500 group-hover:text-emerald-700">Paid Bills</div>
+                      <div class="text-lg font-extrabold text-slate-900">${paidBillsCount} Settled</div>
+                    </div>
+                  </a>
+                  <a href="#/shipping-policy" data-route="shipping-policy" class="group p-4 rounded-2xl bg-slate-50 hover:bg-sky-50 border border-slate-200 hover:border-sky-300 transition flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-sky-600 text-white flex items-center justify-center shrink-0">
+                      <i data-lucide="truck" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold uppercase text-slate-500 group-hover:text-sky-700">Free Delivery</div>
+                      <div class="text-lg font-extrabold text-slate-900">6 Service States</div>
+                    </div>
+                  </a>
+                  <a href="#/contact" data-route="contact" class="group p-4 rounded-2xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 transition flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0">
+                      <i data-lucide="phone-call" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold uppercase text-slate-500 group-hover:text-indigo-700">Support Line</div>
+                      <div class="text-lg font-extrabold text-slate-900">+91 90504 46640</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </section>
+
+            <!-- 3. Core Portal Capabilities -->
+            <section class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+                    Core Capabilities
+                  </span>
+                  <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    Everything You Need in One Dynamic Portal
+                  </h2>
+                  <p class="text-base text-slate-600">
+                    Manage bills, record online settlements, check service areas, and access policy pages effortlessly.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  ${capabilities.map(cap => `
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200 hover:border-brand-300 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                      <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-xl ${cap.color} flex items-center justify-center">
+                          <i data-lucide="${cap.icon}" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">${cap.title}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">${cap.desc}</p>
+                      </div>
+                      <div class="pt-6 mt-4 border-t border-slate-100">
+                        <a href="#/${cap.route}" data-route="${cap.route}" class="inline-flex items-center gap-1.5 text-sm font-bold text-brand-600 hover:text-brand-800 transition">
+                          <span>${cap.cta}</span>
+                          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
+
+            <!-- 4. Service Areas Where We Deliver at No Extra Cost -->
+            <section id="service-areas" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-12">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold uppercase tracking-wider">
+                    <i data-lucide="truck" class="w-3.5 h-3.5"></i>
+                    No Additional Delivery Charge
+                  </span>
+                  <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    Service areas where we deliver at no extra cost
+                  </h2>
+                  <p class="text-base sm:text-lg text-slate-600">
+                    We deliver to customers in these service areas without an additional delivery charge.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                  ${SERVICE_AREAS.map(area => `
+                    <div class="group bg-slate-50 hover:bg-white rounded-2xl p-6 border border-slate-200 hover:border-brand-300 shadow-sm hover:shadow-md transition-all duration-200 flex items-center justify-between">
+                      <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-600/10 text-brand-700 group-hover:bg-brand-600 group-hover:text-white font-extrabold text-sm flex items-center justify-center transition-colors">
+                          ${area.code}
+                        </div>
+                        <div>
+                          <h3 class="text-lg font-bold text-slate-900">${area.state}</h3>
+                          <p class="text-sm font-semibold text-emerald-600 flex items-center gap-1.5 mt-0.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                            <span>${area.note}</span>
+                          </p>
+                        </div>
+                      </div>
+                      <span class="px-2.5 py-1 rounded-lg bg-emerald-100/80 text-emerald-800 text-xs font-bold">
+                        Free delivery
+                      </span>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <!-- Interactive State Check -->
+                <div class="mt-10 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200 max-w-3xl mx-auto">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                      <h3 class="text-base font-bold text-slate-900">Interactive State Check</h3>
+                      <p class="text-xs text-slate-500 mt-0.5">Select a state to verify free delivery eligibility.</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-2.5">
+                      <select id="home-state-checker" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        ${SERVICE_AREAS.map(s => `<option value="${s.state}">${s.state}</option>`).join('')}
+                      </select>
+                      <a href="#/checkout" data-route="checkout" class="px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold flex items-center justify-center transition">
+                        Go to Checkout
+                      </a>
+                    </div>
+                  </div>
+                  <div id="home-state-result" class="mt-4 pt-3 border-t border-slate-200/80 text-xs font-semibold text-emerald-700 flex items-center gap-2">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                    <span>North Carolina — Free delivery (no additional delivery charge).</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 5. How It Works Walkthrough -->
+            <section class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Workflow</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">How It Works</h2>
+                    <p class="text-slate-600 mt-2 max-w-2xl">Four quick steps to look up statements, confirm delivery areas, and pay online.</p>
+                  </div>
+                  <a href="#/how-it-works" data-route="how-it-works" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-slate-700 hover:border-brand-400 hover:text-brand-600 transition self-start md:self-auto">
+                    <span>Full Guide</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </a>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                  <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">01</span>
+                    <h3 class="text-lg font-bold text-slate-900">Find Your Bill</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Search statements on the Bills page by Bill ID, account number, or name.</p>
+                  </div>
+                  <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">02</span>
+                    <h3 class="text-lg font-bold text-slate-900">Check Service Area</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Confirm free delivery in North Carolina, South Carolina, Florida, Indiana, Ohio, or Kentucky.</p>
+                  </div>
+                  <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">03</span>
+                    <h3 class="text-lg font-bold text-slate-900">Pay Bill Online</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Submit your payment via Card, Net Banking, or Digital Wallet to mark the bill Paid.</p>
+                  </div>
+                  <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-3">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">04</span>
+                    <h3 class="text-lg font-bold text-slate-900">Review Receipt</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Print your digital receipt and review payment history anytime inside your Account.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 6. Latest Blog & Billing Guides Preview -->
+            <section class="py-16 sm:py-20 bg-white border-b border-slate-200">
+              <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-10 gap-4">
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Guides &amp; Updates</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Latest Blog &amp; Billing Guides</h2>
+                    <p class="text-slate-600 mt-1">Helpful resources on statements, service coverage, and policies.</p>
+                  </div>
+                  <a href="#/blog" data-route="blog" class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 hover:text-brand-800">
+                    <span>All Blog Posts</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  ${BLOG_POSTS.map(post => `
+                    <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-brand-300 shadow-sm transition flex flex-col justify-between">
+                      <div>
+                        <div class="flex items-center justify-between text-xs text-slate-500 mb-3">
+                          <span class="px-2.5 py-1 rounded-md bg-brand-100 text-brand-700 font-semibold">${post.category}</span>
+                          <span>${post.readTime}</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2 leading-snug">${post.title}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">${post.excerpt}</p>
+                      </div>
+                      <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+                        <span class="text-xs text-slate-500">${post.date}</span>
+                        <button type="button" onclick="window.appActions.openBlogPost('${post.id}')" class="text-sm font-bold text-brand-600 hover:text-brand-800">
+                          Read Article &rarr;
+                        </button>
+                      </div>
+                    </article>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
+
+            <!-- 7. Interactive FAQ Accordion With Search -->
+            <section id="faq-section" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+              <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center space-y-3 mb-10">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+                    <i data-lucide="help-circle" class="w-3.5 h-3.5"></i>
+                    FAQ
+                  </span>
+                  <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    Frequently Asked Questions
+                  </h2>
+                  <p class="text-base text-slate-600 max-w-2xl mx-auto">
+                    Search or expand a question below to learn about billing, free delivery states, account access, and policies.
+                  </p>
+                </div>
+
+                <div class="mb-6 relative">
+                  <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                  <input type="text" id="home-faq-search" placeholder="Search FAQs (e.g. Florida, receipt, pay bill, 30-day)..." class="w-full pl-11 pr-4 py-3 rounded-2xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                </div>
+
+                <div id="home-faq-list" class="space-y-3.5">
+                  ${FAQ_ITEMS.map((item, idx) => `
+                    <div class="faq-item rounded-2xl border border-slate-200 bg-white hover:border-brand-300 transition overflow-hidden" data-faq-text="${(item.question + ' ' + item.answer + ' ' + item.category).toLowerCase()}">
+                      <button type="button" class="faq-toggle-btn w-full px-6 py-4 text-left flex items-center justify-between gap-4 focus:outline-none" aria-expanded="${idx === 0 ? 'true' : 'false'}">
+                        <div>
+                          <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-600 mb-0.5">${item.category}</span>
+                          <span class="text-base font-bold text-slate-900">${item.question}</span>
+                        </div>
+                        <span class="faq-icon-wrap w-8 h-8 rounded-full bg-slate-50 border border-slate-200 flex items-center justify-center shrink-0 text-slate-600 transition-transform duration-200 ${idx === 0 ? 'rotate-180 bg-brand-50 text-brand-600 border-brand-200' : ''}">
+                          <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                        </span>
+                      </button>
+                      <div class="faq-body px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5 ${idx === 0 ? '' : 'hidden'}">
+                        ${item.answer}
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </section>
+
+            <!-- 8. Support Callout Banner -->
+            <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+              <div class="bg-brand-950 rounded-3xl p-8 sm:p-12 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 shadow-xl">
+                <div class="space-y-2.5 max-w-2xl">
+                  <span class="text-xs font-bold uppercase tracking-wider text-brand-300">Direct Assistance</span>
+                  <h2 class="text-2xl sm:text-3xl font-extrabold">Need Help From HARSH CHAUHAN?</h2>
+                  <p class="text-brand-100 text-sm sm:text-base leading-relaxed">
+                    Call <strong>+91 90504 46640</strong>, email <strong>support@kanhaandsons.com</strong>, or visit our Contact page for direct assistance.
+                  </p>
+                </div>
+                <div class="flex flex-wrap gap-3 shrink-0">
+                  <a href="#/contact" data-route="contact" class="px-6 py-3.5 rounded-xl bg-white text-brand-950 font-bold text-sm hover:bg-brand-50 transition shadow">
+                    Contact Us
+                  </a>
+                  <a href="#/pay-bill" data-route="pay-bill" class="px-6 py-3.5 rounded-xl bg-brand-800 border border-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition">
+                    Pay Bill Online
+                  </a>
+                </div>
+              </div>
+            </section>
+          </div>
+        `;
+      }
+
+      function renderBills() {
+        const bills = getBills();
+        const totalDue = bills.filter(b => b.status !== 'Paid').reduce((sum, b) => sum + b.amount, 0);
+        const totalPaid = bills.filter(b => b.status === 'Paid').reduce((sum, b) => sum + b.amount, 0);
+
+        return `
+          <div class="page-fade max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-slate-200">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Billing Statements</span>
+                <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Bills Directory</h1>
+                <p class="text-slate-600 text-sm mt-1">Filter by status, search by ID or account, inspect statement details, or jump straight to Pay Bill.</p>
+              </div>
+              <a href="#/pay-bill" data-route="pay-bill" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-sm transition self-start">
+                <i data-lucide="credit-card" class="w-4 h-4"></i>
+                <span>Pay Bill</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 my-8">
+              <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-xs font-semibold uppercase text-slate-500">Total Statements</span>
+                <div class="text-2xl font-extrabold text-slate-900 mt-1">${bills.length}</div>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-xs font-semibold uppercase text-amber-600">Open Balance</span>
+                <div class="text-2xl font-extrabold text-slate-900 mt-1">$${totalDue.toFixed(2)}</div>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-xs font-semibold uppercase text-emerald-600">Paid Total</span>
+                <div class="text-2xl font-extrabold text-slate-900 mt-1">$${totalPaid.toFixed(2)}</div>
+              </div>
+            </div>
+
+            <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 shadow-sm mb-6 flex flex-col sm:flex-row gap-4 justify-between">
+              <div class="relative flex-grow max-w-md">
+                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                <input type="text" id="bill-search-input" placeholder="Search Bill ID, Account #, or Name..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </div>
+              <div class="flex flex-wrap items-center gap-2" id="bill-status-filters">
+                <button type="button" data-status="ALL" class="bill-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white transition">All</button>
+                <button type="button" data-status="Pending" class="bill-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Pending</button>
+                <button type="button" data-status="Overdue" class="bill-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Overdue</button>
+                <button type="button" data-status="Paid" class="bill-filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">Paid</button>
+              </div>
+            </div>
+
+            <div id="bills-list-container" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              ${renderBillsTableRows(bills)}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderBillsTableRows(billsList) {
+        if (!billsList.length) {
+          return `
+            <div class="p-12 text-center space-y-2">
+              <h3 class="text-base font-bold text-slate-900">No Matching Statements</h3>
+              <p class="text-sm text-slate-500">Try another search term or status filter.</p>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-50 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <th class="py-4 px-5">Bill ID</th>
+                  <th class="py-4 px-5">Account / Customer</th>
+                  <th class="py-4 px-5">Billing Period</th>
+                  <th class="py-4 px-5">Due Date</th>
+                  <th class="py-4 px-5">Amount</th>
+                  <th class="py-4 px-5">Status</th>
+                  <th class="py-4 px-5 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-sm">
+                ${billsList.map(bill => {
+                  const badgeClass = bill.status === 'Paid'
+                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                    : bill.status === 'Overdue'
+                    ? 'bg-red-50 text-red-700 border-red-200'
+                    : 'bg-amber-50 text-amber-700 border-amber-200';
+
+                  return `
+                    <tr class="hover:bg-slate-50/80 transition">
+                      <td class="py-4 px-5 font-bold text-slate-900 whitespace-nowrap">${bill.id}</td>
+                      <td class="py-4 px-5">
+                        <div class="font-semibold text-slate-800">${bill.customerName}</div>
+                        <div class="text-xs text-slate-500">${bill.accountNumber}</div>
+                      </td>
+                      <td class="py-4 px-5 text-slate-600 whitespace-nowrap">${bill.billingPeriod}</td>
+                      <td class="py-4 px-5 text-slate-600 whitespace-nowrap">${bill.dueDate}</td>
+                      <td class="py-4 px-5 font-bold text-slate-900 whitespace-nowrap">$${bill.amount.toFixed(2)}</td>
+                      <td class="py-4 px-5 whitespace-nowrap">
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold border ${badgeClass}">
+                          ${bill.status}
+                        </span>
+                      </td>
+                      <td class="py-4 px-5 text-right whitespace-nowrap space-x-2">
+                        <button type="button" onclick="window.appActions.viewBillModal('${bill.id}')" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition">
+                          Details
+                        </button>
+                        ${bill.status !== 'Paid' ? `
+                          <button type="button" onclick="window.appActions.goToPayBill('${bill.id}')" class="px-3.5 py-1.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold shadow-sm transition">
+                            Pay Now
+                          </button>
+                        ` : `
+                          <span class="inline-block px-3 py-1.5 text-xs font-semibold text-emerald-600">Paid</span>
+                        `}
+                      </td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      function renderPayBill() {
+        const bills = getBills();
+        const targetBill = bills.find(b => b.id === prefillBillId) || bills.find(b => b.status !== 'Paid');
+        const defaultId = prefillBillId || (targetBill ? targetBill.id : '');
+        const defaultName = targetBill ? targetBill.customerName : '';
+        const defaultEmail = targetBill ? targetBill.email : '';
+        const defaultAmount = targetBill ? targetBill.amount.toFixed(2) : '';
+
+        return `
+          <div class="page-fade max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div class="mb-8">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Online Payment</span>
+              <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Pay Bill</h1>
+              <p class="text-slate-600 text-sm mt-1">Settle a statement online, update its status to Paid, and save payment history.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+              <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <form id="pay-bill-form" class="space-y-5">
+                  <div>
+                    <label for="pb-bill-id" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Bill ID *</label>
+                    <input type="text" id="pb-bill-id" value="${defaultId}" placeholder="e.g. HC-INV-2026-1041" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="pb-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Customer Name *</label>
+                      <input type="text" id="pb-name" value="${defaultName}" placeholder="Full name" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                    <div>
+                      <label for="pb-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email Address *</label>
+                      <input type="email" id="pb-email" value="${defaultEmail}" placeholder="you@example.com" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="pb-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Amount (USD) *</label>
+                    <div class="relative">
+                      <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 font-bold">$</span>
+                      <input type="number" step="0.01" min="1" id="pb-amount" value="${defaultAmount}" placeholder="0.00" required class="w-full pl-8 pr-4 py-3 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Online Payment Method *</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                      <label class="cursor-pointer">
+                        <input type="radio" name="pb-method" value="Credit / Debit Card" checked class="peer sr-only" />
+                        <div class="p-3.5 rounded-xl border border-slate-200 peer-checked:border-brand-600 peer-checked:bg-brand-50/70 text-center transition">
+                          <i data-lucide="credit-card" class="w-5 h-5 mx-auto text-brand-600 mb-1"></i>
+                          <span class="block text-xs font-bold text-slate-800">Card</span>
+                        </div>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="pb-method" value="Online Net Banking" class="peer sr-only" />
+                        <div class="p-3.5 rounded-xl border border-slate-200 peer-checked:border-brand-600 peer-checked:bg-brand-50/70 text-center transition">
+                          <i data-lucide="landmark" class="w-5 h-5 mx-auto text-brand-600 mb-1"></i>
+                          <span class="block text-xs font-bold text-slate-800">Net Banking</span>
+                        </div>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="pb-method" value="Digital Wallet" class="peer sr-only" />
+                        <div class="p-3.5 rounded-xl border border-slate-200 peer-checked:border-brand-600 peer-checked:bg-brand-50/70 text-center transition">
+                          <i data-lucide="smartphone" class="w-5 h-5 mx-auto text-brand-600 mb-1"></i>
+                          <span class="block text-xs font-bold text-slate-800">Digital Wallet</span>
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                    <i data-lucide="lock" class="w-4 h-4"></i>
+                    <span>Pay Now Online</span>
+                  </button>
+                </form>
+              </div>
+
+              <div class="lg:col-span-5 space-y-6">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                  <h2 class="text-base font-bold text-slate-900 mb-2">Open Bills</h2>
+                  <p class="text-xs text-slate-500 mb-4">Click any open statement to populate the form.</p>
+                  <div class="space-y-2.5">
+                    ${bills.filter(b => b.status !== 'Paid').length ? bills.filter(b => b.status !== 'Paid').map(b => `
+                      <button type="button" onclick="window.appActions.fillPayBillForm('${b.id}')" class="w-full text-left p-3.5 rounded-xl border border-slate-200 hover:border-brand-400 hover:bg-brand-50/40 transition flex items-center justify-between">
+                        <div>
+                          <div class="text-xs font-bold text-slate-900">${b.id}</div>
+                          <div class="text-[11px] text-slate-500">${b.customerName} &bull; ${b.status}</div>
+                        </div>
+                        <span class="text-sm font-extrabold text-brand-700">$${b.amount.toFixed(2)}</span>
+                      </button>
+                    `).join('') : `
+                      <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium">
+                        All open bills are currently marked Paid.
+                      </div>
+                    `}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderBlog() {
+        const categories = ['All', ...new Set(BLOG_POSTS.map(p => p.category))];
+        return `
+          <div class="page-fade max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Articles &amp; Guides</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Blog</h1>
+                <p class="text-slate-600 mt-2">Filter articles by category and open any post in the reader view.</p>
+              </div>
+              <div class="flex flex-wrap gap-2" id="blog-category-filters">
+                ${categories.map((cat, idx) => `
+                  <button type="button" data-category="${cat}" class="blog-cat-btn px-4 py-2 rounded-xl text-xs font-bold transition ${idx === 0 ? 'bg-brand-600 text-white' : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'}">
+                    ${cat}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div id="blog-posts-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              ${renderBlogCards(BLOG_POSTS)}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderBlogCards(posts) {
+        return posts.map(post => `
+          <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col justify-between">
+            <div class="p-7">
+              <div class="flex items-center justify-between text-xs mb-4">
+                <span class="px-3 py-1 rounded-full bg-brand-50 text-brand-700 font-bold">${post.category}</span>
+                <span class="text-slate-400">${post.readTime}</span>
+              </div>
+              <h2 class="text-xl font-bold text-slate-900 mb-3 leading-snug">${post.title}</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">${post.excerpt}</p>
+            </div>
+            <div class="px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-500">${post.date}</span>
+              <button type="button" onclick="window.appActions.openBlogPost('${post.id}')" class="inline-flex items-center gap-1 text-sm font-bold text-brand-600 hover:text-brand-800">
+                <span>Read Full Article</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      function renderShop() {
+        return `
+          <div class="page-fade max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Shop All</span>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Shop Directory</h1>
+              <p class="text-slate-600 mt-2">Dedicated Shop All page with zero product listings.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-14 text-center max-w-3xl mx-auto space-y-6">
+              <div class="w-16 h-16 rounded-2xl bg-brand-50 text-brand-600 mx-auto flex items-center justify-center">
+                <i data-lucide="layers" class="w-8 h-8"></i>
+              </div>
+              <div class="space-y-2">
+                <h2 class="text-2xl font-extrabold text-slate-900">No Products Available</h2>
+                <p class="text-slate-600 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+                  There are currently no products listed in this section. You can visit Cart, Account, Checkout, or Pay Bill using the navigation links below.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <a href="#/cart" data-route="cart" class="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition">Cart</a>
+                <a href="#/account" data-route="account" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition">Account</a>
+                <a href="#/checkout" data-route="checkout" class="px-5 py-3 rounded-xl border border-slate-200 hover:border-brand-300 text-slate-700 font-semibold text-sm transition">Checkout</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAccount() {
+        const user = getUser();
+        const payments = getPayments();
+
+        if (!user) {
+          return `
+            <div class="page-fade max-w-md mx-auto px-4 py-12 sm:py-16">
+              <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8">
+                <div class="text-center mb-6">
+                  <div class="w-12 h-12 rounded-xl bg-brand-600 text-white font-extrabold text-lg mx-auto flex items-center justify-center mb-3">HC</div>
+                  <h1 class="text-2xl font-extrabold text-slate-900">Account</h1>
+                  <p class="text-xs text-slate-500 mt-1">Save your profile, preferred service area, and payment history.</p>
+                </div>
+
+                <form id="account-login-form" class="space-y-4">
+                  <div>
+                    <label for="acc-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+                    <input type="text" id="acc-name" placeholder="Enter your name" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </div>
+                  <div>
+                    <label for="acc-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email Address *</label>
+                    <input type="email" id="acc-email" placeholder="you@example.com" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </div>
+                  <div>
+                    <label for="acc-state" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Preferred Service Area</label>
+                    <select id="acc-state" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                      ${SERVICE_AREAS.map(s => `<option value="${s.state}">${s.state} — Free delivery</option>`).join('')}
+                    </select>
+                  </div>
+                  <button type="submit" class="w-full py-3.5 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow transition">
+                    Save Profile
+                  </button>
+                </form>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="page-fade max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-slate-200">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Account Profile</span>
+                <h1 class="text-3xl font-extrabold text-slate-900 mt-1">${user.name}</h1>
+                <p class="text-sm text-slate-600">${user.email} &bull; Service Area: <strong>${user.state}</strong> (Free delivery)</p>
+              </div>
+              <button type="button" onclick="window.appActions.logoutUser()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 transition self-start">
+                Reset Profile
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-8">
+              <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
+                <h2 class="text-base font-bold text-slate-900">Preferences</h2>
+                <form id="account-pref-form" class="space-y-3">
+                  <label for="acc-pref-state" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Service Area State</label>
+                  <select id="acc-pref-state" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    ${SERVICE_AREAS.map(s => `<option value="${s.state}" ${user.state === s.state ? 'selected' : ''}>${s.state} — Free delivery</option>`).join('')}
+                  </select>
+                  <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition">
+                    Update Preference
+                  </button>
+                </form>
+              </div>
+
+              <div class="lg:col-span-2 bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                <h2 class="text-base font-bold text-slate-900 mb-4">Payment History</h2>
+                ${payments.length ? `
+                  <div class="space-y-3">
+                    ${payments.map(p => `
+                      <div class="p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                          <div class="text-sm font-bold text-slate-900">${p.billId} <span class="text-xs font-normal text-slate-500">(${p.method})</span></div>
+                          <div class="text-xs text-slate-500">ID: ${p.transactionId} &bull; ${p.date}</div>
+                        </div>
+                        <span class="text-sm font-extrabold text-emerald-600">$${Number(p.amount).toFixed(2)} Paid</span>
+                      </div>
+                    `).join('')}
+                  </div>
+                ` : `
+                  <div class="p-8 text-center rounded-xl bg-slate-50 border border-dashed border-slate-200">
+                    <p class="text-sm text-slate-600">No payments recorded yet.</p>
+                    <a href="#/pay-bill" data-route="pay-bill" class="inline-block mt-3 text-xs font-bold text-brand-600 hover:underline">Pay a Bill &rarr;</a>
+                  </div>
+                `}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderCart() {
+        return `
+          <div class="page-fade max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="mb-8">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Cart</span>
+              <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Your Cart</h1>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-14 text-center space-y-6">
+              <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-500 mx-auto flex items-center justify-center">
+                <i data-lucide="shopping-cart" class="w-8 h-8"></i>
+              </div>
+              <div class="space-y-2">
+                <h2 class="text-2xl font-extrabold text-slate-900">Your Cart Is Empty</h2>
+                <p class="text-sm sm:text-base text-slate-600 max-w-md mx-auto">
+                  There are no items in your cart. You can visit Shop All, continue to Checkout, or review Bills.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <a href="#/shop" data-route="shop" class="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition">Shop All</a>
+                <a href="#/checkout" data-route="checkout" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition">Checkout</a>
+                <a href="#/bills" data-route="bills" class="px-5 py-3 rounded-xl border border-slate-200 hover:border-brand-300 text-slate-700 font-semibold text-sm transition">Bills</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderCheckout() {
+        const user = getUser();
+        return `
+          <div class="page-fade max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div class="mb-8">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Checkout</span>
+              <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Checkout</h1>
+              <p class="text-sm text-slate-600 mt-1">Confirm your details and select one of our free-delivery service areas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+              <div class="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <form id="checkout-form" class="space-y-5">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="co-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+                      <input type="text" id="co-name" value="${user ? user.name : ''}" placeholder="Full Name" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                    <div>
+                      <label for="co-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email Address *</label>
+                      <input type="email" id="co-email" value="${user ? user.email : ''}" placeholder="you@example.com" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="co-address" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Street Address *</label>
+                    <input type="text" id="co-address" placeholder="Street address" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="co-state" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Service Area *</label>
+                      <select id="co-state" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        ${SERVICE_AREAS.map(s => `<option value="${s.state}" ${user && user.state === s.state ? 'selected' : ''}>${s.state} — Free delivery</option>`).join('')}
+                      </select>
+                    </div>
+                    <div>
+                      <label for="co-zip" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Postal Code *</label>
+                      <input type="text" id="co-zip" placeholder="Postal / ZIP code" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Online Payment Option *</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                      <label class="cursor-pointer">
+                        <input type="radio" name="co-payment" value="Credit / Debit Card" checked class="peer sr-only" />
+                        <div class="p-4 rounded-xl border border-slate-200 peer-checked:border-brand-600 peer-checked:bg-brand-50/70 flex items-center gap-3 transition">
+                          <i data-lucide="credit-card" class="w-5 h-5 text-brand-600"></i>
+                          <span class="text-xs font-bold text-slate-900">Credit / Debit Card</span>
+                        </div>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="co-payment" value="Online Bank Transfer" class="peer sr-only" />
+                        <div class="p-4 rounded-xl border border-slate-200 peer-checked:border-brand-600 peer-checked:bg-brand-50/70 flex items-center gap-3 transition">
+                          <i data-lucide="landmark" class="w-5 h-5 text-brand-600"></i>
+                          <span class="text-xs font-bold text-slate-900">Online Bank Transfer</span>
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition">
+                    Confirm Checkout
+                  </button>
+                </form>
+              </div>
+
+              <div class="lg:col-span-5">
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+                  <h2 class="text-lg font-bold text-slate-900 pb-3 border-b border-slate-100">Summary</h2>
+                  <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-sm text-slate-600">
+                    Cart Items: <strong class="text-slate-900">0</strong>
+                  </div>
+                  <div class="space-y-3 text-sm">
+                    <div class="flex justify-between text-slate-600">
+                      <span>Subtotal</span>
+                      <span class="font-semibold text-slate-900">$0.00</span>
+                    </div>
+                    <div class="flex justify-between text-emerald-700 font-medium">
+                      <span>Delivery Charge</span>
+                      <span class="font-bold">Free delivery</span>
+                    </div>
+                  </div>
+                  <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-800 leading-relaxed">
+                    We deliver to customers in North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky without an additional delivery charge.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAbout() {
+        return `
+          <div class="page-fade max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12 space-y-8">
+              <div class="border-b border-slate-100 pb-6">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">About Us</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">About HARSH CHAUHAN</h1>
+                <p class="text-slate-600 mt-2 text-base">Clear statement management, online digital payments, and free delivery across six service states.</p>
+              </div>
+              <div class="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
+                <p>
+                  <strong>HARSH CHAUHAN</strong> provides a streamlined online portal for reviewing statements, paying bills digitally, checking free-delivery service areas, and accessing transparent company policies.
+                </p>
+                <p>
+                  Customers in <strong>North Carolina</strong>, <strong>South Carolina</strong>, <strong>Florida</strong>, <strong>Indiana</strong>, <strong>Ohio</strong>, and <strong>Kentucky</strong> receive free delivery without an additional delivery charge.
+                </p>
+              </div>
+              <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-slate-700 space-y-1">
+                <div class="font-bold text-slate-900">HARSH CHAUHAN</div>
+                <div>H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</div>
+                <div>Mobile: +91 90504 46640 &bull; Email: support@kanhaandsons.com</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderContact() {
+        return `
+          <div class="page-fade max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="max-w-2xl mb-10">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Contact Us</span>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">Contact HARSH CHAUHAN</h1>
+              <p class="text-slate-600 mt-2">Reach out by phone, email, or the inquiry form below.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+              <div class="lg:col-span-5 bg-brand-950 text-white rounded-3xl p-8 space-y-6 shadow-lg">
+                <h2 class="text-xl font-extrabold">Contact Details</h2>
+                <div class="space-y-4 text-sm">
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="user" class="w-4 h-4 text-brand-300 shrink-0 mt-1"></i>
+                    <div><span class="block text-xs text-brand-300 uppercase">Name</span><strong>HARSH CHAUHAN</strong></div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-brand-300 shrink-0 mt-1"></i>
+                    <div><span class="block text-xs text-brand-300 uppercase">Address</span><span>H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</span></div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="phone" class="w-4 h-4 text-brand-300 shrink-0 mt-1"></i>
+                    <div><span class="block text-xs text-brand-300 uppercase">Mobile Number</span><a href="tel:+919050446640" class="font-bold hover:text-brand-200">+91 90504 46640</a></div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="mail" class="w-4 h-4 text-brand-300 shrink-0 mt-1"></i>
+                    <div><span class="block text-xs text-brand-300 uppercase">Email</span><a href="mailto:support@kanhaandsons.com" class="font-bold hover:text-brand-200">support@kanhaandsons.com</a></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm">
+                <h2 class="text-xl font-bold text-slate-900 mb-5">Send an Inquiry</h2>
+                <form id="contact-form" class="space-y-4">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="ct-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Name *</label>
+                      <input type="text" id="ct-name" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                    <div>
+                      <label for="ct-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email *</label>
+                      <input type="email" id="ct-email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="ct-subject" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Subject *</label>
+                    <input type="text" id="ct-subject" required placeholder="How can we help?" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </div>
+                  <div>
+                    <label for="ct-message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Message *</label>
+                    <textarea id="ct-message" rows="4" required placeholder="Enter your message..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                  </div>
+                  <button type="submit" class="px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-sm transition inline-flex items-center gap-2">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span>Send Message</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderHowItWorks() {
+        return `
+          <div class="page-fade max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="max-w-2xl mb-10">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-600">How It Works</span>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">How the Portal Works</h1>
+              <p class="text-slate-600 mt-2">Follow these steps to manage bills, pay online, and check delivery eligibility.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm space-y-2">
+                <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">Step 1</span>
+                <h2 class="text-xl font-bold text-slate-900">Review Statements on Bills</h2>
+                <p class="text-sm text-slate-600">Filter by status or search by Bill ID to inspect amounts and due dates.</p>
+              </div>
+              <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm space-y-2">
+                <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">Step 2</span>
+                <h2 class="text-xl font-bold text-slate-900">Pay Online via Pay Bill</h2>
+                <p class="text-sm text-slate-600">Complete payment online to update the bill to Paid and save a digital receipt.</p>
+              </div>
+              <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm space-y-2">
+                <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">Step 3</span>
+                <h2 class="text-xl font-bold text-slate-900">Verify Service Areas</h2>
+                <p class="text-sm text-slate-600">North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky receive free delivery.</p>
+              </div>
+              <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm space-y-2">
+                <span class="inline-block px-3 py-1 rounded-lg bg-brand-600 text-white text-xs font-extrabold">Step 4</span>
+                <h2 class="text-xl font-bold text-slate-900">Contact Support Anytime</h2>
+                <p class="text-sm text-slate-600">Call +91 90504 46640 or email support@kanhaandsons.com for help.</p>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderPolicyCard(badge, title, date, bodyHtml) {
+        return `
+          <div class="page-fade max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <article class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-12">
+              <div class="border-b border-slate-100 pb-6 mb-8">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600">${badge}</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1">${title}</h1>
+                <p class="text-xs text-slate-500 mt-2">Last Updated: ${date} &bull; HARSH CHAUHAN</p>
+              </div>
+              <div class="space-y-6 text-sm sm:text-base text-slate-700 leading-relaxed">
+                ${bodyHtml}
+              </div>
+              <div class="mt-10 pt-6 border-t border-slate-100 bg-slate-50 rounded-2xl p-5 text-xs text-slate-600 space-y-1">
+                <div class="font-bold text-slate-900">HARSH CHAUHAN</div>
+                <div>H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</div>
+                <div>Phone: +91 90504 46640 &bull; Email: support@kanhaandsons.com</div>
+              </div>
+            </article>
+          </div>
+        `;
+      }
+
+      function renderPrivacyPolicy() {
+        return renderPolicyCard('Policy', 'Privacy Policy', 'December 1, 2026', `
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">Information Usage</h2>
+            <p><strong>HARSH CHAUHAN</strong> uses contact and billing details solely to provide account services, process online payments, respond to inquiries, and support service area delivery.</p>
+          </section>
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">Contact for Privacy Requests</h2>
+            <p>Reach out to <strong>support@kanhaandsons.com</strong> or <strong>+91 90504 46640</strong> for questions about your information.</p>
+          </section>
+        `);
+      }
+
+      function renderTerms() {
+        return renderPolicyCard('Policy', 'Terms & Conditions', 'December 1, 2026', `
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">Portal Terms</h2>
+            <p>By using the <strong>HARSH CHAUHAN</strong> website, you agree to provide accurate information when looking up bills, submitting online payments, or contacting support.</p>
+          </section>
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">Service Coverage</h2>
+            <p>Free delivery applies in North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky without an additional delivery charge.</p>
+          </section>
+        `);
+      }
+
+      function renderDisclaimer() {
+        return renderPolicyCard('Policy', 'Disclaimer', 'December 1, 2026', `
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">Informational Purpose</h2>
+            <p>Content on this portal is provided by <strong>HARSH CHAUHAN</strong> for billing convenience, account management, and general reference. Official issued records govern in case of discrepancy.</p>
+          </section>
+        `);
+      }
+
+      function renderShippingPolicy() {
+        return renderPolicyCard('Policy', 'Shipping Policy', 'December 1, 2026', `
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">Service areas where we deliver at no extra cost</h2>
+            <p>We deliver to customers in these service areas without an additional delivery charge.</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2">
+              ${SERVICE_AREAS.map(s => `
+                <li class="px-4 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 font-semibold text-sm flex items-center justify-between">
+                  <span>${s.state}</span>
+                  <span class="text-xs font-bold text-emerald-700">${s.note}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </section>
+        `);
+      }
+
+      function renderReturnPolicy() {
+        return renderPolicyCard('Policy', '30-Day Return Policy', 'December 1, 2026', `
+          <section class="space-y-2">
+            <h2 class="text-lg font-bold text-slate-900">30-Day Return &amp; Review Window</h2>
+            <p><strong>HARSH CHAUHAN</strong> provides a 30-day return and review window. To initiate a request within 30 days, contact <strong>support@kanhaandsons.com</strong> or call <strong>+91 90504 46640</strong>.</p>
+          </section>
+        `);
+      }
+
+      // ==========================================
+      // 5. HASH ROUTER (#/...)
+      // ==========================================
+      const ROUTES = {
+        'home': { render: renderHome, title: 'HARSH CHAUHAN | Official Billing & Service Portal' },
+        'bills': { render: renderBills, title: 'Bills | HARSH CHAUHAN' },
+        'pay-bill': { render: renderPayBill, title: 'Pay Bill | HARSH CHAUHAN' },
+        'blog': { render: renderBlog, title: 'Blog | HARSH CHAUHAN' },
+        'shop': { render: renderShop, title: 'Shop All | HARSH CHAUHAN' },
+        'account': { render: renderAccount, title: 'Account | HARSH CHAUHAN' },
+        'cart': { render: renderCart, title: 'Cart | HARSH CHAUHAN' },
+        'checkout': { render: renderCheckout, title: 'Checkout | HARSH CHAUHAN' },
+        'contact': { render: renderContact, title: 'Contact Us | HARSH CHAUHAN' },
+        'about': { render: renderAbout, title: 'About Us | HARSH CHAUHAN' },
+        'how-it-works': { render: renderHowItWorks, title: 'How It Works | HARSH CHAUHAN' },
+        'privacy-policy': { render: renderPrivacyPolicy, title: 'Privacy Policy | HARSH CHAUHAN' },
+        'terms': { render: renderTerms, title: 'Terms & Conditions | HARSH CHAUHAN' },
+        'disclaimer': { render: renderDisclaimer, title: 'Disclaimer | HARSH CHAUHAN' },
+        'shipping-policy': { render: renderShippingPolicy, title: 'Shipping Policy | HARSH CHAUHAN' },
+        'return-policy': { render: renderReturnPolicy, title: '30-Day Return Policy | HARSH CHAUHAN' }
+      };
+
+      function parseHashRoute() {
+        const cleaned = window.location.hash.replace(/^#\/?/, '').trim().toLowerCase();
+        return ROUTES[cleaned] ? cleaned : 'home';
+      }
+
+      function navigateTo(routeKey) {
+        const target = ROUTES[routeKey] ? routeKey : 'home';
+        const desiredHash = `#/${target}`;
+        if (window.location.hash !== desiredHash) {
+          window.location.hash = desiredHash;
+        } else {
+          renderRoute();
+        }
+      }
+
+      function renderRoute() {
+        stopHeroSlider();
+        const routeKey = parseHashRoute();
+        const routeObj = ROUTES[routeKey];
+        const appRoot = document.getElementById('app-root');
+
+        appRoot.innerHTML = routeObj.render();
+        document.title = routeObj.title;
+
+        // Update active states in header nav
+        document.querySelectorAll('.nav-link').forEach(link => {
+          const active = link.getAttribute('data-route') === routeKey;
+          link.classList.toggle('bg-brand-50', active);
+          link.classList.toggle('text-brand-700', active);
+          link.classList.toggle('font-bold', active);
+        });
+
+        document.getElementById('mobile-menu-drawer').classList.add('hidden');
+        if (window.lucide) lucide.createIcons();
+
+        bindRouteEvents(routeKey);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // ==========================================
+      // 6. INTERACTIVE ROUTE BINDINGS
+      // ==========================================
+      function bindRouteEvents(routeKey) {
+        if (routeKey === 'home') {
+          const slides = document.querySelectorAll('.hero-slide');
+          const dots = document.querySelectorAll('.hero-dot');
+          const prevBtn = document.getElementById('hero-prev-btn');
+          const nextBtn = document.getElementById('hero-next-btn');
+          const wrapper = document.getElementById('hero-carousel-wrapper');
+
+          function setSlide(idx) {
+            if (!slides.length) return;
+            currentSlideIndex = (idx + slides.length) % slides.length;
+            slides.forEach((slide, i) => {
+              const active = i === currentSlideIndex;
+              slide.classList.toggle('opacity-100', active);
+              slide.classList.toggle('z-10', active);
+              slide.classList.toggle('relative', active);
+              slide.classList.toggle('opacity-0', !active);
+              slide.classList.toggle('z-0', !active);
+              slide.classList.toggle('absolute', !active);
+              slide.classList.toggle('inset-0', !active);
+              slide.classList.toggle('pointer-events-none', !active);
+            });
+            dots.forEach((dot, i) => {
+              const active = i === currentSlideIndex;
+              dot.classList.toggle('w-8', active);
+              dot.classList.toggle('bg-white', active);
+              dot.classList.toggle('w-2.5', !active);
+              dot.classList.toggle('bg-white/45', !active);
+            });
+          }
+
+          function restartAutoPlay() {
+            stopHeroSlider();
+            heroSliderTimer = setInterval(() => {
+              setSlide(currentSlideIndex + 1);
+            }, 5000);
+          }
+
+          currentSlideIndex = 0;
+          restartAutoPlay();
+
+          if (prevBtn) {
+            prevBtn.addEventListener('click', () => {
+              setSlide(currentSlideIndex - 1);
+              restartAutoPlay();
+            });
+          }
+          if (nextBtn) {
+            nextBtn.addEventListener('click', () => {
+              setSlide(currentSlideIndex + 1);
+              restartAutoPlay();
+            });
+          }
+          dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+              setSlide(parseInt(dot.getAttribute('data-slide-dot'), 10));
+              restartAutoPlay();
+            });
+          });
+          if (wrapper) {
+            wrapper.addEventListener('mouseenter', stopHeroSlider);
+            wrapper.addEventListener('mouseleave', restartAutoPlay);
+          }
+
+          // Quick Bill Lookup
+          const quickLookup = document.getElementById('home-quick-lookup-form');
+          if (quickLookup) {
+            quickLookup.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const val = document.getElementById('quick-bill-id').value.trim().toUpperCase();
+              const match = getBills().find(b => b.id.toUpperCase() === val || b.accountNumber.toUpperCase() === val);
+              if (match) {
+                window.appActions.viewBillModal(match.id);
+              } else {
+                showToast(`Statement "${val}" not found. Opening Bills directory.`, 'info');
+                setTimeout(() => navigateTo('bills'), 500);
+              }
+            });
+          }
+
+          // Interactive Service Area State Check
+          const stateCheck = document.getElementById('home-state-checker');
+          const stateResult = document.getElementById('home-state-result');
+          if (stateCheck && stateResult) {
+            stateCheck.addEventListener('change', () => {
+              stateResult.innerHTML = `
+                <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                <span>${stateCheck.value} — Free delivery (no additional delivery charge).</span>
+              `;
+              if (window.lucide) lucide.createIcons();
+            });
+          }
+
+          // FAQ Accordion & Search
+          document.querySelectorAll('.faq-toggle-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const item = btn.closest('.faq-item');
+              const body = item.querySelector('.faq-body');
+              const icon = item.querySelector('.faq-icon-wrap');
+              const wasOpen = !body.classList.contains('hidden');
+
+              document.querySelectorAll('.faq-item').forEach(other => {
+                other.querySelector('.faq-body').classList.add('hidden');
+                other.querySelector('.faq-toggle-btn').setAttribute('aria-expanded', 'false');
+                const otherIcon = other.querySelector('.faq-icon-wrap');
+                otherIcon.classList.remove('rotate-180', 'bg-brand-50', 'text-brand-600', 'border-brand-200');
+              });
+
+              if (!wasOpen) {
+                body.classList.remove('hidden');
+                btn.setAttribute('aria-expanded', 'true');
+                icon.classList.add('rotate-180', 'bg-brand-50', 'text-brand-600', 'border-brand-200');
+              }
+            });
+          });
+
+          const faqSearch = document.getElementById('home-faq-search');
+          if (faqSearch) {
+            faqSearch.addEventListener('input', () => {
+              const q = faqSearch.value.trim().toLowerCase();
+              document.querySelectorAll('.faq-item').forEach(item => {
+                const text = item.getAttribute('data-faq-text') || '';
+                item.classList.toggle('hidden', q !== '' && !text.includes(q));
+              });
+            });
+          }
+        }
+
+        if (routeKey === 'bills') {
+          let activeStatus = 'ALL';
+          const searchInput = document.getElementById('bill-search-input');
+          const filterBtns = document.querySelectorAll('.bill-filter-btn');
+          const container = document.getElementById('bills-list-container');
+
+          function refreshBillsTable() {
+            const q = (searchInput.value || '').trim().toLowerCase();
+            const filtered = getBills().filter(b => {
+              const matchStatus = activeStatus === 'ALL' || b.status === activeStatus;
+              const matchText = !q ||
+                b.id.toLowerCase().includes(q) ||
+                b.accountNumber.toLowerCase().includes(q) ||
+                b.customerName.toLowerCase().includes(q);
+              return matchStatus && matchText;
+            });
+            container.innerHTML = renderBillsTableRows(filtered);
+            if (window.lucide) lucide.createIcons();
+          }
+
+          if (searchInput) searchInput.addEventListener('input', refreshBillsTable);
+
+          filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+              activeStatus = btn.getAttribute('data-status');
+              filterBtns.forEach(b => {
+                b.classList.remove('bg-brand-600', 'text-white');
+                b.classList.add('bg-slate-100', 'text-slate-700');
+              });
+              btn.classList.remove('bg-slate-100', 'text-slate-700');
+              btn.classList.add('bg-brand-600', 'text-white');
+              refreshBillsTable();
+            });
+          });
+        }
+
+        if (routeKey === 'pay-bill') {
+          const payForm = document.getElementById('pay-bill-form');
+          if (payForm) {
+            payForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const billId = document.getElementById('pb-bill-id').value.trim();
+              const name = document.getElementById('pb-name').value.trim();
+              const email = document.getElementById('pb-email').value.trim();
+              const amount = parseFloat(document.getElementById('pb-amount').value);
+              const methodEl = document.querySelector('input[name="pb-method"]:checked');
+              const method = methodEl ? methodEl.value : 'Card';
+              const txnId = 'TXN-' + Math.floor(1000000 + Math.random() * 9000000);
+              const today = new Date().toISOString().split('T')[0];
+
+              const bills = getBills();
+              const idx = bills.findIndex(b => b.id.toUpperCase() === billId.toUpperCase());
+              if (idx !== -1) {
+                bills[idx].status = 'Paid';
+                bills[idx].paidDate = today;
+                bills[idx].transactionId = txnId;
+                saveBills(bills);
+              }
+
+              addPaymentRecord({
+                billId,
+                name,
+                email,
+                amount,
+                method,
+                transactionId: txnId,
+                date: today
+              });
+
+              prefillBillId = '';
+              showToast('Bill payment recorded and status updated to Paid.', 'success');
+
+              openModal(`
+                <div class="p-6 sm:p-8 text-center space-y-5">
+                  <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center">
+                    <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+                  </div>
+                  <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Payment Recorded</span>
+                    <h3 class="text-2xl font-extrabold text-slate-900 mt-1">Payment Receipt</h3>
+                  </div>
+                  <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 text-left text-sm space-y-2">
+                    <div class="flex justify-between"><span class="text-slate-500">Transaction ID:</span><strong class="text-slate-900">${txnId}</strong></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Bill ID:</span><strong class="text-slate-900">${billId}</strong></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Customer:</span><strong class="text-slate-900">${name}</strong></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Method:</span><strong class="text-slate-900">${method}</strong></div>
+                    <div class="flex justify-between pt-2 border-t border-slate-200"><span class="font-bold text-slate-700">Amount:</span><strong class="text-emerald-600">$${amount.toFixed(2)}</strong></div>
+                  </div>
+                  <div class="flex justify-center gap-3">
+                    <button type="button" onclick="window.print()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100">Print</button>
+                    <button type="button" onclick="window.appActions.closeModalAndGo('bills')" class="px-5 py-2.5 rounded-xl bg-brand-600 text-white text-xs font-bold hover:bg-brand-700">View Bills</button>
+                  </div>
+                </div>
+              `);
+            });
+          }
+        }
+
+        if (routeKey === 'blog') {
+          const catBtns = document.querySelectorAll('.blog-cat-btn');
+          const grid = document.getElementById('blog-posts-grid');
+          catBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+              const cat = btn.getAttribute('data-category');
+              catBtns.forEach(b => {
+                b.classList.remove('bg-brand-600', 'text-white');
+                b.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+              });
+              btn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+              btn.classList.add('bg-brand-600', 'text-white');
+
+              const filtered = cat === 'All' ? BLOG_POSTS : BLOG_POSTS.filter(p => p.category === cat);
+              grid.innerHTML = renderBlogCards(filtered);
+              if (window.lucide) lucide.createIcons();
+            });
+          });
+        }
+
+        if (routeKey === 'account') {
+          const loginForm = document.getElementById('account-login-form');
+          if (loginForm) {
+            loginForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const name = document.getElementById('acc-name').value.trim();
+              const email = document.getElementById('acc-email').value.trim();
+              const state = document.getElementById('acc-state').value;
+              saveUser({ name, email, state });
+              showToast('Account profile saved.', 'success');
+              renderRoute();
+            });
+          }
+
+          const prefForm = document.getElementById('account-pref-form');
+          if (prefForm) {
+            prefForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const current = getUser();
+              if (!current) return;
+              const state = document.getElementById('acc-pref-state').value;
+              saveUser({ ...current, state });
+              showToast(`Service area updated to ${state}.`, 'success');
+              renderRoute();
+            });
+          }
+        }
+
+        if (routeKey === 'checkout') {
+          const coForm = document.getElementById('checkout-form');
+          if (coForm) {
+            coForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const name = document.getElementById('co-name').value.trim();
+              const state = document.getElementById('co-state').value;
+              const methodEl = document.querySelector('input[name="co-payment"]:checked');
+              const method = methodEl ? methodEl.value : 'Credit / Debit Card';
+              showToast(`Checkout verified for ${state} (Free delivery).`, 'success');
+              openModal(`
+                <div class="p-6 sm:p-8 text-center space-y-4">
+                  <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 mx-auto flex items-center justify-center">
+                    <i data-lucide="check" class="w-6 h-6"></i>
+                  </div>
+                  <h3 class="text-xl font-extrabold text-slate-900">Checkout Confirmed</h3>
+                  <p class="text-sm text-slate-600">
+                    <strong>${name}</strong> &bull; <strong>${state}</strong> (Free delivery) &bull; Payment: <strong>${method}</strong>.
+                  </p>
+                  <button type="button" onclick="window.appActions.closeModal()" class="px-6 py-2.5 rounded-xl bg-brand-600 text-white text-xs font-bold hover:bg-brand-700">Close</button>
+                </div>
+              `);
+            });
+          }
+        }
+
+        if (routeKey === 'contact') {
+          const contactForm = document.getElementById('contact-form');
+          if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+              e.preventDefault();
+              const name = document.getElementById('ct-name').value.trim();
+              const email = document.getElementById('ct-email').value.trim();
+              const subject = document.getElementById('ct-subject').value.trim();
+              const message = document.getElementById('ct-message').value.trim();
+              addInquiryRecord({ name, email, subject, message, date: new Date().toISOString() });
+              showToast(`Message received by HARSH CHAUHAN.`, 'success');
+              contactForm.reset();
+            });
+          }
+        }
+      }
+
+      // ==========================================
+      // 7. GLOBAL WINDOW ACTIONS & BOOTSTRAP
+      // ==========================================
+      window.appActions = {
+        closeModal,
+        closeModalAndGo(route) {
+          closeModal();
+          navigateTo(route);
+        },
+        goToPayBill(billId) {
+          closeModal();
+          prefillBillId = billId;
+          navigateTo('pay-bill');
+        },
+        fillPayBillForm(billId) {
+          const bill = getBills().find(b => b.id === billId);
+          if (!bill) return;
+          document.getElementById('pb-bill-id').value = bill.id;
+          document.getElementById('pb-name').value = bill.customerName;
+          document.getElementById('pb-email').value = bill.email;
+          document.getElementById('pb-amount').value = bill.amount.toFixed(2);
+          showToast(`Selected ${bill.id}`, 'info');
+        },
+        viewBillModal(billId) {
+          const bill = getBills().find(b => b.id === billId);
+          if (!bill) return;
+          openModal(`
+            <div class="p-6 sm:p-8 space-y-5">
+              <div class="flex items-start justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Statement Details</span>
+                  <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">${bill.id}</h3>
+                </div>
+                <button type="button" onclick="window.appActions.closeModal()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+                  <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+              </div>
+              <div class="grid grid-cols-2 gap-4 text-sm">
+                <div><span class="text-xs text-slate-400 block">Customer</span><strong class="text-slate-900">${bill.customerName}</strong></div>
+                <div><span class="text-xs text-slate-400 block">Account</span><strong class="text-slate-900">${bill.accountNumber}</strong></div>
+                <div><span class="text-xs text-slate-400 block">Period</span><strong class="text-slate-900">${bill.billingPeriod}</strong></div>
+                <div><span class="text-xs text-slate-400 block">Due Date</span><strong class="text-slate-900">${bill.dueDate}</strong></div>
+                <div class="col-span-2"><span class="text-xs text-slate-400 block">Description</span><span class="text-slate-700">${bill.description}</span></div>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between">
+                <span class="text-sm font-bold text-slate-700">Amount</span>
+                <span class="text-xl font-extrabold text-slate-900">$${bill.amount.toFixed(2)}</span>
+              </div>
+              <div class="flex justify-end gap-3 pt-2">
+                <button type="button" onclick="window.appActions.closeModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100">Close</button>
+                ${bill.status !== 'Paid' ? `
+                  <button type="button" onclick="window.appActions.goToPayBill('${bill.id}')" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow-sm">Pay Bill</button>
+                ` : ''}
+              </div>
+            </div>
+          `);
+        },
+        openBlogPost(postId) {
+          const post = BLOG_POSTS.find(p => p.id === postId);
+          if (!post) return;
+          openModal(`
+            <div class="p-6 sm:p-8 space-y-5">
+              <div class="flex items-start justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <span class="px-2.5 py-1 rounded-md bg-brand-50 text-brand-700 text-xs font-bold">${post.category}</span>
+                  <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2 leading-snug">${post.title}</h3>
+                  <p class="text-xs text-slate-500 mt-1">${post.date} &bull; ${post.readTime} &bull; ${post.author}</p>
+                </div>
+                <button type="button" onclick="window.appActions.closeModal()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 shrink-0">
+                  <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+              </div>
+              <div class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                ${post.content}
+              </div>
+              <div class="pt-4 border-t border-slate-100 flex justify-end">
+                <button type="button" onclick="window.appActions.closeModal()" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800">Close</button>
+              </div>
+            </div>
+          `);
+        },
+        logoutUser() {
+          saveUser(null);
+          showToast('Account profile reset.', 'info');
+          renderRoute();
+        }
+      };
+
+      window.addEventListener('hashchange', renderRoute);
+
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        document.getElementById('mobile-menu-drawer').classList.toggle('hidden');
+      });
+
+      window.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        if (!window.location.hash) {
+          window.location.hash = '#/home';
+        }
+        renderRoute();
+      });
+    })();
+  </script>
+</body>
+</html>
