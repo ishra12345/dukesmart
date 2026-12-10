@@ -3,28 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HARSH CHAUHAN | Generic 5W &amp; 10W LED Lighting</title>
-  <!-- Tailwind CSS -->
+  <title>HARSH CHAUHAN | Generic 5W &amp; 10W LED Bulbs &amp; Lighting Guide</title>
+  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <!-- Inter Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
-            brand: {
-              navy: '#0B132B',
-              royal: '#1E3A8A',
-              electric: '#2563EB',
-              sky: '#38BDF8',
-              surface: '#F4F8FD',
+            navy: {
+              950: '#060D1F',
+              900: '#0B132B',
+              800: '#101D42',
+            },
+            royal: {
+              800: '#1E3A8A',
+              700: '#1D4ED8',
+              600: '#2563EB',
+              500: '#3B82F6',
+              100: '#DBEAFE',
+              50: '#EFF6FF',
             }
           }
         }
@@ -34,91 +39,87 @@
   <style>
     body {
       font-family: 'Inter', sans-serif;
-      background-color: #F4F8FD;
+      background-color: #F4F7FC;
       color: #0F172A;
       overflow-x: hidden;
     }
-    h1, h2, h3, h4, .font-display {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    /* Custom blue scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #EFF6FF;
+      background: #E2E8F0;
     }
     ::-webkit-scrollbar-thumb {
-      background: #93C5FD;
+      background: #1D4ED8;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #2563EB;
+      background: #0B132B;
     }
   </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-blue-200 selection:text-blue-950">
 
   <!-- Top Utility Bar -->
-  <div class="bg-[#0B132B] text-blue-100 text-xs py-2.5 px-4 border-b border-blue-900/80">
+  <div class="bg-[#060D1F] text-blue-100 text-xs py-2 px-4 border-b border-blue-500/20">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-      <div class="flex items-center gap-2">
-        <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
-        <span>Free Delivery in North Carolina, South Carolina, Florida, Indiana, Ohio &amp; Kentucky</span>
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3">
+        <span class="inline-flex items-center gap-1.5 font-semibold text-sky-300">
+          <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+          HARSH CHAUHAN
+        </span>
+        <span class="text-blue-400/50 hidden md:inline">|</span>
+        <span class="hidden md:inline text-blue-200/85">H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</span>
       </div>
-      <div class="flex items-center gap-4">
-        <a href="tel:+919050446640" class="hover:text-sky-300 transition-colors font-medium">+91 90504 46640</a>
-        <span class="text-blue-700">|</span>
-        <a href="mailto:support@kanhaandsons.com" class="hover:text-sky-300 transition-colors font-medium">support@kanhaandsons.com</a>
+      <div class="flex items-center gap-4 font-medium">
+        <a href="tel:+919050446640" class="hover:text-sky-300 transition-colors">+91 90504 46640</a>
+        <span class="text-blue-400/50">|</span>
+        <a href="mailto:support@kanhaandsons.com" class="hover:text-sky-300 transition-colors">support@kanhaandsons.com</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Header Navigation (Home, Bills, Pay Bill, Blog, Shop, Account, Cart, Contact Button) -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-blue-100 shadow-sm">
+  <!-- Main Sticky Header Menu -->
+  <header class="sticky top-0 z-40 bg-[#0B132B]/95 backdrop-blur-md text-white border-b border-blue-500/25 shadow-lg">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
-        <!-- Brand Logo -->
-        <a href="/" data-route="/" class="nav-link flex items-center gap-3 group focus:outline-none">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#1E3A8A] to-[#2563EB] flex items-center justify-center text-sky-300 shadow-md group-hover:scale-105 transition-transform">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <div class="flex items-center justify-between h-20 gap-3">
+        <!-- Brand Identity -->
+        <a href="/" data-route="/" class="nav-link flex items-center gap-3 group shrink-0 focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#2563EB] via-[#1D4ED8] to-[#1E3A8A] flex items-center justify-center text-white border border-sky-300/35 shadow-md group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6 text-sky-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
             </svg>
           </div>
           <div>
-            <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-[#0B132B] block leading-none">HARSH CHAUHAN</span>
-            <span class="text-[11px] font-semibold tracking-widest uppercase text-[#2563EB] mt-1 block">Generic LED Lighting</span>
+            <span class="font-extrabold text-lg sm:text-xl tracking-tight text-white block leading-none">HARSH CHAUHAN</span>
+            <span class="text-[11px] font-semibold tracking-wider uppercase text-sky-300 mt-1 block">5W &amp; 10W Generic LED</span>
           </div>
         </a>
 
-        <!-- Desktop Header Menu -->
-        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Main Navigation">
-          <a href="/" data-route="/" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors">Home</a>
-          <a href="/bills" data-route="/bills" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors">Bills</a>
-          <a href="/pay-bill" data-route="/pay-bill" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors">Pay Bill</a>
-          <a href="/blog" data-route="/blog" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors">Blog</a>
-          <a href="/shop" data-route="/shop" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors">Shop</a>
-          <a href="/account" data-route="/account" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors">Account</a>
-          <a href="/cart" data-route="/cart" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-[#2563EB] hover:bg-blue-50 transition-colors inline-flex items-center gap-1.5">
+        <!-- Desktop Header Menu: Home, Bills, Pay Bill, Blog, Shop, Account, Cart -->
+        <nav class="hidden xl:flex items-center gap-1" aria-label="Primary Header Menu">
+          <a href="/" data-route="/" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Home</a>
+          <a href="/bills" data-route="/bills" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Bills</a>
+          <a href="/pay-bill" data-route="/pay-bill" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Pay Bill</a>
+          <a href="/blog" data-route="/blog" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Blog</a>
+          <a href="/shop" data-route="/shop" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Shop</a>
+          <a href="/account" data-route="/account" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Account</a>
+          <a href="/cart" data-route="/cart" class="nav-link inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">
             <span>Cart</span>
-            <span id="desktop-cart-badge" class="inline-flex items-center justify-center px-2 py-0.5 text-xs font-bold rounded-full bg-[#2563EB] text-white">0</span>
+            <span id="header-cart-badge" class="px-2 py-0.5 rounded-full text-xs font-bold bg-[#2563EB] text-white">0</span>
           </a>
         </nav>
 
-        <!-- Right Contact Button & Mobile Menu Toggle -->
-        <div class="flex items-center gap-2 sm:gap-3">
-          <a href="/cart" data-route="/cart" class="nav-link lg:hidden relative p-2.5 rounded-xl bg-blue-50 text-[#1E3A8A] hover:bg-blue-100 transition-colors" aria-label="Cart">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+        <!-- Contact Button & Mobile Drawer Toggle -->
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="/contact" data-route="/contact" class="nav-link inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-[#2563EB] hover:bg-[#3B82F6] text-white border border-sky-300/30 shadow-md transition-all">
+            <svg class="w-4 h-4 text-sky-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
             </svg>
-            <span id="mobile-cart-badge" class="absolute -top-1 -right-1 w-5 h-5 flex items-center justify-center text-[11px] font-bold rounded-full bg-[#2563EB] text-white">0</span>
+            <span>Contact</span>
           </a>
 
-          <a href="/contact" data-route="/contact" class="nav-link inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold bg-[#2563EB] text-white hover:bg-[#1E3A8A] shadow-sm transition-all">
-            Contact
-          </a>
-
-          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 focus:outline-none" aria-label="Toggle Menu">
+          <button id="mobile-menu-btn" type="button" class="xl:hidden p-2.5 rounded-xl text-blue-100 hover:text-white hover:bg-blue-800/60 focus:outline-none" aria-label="Toggle Navigation Drawer">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -127,461 +128,359 @@
       </div>
     </div>
 
-    <!-- Mobile Drawer Menu -->
-    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-blue-100 px-4 pt-3 pb-5 space-y-1 shadow-lg">
-      <a href="/" data-route="/" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Home</a>
-      <a href="/bills" data-route="/bills" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Bills</a>
-      <a href="/pay-bill" data-route="/pay-bill" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Pay Bill</a>
-      <a href="/blog" data-route="/blog" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Blog</a>
-      <a href="/shop" data-route="/shop" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Shop</a>
-      <a href="/account" data-route="/account" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Account</a>
-      <a href="/cart" data-route="/cart" class="nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-800 hover:bg-blue-50">Cart</a>
-      <a href="/contact" data-route="/contact" class="nav-link block px-4 py-3 rounded-xl text-base font-semibold bg-[#2563EB] text-white text-center mt-2">Contact</a>
+    <!-- Responsive Mobile Drawer with Exact Same Header Links -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-[#060D1F] border-t border-blue-500/25 px-4 pt-3 pb-5 space-y-1.5 shadow-2xl">
+      <a href="/" data-route="/" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Home</a>
+      <a href="/bills" data-route="/bills" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Bills</a>
+      <a href="/pay-bill" data-route="/pay-bill" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Pay Bill</a>
+      <a href="/blog" data-route="/blog" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Blog</a>
+      <a href="/shop" data-route="/shop" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Shop</a>
+      <a href="/account" data-route="/account" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Account</a>
+      <a href="/cart" data-route="/cart" class="nav-link flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">
+        <span>Cart</span>
+        <span id="mobile-cart-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#2563EB] text-white">0</span>
+      </a>
+      <a href="/contact" data-route="/contact" class="nav-link block text-center px-4 py-3 rounded-xl text-sm font-bold bg-[#2563EB] text-white mt-2">Contact</a>
     </div>
   </header>
 
-  <!-- Dynamic Main View Container -->
-  <main id="app-root" class="flex-grow">
-    <!-- Rendered dynamically by JS router -->
-  </main>
-
-  <!-- Toast Notification Container -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
-
-  <!-- Quick View Specification Modal (No forms) -->
-  <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0B132B]/70 backdrop-blur-sm p-4">
-    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-blue-100 relative">
-      <button id="close-modal-btn" type="button" class="absolute top-5 right-5 p-2 rounded-full bg-blue-50 text-[#1E3A8A] hover:bg-blue-100 transition-colors" aria-label="Close">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-      <div id="quickview-content"></div>
-    </div>
+  <!-- Live Status Banner (Non-blocking UI notification box) -->
+  <div id="status-toast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-[#0B132B] text-white border border-sky-400/40 rounded-2xl shadow-2xl px-4 py-3.5 text-xs sm:text-sm flex items-center justify-between gap-3">
+    <span id="status-toast-text" class="font-medium text-blue-50"></span>
+    <button type="button" onclick="hideToast()" class="text-sky-300 hover:text-white font-bold px-1.5" aria-label="Close notification">✕</button>
   </div>
 
-  <!-- Deep Navy & Royal Blue Footer -->
-  <footer class="bg-[#0B132B] text-blue-100 border-t border-blue-900 mt-16">
+  <!-- Dynamic Page View Container -->
+  <main id="app-root" class="flex-grow">
+    <!-- Rendered dynamically by router -->
+  </main>
+
+  <!-- Royal Blue & Deep Navy Footer -->
+  <footer class="bg-[#0B132B] text-blue-100 border-t border-blue-500/25 mt-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-        <!-- Brand & Contact Information -->
-        <div class="lg:col-span-2 space-y-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <!-- Brand & Contact Column -->
+        <div class="lg:col-span-5 space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-[#2563EB] flex items-center justify-center text-white font-bold shadow-md">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-              </svg>
-            </div>
+            <div class="w-10 h-10 rounded-xl bg-[#2563EB] flex items-center justify-center text-white font-extrabold text-base">HC</div>
             <div>
-              <h2 class="font-display font-extrabold text-xl text-white tracking-tight">HARSH CHAUHAN</h2>
-              <p class="text-xs text-sky-300">Unbranded Generic 5W &amp; 10W LED Bulbs</p>
+              <h2 class="font-extrabold text-xl text-white">HARSH CHAUHAN</h2>
+              <p class="text-xs text-sky-300 font-semibold">Generic 5W &amp; 10W LED Bulbs &amp; Utility Guides</p>
             </div>
           </div>
-
-          <div class="space-y-3 text-sm text-blue-200/90 pt-2">
-            <p class="flex items-start gap-2.5">
-              <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-              <span>H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</span>
-            </p>
-            <p class="flex items-center gap-2.5">
-              <svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-              </svg>
-              <a href="tel:+919050446640" class="hover:text-sky-300 transition-colors">+91 90504 46640</a>
-            </p>
-            <p class="flex items-center gap-2.5">
-              <svg class="w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-              </svg>
-              <a href="mailto:support@kanhaandsons.com" class="hover:text-sky-300 transition-colors">support@kanhaandsons.com</a>
-            </p>
+          <p class="text-xs sm:text-sm text-blue-200/85 leading-relaxed">
+            Unbranded generic 5 Watt and 10 Watt LED bulbs curated for everyday household and commercial lighting, paired with clear informational guides for electricity bills and lighting selection.
+          </p>
+          <div class="bg-[#101D42] border border-blue-500/25 rounded-2xl p-4 text-xs space-y-1.5 text-blue-100">
+            <p><strong class="text-sky-300">Name:</strong> HARSH CHAUHAN</p>
+            <p><strong class="text-sky-300">Address:</strong> H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
+            <p><strong class="text-sky-300">Mobile Number:</strong> <a href="tel:+919050446640" class="underline hover:text-sky-300">+91 90504 46640</a></p>
+            <p><strong class="text-sky-300">Email:</strong> <a href="mailto:support@kanhaandsons.com" class="underline hover:text-sky-300">support@kanhaandsons.com</a></p>
           </div>
         </div>
 
-        <!-- Footer Column 1: Shop -->
-        <div>
-          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Shop</h3>
+        <!-- Shop Footer Group -->
+        <div class="lg:col-span-3">
+          <h3 class="font-bold text-sky-300 text-xs uppercase tracking-wider mb-4">Shop</h3>
           <ul class="space-y-2.5 text-sm">
-            <li><a href="/shop" data-route="/shop" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Shop All</a></li>
-            <li><a href="/cart" data-route="/cart" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Cart</a></li>
-            <li><a href="/account" data-route="/account" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Account</a></li>
-            <li><a href="/checkout" data-route="/checkout" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Checkout</a></li>
+            <li><a href="/shop" data-route="/shop" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Shop All</a></li>
+            <li><a href="/cart" data-route="/cart" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Cart</a></li>
+            <li><a href="/account" data-route="/account" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Account</a></li>
+            <li><a href="/checkout" data-route="/checkout" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Checkout</a></li>
           </ul>
         </div>
 
-        <!-- Footer Column 2: Company & Policies -->
-        <div>
-          <h3 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Company &amp; Policies</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="/about" data-route="/about" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">About Us</a></li>
-            <li><a href="/contact" data-route="/contact" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Contact Us</a></li>
-            <li><a href="/how-it-works" data-route="/how-it-works" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">How It Works</a></li>
-            <li><a href="/privacy-policy" data-route="/privacy-policy" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Privacy Policy</a></li>
-            <li><a href="/terms" data-route="/terms" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Terms &amp; Conditions</a></li>
-            <li><a href="/disclaimer" data-route="/disclaimer" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Disclaimer</a></li>
-            <li><a href="/shipping-policy" data-route="/shipping-policy" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">Shipping Policy</a></li>
-            <li><a href="/return-policy" data-route="/return-policy" class="nav-link text-blue-200/85 hover:text-sky-300 transition-colors">30-Day Return Policy</a></li>
+        <!-- Company & Policies Footer Group -->
+        <div class="lg:col-span-4">
+          <h3 class="font-bold text-sky-300 text-xs uppercase tracking-wider mb-4">Company &amp; Policies</h3>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+            <li><a href="/about" data-route="/about" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">About Us</a></li>
+            <li><a href="/contact" data-route="/contact" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Contact Us</a></li>
+            <li><a href="/how-it-works" data-route="/how-it-works" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">How It Works</a></li>
+            <li><a href="/privacy-policy" data-route="/privacy-policy" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Privacy Policy</a></li>
+            <li><a href="/terms" data-route="/terms" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Terms &amp; Conditions</a></li>
+            <li><a href="/disclaimer" data-route="/disclaimer" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Disclaimer</a></li>
+            <li><a href="/shipping-policy" data-route="/shipping-policy" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">Shipping Policy</a></li>
+            <li><a href="/return-policy" data-route="/return-policy" class="nav-link text-blue-100 hover:text-sky-300 transition-colors">30-Day Return Policy</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="border-t border-blue-900/80 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-300/80">
+      <div class="border-t border-blue-500/20 mt-12 pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-300/80">
         <p>&copy; 2026 HARSH CHAUHAN. All rights reserved.</p>
-        <div class="flex items-center gap-3">
-          <span class="px-3 py-1 rounded-full bg-blue-950 border border-blue-800 text-sky-300">Generic 5W &amp; 10W LED Catalog</span>
-          <span class="px-3 py-1 rounded-full bg-blue-950 border border-blue-800 text-blue-200">Zero-Cost Delivery Zones</span>
-        </div>
+        <p>Generic 5W &amp; 10W LED Lighting • Informational Bill &amp; Lighting Guides</p>
       </div>
     </div>
   </footer>
 
-  <!-- Application Logic & Clean Pathname Router -->
+  <!-- Client-Side Application & Routing Script -->
   <script>
     // =========================================================================
-    // 1. PRODUCT CATALOG (10 Generic Unbranded 5W & 10W LED Bulbs with Real Photos)
+    // 1. REAL UNBRANDED LED BULB PHOTOGRAPHY & SVG FALLBACK
     // =========================================================================
-    const BULB_IMAGES = [
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHMwxSWVGNSKVgfpms8_MpxHYpDXA6Gj84gLeFWrOusg&s=10',
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQryYLsF8CV8fyu9LU4bX6sfykarrmtOZZNQqmSipPXg&s=10',
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ6DDrYF7fMWbJKY8seC-JFKJsqTYsvLjL_IeXavR1DQ&s',
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRalwVsUL9pSy48JaURpi8bsvNkvO-TL-OpH9LAczE07g&s=10',
-      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0af1QWDqgWPcR9cYCPNzDMaspu_i0i1BitK3eDFeKmw&s=10'
+    const BULB_PHOTOS = [
+      'https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTIQG_r5YsNaZ0OceEcTILbgLEfYW3ED5652drIuTJjVNjBOcYiGm_ZtVDhYZ8QWGdsw_kdnv7TXK_IxWY',
+      'https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTDuk8c9rdY0Pcfasd1Vzhfem4CW0Uxw4LObwaJ6LwPetlRzWIt7oe8jU-cNV26-BvLg8M5XfAyh5rRX1M',
+      'https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSmbv25vqM-Pq-Jf9SCI6OV-O4hHpOSrfUiMSRTMc8AqBKUr9mt9Xr8VVUgx2MchYvvoEQ6r_oDC-5kCb8',
+      'https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcThA90P4W4i1jqOckh-h3UGpfngQ7rQ3jbE05mySBHCPq11XVnB6ivZWhJ0yR0xlKR6n_MBBMkkOBn5c2M'
     ];
 
-    const PRODUCTS = [
-      {
-        id: 'gen-5w-daylight-b22',
-        name: 'Generic 5W Cool Daylight LED Bulb (B22)',
-        wattage: '5 Watt',
-        lumens: '475 lm',
-        colorTemp: '6500K Cool Daylight',
-        baseType: 'B22 Bayonet',
-        lifespan: '25,000 Hours',
-        price: 4.99,
-        image: BULB_IMAGES[0],
-        description: 'Unbranded generic 5 Watt cool daylight LED bulb featuring a B22 bayonet cap and flicker-free constant-current driver for clear room illumination.'
-      },
-      {
-        id: 'gen-5w-warm-e27',
-        name: 'Generic 5W Warm White LED Bulb (E27)',
-        wattage: '5 Watt',
-        lumens: '450 lm',
-        colorTemp: '2700K Warm White',
-        baseType: 'E27 Screw',
-        lifespan: '25,000 Hours',
-        price: 5.29,
-        image: BULB_IMAGES[1],
-        description: 'Unbranded generic 5 Watt warm white screw-base LED bulb engineered for restful bedroom, living lounge, and bedside table fixtures.'
-      },
-      {
-        id: 'gen-5w-neutral-globe',
-        name: 'Generic 5W Neutral White Globe LED Bulb',
-        wattage: '5 Watt',
-        lumens: '465 lm',
-        colorTemp: '4000K Neutral White',
-        baseType: 'B22 Bayonet',
-        lifespan: '25,000 Hours',
-        price: 5.49,
-        image: BULB_IMAGES[2],
-        description: 'Balanced 4000K neutral white generic 5 Watt LED globe bulb providing natural color rendering without harsh glare.'
-      },
-      {
-        id: 'gen-5w-candle-e14',
-        name: 'Generic 5W Candle Tip LED Bulb (E14)',
-        wattage: '5 Watt',
-        lumens: '430 lm',
-        colorTemp: '3000K Soft Warm',
-        baseType: 'E14 Small Screw',
-        lifespan: '25,000 Hours',
-        price: 5.79,
-        image: BULB_IMAGES[4],
-        description: 'Slim generic 5 Watt candle-tip LED bulb designed for wall sconces, decorative lamps, and multi-bulb fixtures.'
-      },
-      {
-        id: 'gen-5w-frosted-saver',
-        name: 'Generic 5W Frosted Energy Saver LED Bulb',
-        wattage: '5 Watt',
-        lumens: '480 lm',
-        colorTemp: '6500K Daylight',
-        baseType: 'E27 Screw',
-        lifespan: '25,000 Hours',
-        price: 5.19,
-        image: BULB_IMAGES[3],
-        description: 'High-efficiency frosted polycarbonate generic 5 Watt LED bulb delivering wide omnidirectional light with 85% power reduction.'
-      },
-      {
-        id: 'gen-10w-daylight-b22',
-        name: 'Generic 10W High-Lumen Daylight LED Bulb (B22)',
-        wattage: '10 Watt',
-        lumens: '1020 lm',
-        colorTemp: '6500K Cool Daylight',
-        baseType: 'B22 Bayonet',
-        lifespan: '25,000 Hours',
-        price: 7.49,
-        image: BULB_IMAGES[3],
-        description: 'Unbranded generic 10 Watt high-lumen cool daylight LED bulb built for primary room lighting, kitchens, and home study workspaces.'
-      },
-      {
-        id: 'gen-10w-warm-e27',
-        name: 'Generic 10W Warm White Home LED Bulb (E27)',
-        wattage: '10 Watt',
-        lumens: '980 lm',
-        colorTemp: '2700K Warm White',
-        baseType: 'E27 Screw',
-        lifespan: '25,000 Hours',
-        price: 7.79,
-        image: BULB_IMAGES[1],
-        description: 'Unbranded generic 10 Watt warm white screw-base LED bulb combining high 980-lumen brightness with a relaxing golden glow.'
-      },
-      {
-        id: 'gen-10w-widebeam-diffuser',
-        name: 'Generic 10W Wide-Beam Diffuser LED Bulb',
-        wattage: '10 Watt',
-        lumens: '1000 lm',
-        colorTemp: '6500K Daylight',
-        baseType: 'B22 Bayonet',
-        lifespan: '25,000 Hours',
-        price: 7.99,
-        image: BULB_IMAGES[0],
-        description: 'Engineered with a 240-degree optical diffuser dome, this generic 10 Watt LED bulb eliminates dark shadows in larger rooms.'
-      },
-      {
-        id: 'gen-10w-natural-studio',
-        name: 'Generic 10W Natural White Studio LED Bulb',
-        wattage: '10 Watt',
-        lumens: '1010 lm',
-        colorTemp: '4000K Neutral White',
-        baseType: 'E27 Screw',
-        lifespan: '25,000 Hours',
-        price: 8.29,
-        image: BULB_IMAGES[2],
-        description: 'Crisp 4000K neutral white generic 10 Watt LED bulb offering high color accuracy for reading desks, studios, and utility spaces.'
-      },
-      {
-        id: 'gen-10w-aluminum-core',
-        name: 'Generic 10W Heavy-Duty Aluminum Core LED Bulb',
-        wattage: '10 Watt',
-        lumens: '1050 lm',
-        colorTemp: '6500K Cool Daylight',
-        baseType: 'B22 Bayonet',
-        lifespan: '25,000 Hours',
-        price: 8.79,
-        image: BULB_IMAGES[4],
-        description: 'Reinforced thermal-grade aluminum inner heatsink generic 10 Watt LED bulb built for extended continuous daily operation and surge protection.'
-      }
-    ];
-
-    // Free Delivery Service Areas Data
-    const SERVICE_AREAS = [
-      { state: 'North Carolina', tag: 'Free delivery', code: 'NC', transit: '1–2 Business Days' },
-      { state: 'South Carolina', tag: 'Free delivery', code: 'SC', transit: '1–2 Business Days' },
-      { state: 'Florida', tag: 'Free delivery', code: 'FL', transit: '2–3 Business Days' },
-      { state: 'Indiana', tag: 'Free delivery', code: 'IN', transit: '2–3 Business Days' },
-      { state: 'Ohio', tag: 'Free delivery', code: 'OH', transit: '2–3 Business Days' },
-      { state: 'Kentucky', tag: 'Free delivery', code: 'KY', transit: '1–3 Business Days' }
-    ];
-
-    // Informational Reference Invoices for /bills (Read-only archive, zero pay buttons)
-    const REFERENCE_BILLS = [
-      { id: 'REF-2026-4108', date: 'Dec 01, 2026', items: '4x Generic 10W High-Lumen Daylight LED Bulb (B22)', region: 'North Carolina', total: 29.96, status: 'Dispatched' },
-      { id: 'REF-2026-4142', date: 'Dec 04, 2026', items: '6x Generic 5W Warm White LED Bulb (E27)', region: 'Florida', total: 31.74, status: 'Delivered' },
-      { id: 'REF-2026-4189', date: 'Dec 07, 2026', items: '3x Generic 10W Wide-Beam Diffuser LED Bulb, 2x Generic 5W Neutral White Globe LED Bulb', region: 'Ohio', total: 34.95, status: 'In Transit' },
-      { id: 'REF-2026-4215', date: 'Dec 10, 2026', items: '5x Generic 10W Heavy-Duty Aluminum Core LED Bulb', region: 'Kentucky', total: 43.95, status: 'Scheduled' }
-    ];
-
-    // Informational Lighting Guides for /blog (4 Comprehensive Articles, Zero Forms)
-    const BLOG_ARTICLES = [
-      {
-        id: 'guide-5w-vs-10w',
-        category: 'Wattage Sizing Guide',
-        readTime: '4 Min Read',
-        date: 'December 2026',
-        title: '5W vs. 10W Generic LED Bulbs: How to Match Lumen Output to Room Size',
-        summary: 'Selecting the right LED wattage prevents under-lit workspaces and over-lit bedrooms. Learn how lumen density translates across common household rooms.',
-        paragraphs: [
-          'Modern generic LED bulbs measure true brightness in lumens rather than raw electrical watts. A 5 Watt generic LED bulb delivers between 430 and 480 lumens—matching the illumination of a traditional 40 Watt incandescent bulb while consuming nearly 85% less electricity.',
-          'For bedrooms, hallways, nightstands, and decorative wall sconces, 5W generic LEDs create a calm, glare-free atmosphere. In contrast, 10 Watt generic LED bulbs output 980 to 1,050 lumens, making them ideal for living rooms, kitchens, home offices, and larger spaces requiring crisp visibility.'
-        ]
-      },
-      {
-        id: 'guide-kelvin-temperature',
-        category: 'Color Temperature',
-        readTime: '5 Min Read',
-        date: 'December 2026',
-        title: 'Understanding 2700K Warm White, 4000K Neutral White & 6500K Cool Daylight',
-        summary: 'Kelvin ratings determine the visual mood and alertness level of your indoor environment. Here is how each spectrum performs in daily life.',
-        paragraphs: [
-          'Color temperature is measured on the Kelvin (K) scale. Warm White bulbs (2700K–3000K) emit a gentle amber-gold tone that encourages evening relaxation in lounges and bedrooms. Neutral White (4000K) bridges warm and cool light for balanced natural color rendering.',
-          'Cool Daylight bulbs (6500K) replicate bright midday sunlight, enhancing contrast and visual focus in kitchens, study desks, garages, and utility areas.'
-        ]
-      },
-      {
-        id: 'guide-socket-bases',
-        category: 'Fixture Compatibility',
-        readTime: '3 Min Read',
-        date: 'December 2026',
-        title: 'B22 Bayonet, E27 Standard Screw & E14 Candle Bases Explained',
-        summary: 'Before selecting generic replacement bulbs, identifying your lamp socket cap ensures an effortless, secure mechanical fit.',
-        paragraphs: [
-          'The B22 bayonet cap features two side pins that lock into place with a simple push-and-twist motion, widely used in ceiling pendants and wall holders. The E27 Edison screw features a 27mm threaded metal base commonly installed in table lamps and modern ceiling fixtures.',
-          'For compact chandeliers, decorative sconces, and accent lamps, the narrower 14mm E14 small screw base accommodates slim candle-tip generic LED bulbs without protruding past the lampshade.'
-        ]
-      },
-      {
-        id: 'guide-thermal-lifespan',
-        category: 'Engineering & Longevity',
-        readTime: '4 Min Read',
-        date: 'December 2026',
-        title: 'How Aluminum-Core Heat Dissipation & Surge Protection Extend LED Lifespan to 25,000 Hours',
-        summary: 'Thermal management is the primary factor behind consistent lumen maintenance over years of daily switching.',
-        paragraphs: [
-          'While LED diodes run significantly cooler than filament lamps, the internal constant-current IC driver generates heat at the base of the bulb. Generic LED bulbs built with aluminum-clad thermal cores draw heat away from the diodes into the outer housing.',
-          'Combined with integrated voltage surge protection and flicker-free rectification, proper thermal engineering prevents premature lumen depreciation and protects eye comfort during long reading or work sessions.'
-        ]
-      }
-    ];
-
-    // =========================================================================
-    // 2. APPLICATION STATE & IMAGE FALLBACK HELPER
-    // =========================================================================
-    let state = {
-      currentRoute: '/',
-      cart: [
-        { productId: 'gen-5w-daylight-b22', qty: 2 },
-        { productId: 'gen-10w-daylight-b22', qty: 2 }
-      ],
-      shopFilter: 'ALL',
-      heroSlide: 0,
-      selectedDeliveryState: 'North Carolina',
-      orderLogged: false,
-      lastReferenceCode: ''
-    };
-
-    // SVG bulb fallback handler when an external image fails to load
-    function handleBulbImgError(imgEl, wattageLabel) {
-      imgEl.onerror = null;
-      const svgFallback = `
-        <div class="w-full h-full bg-gradient-to-br from-[#0B132B] via-[#1E3A8A] to-[#2563EB] flex flex-col items-center justify-center p-4 text-center">
-          <svg class="w-16 h-16 text-sky-300 drop-shadow" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+    function buildBulbSvgFallback(wattage, title) {
+      const safeTitle = String(title || 'Generic LED Bulb').replace(/</g, '&lt;');
+      const safeWatt = String(wattage || '5W').replace(/</g, '&lt;');
+      return `
+        <div class="w-full h-full bg-gradient-to-br from-[#0B132B] via-[#1E3A8A] to-[#2563EB] flex flex-col items-center justify-center p-5 text-center text-white">
+          <svg class="w-16 h-16 text-sky-200 mb-2" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 38c-4.5-3.4-7-8.4-7-14a17 17 0 0134 0c0 5.6-2.5 10.6-7 14-2.2 1.7-3.5 4-4 6.5H26c-.5-2.5-1.8-4.8-4-6.5z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M25 50h14M27 55h10" />
+            <circle cx="32" cy="24" r="6" class="text-sky-300" />
           </svg>
-          <span class="mt-2 text-xs font-display font-bold text-white tracking-wide">${wattageLabel} Generic LED</span>
-        </div>
-      `;
-      imgEl.parentElement.innerHTML = svgFallback;
-    }
-
-    function renderBulbImageBox(product, heightClass = 'h-48') {
-      return `
-        <div class="relative w-full ${heightClass} rounded-2xl overflow-hidden bg-blue-950/10 flex items-center justify-center">
-          <img
-            src="${product.image}"
-            alt="${product.name}"
-            loading="lazy"
-            onerror="handleBulbImgError(this, '${product.wattage}')"
-            class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-[#0B132B]/40 via-transparent to-transparent pointer-events-none"></div>
-          <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-[#0B132B]/85 backdrop-blur-sm text-sky-300 font-display font-extrabold text-[11px] tracking-wide shadow">
-            ${product.wattage}
-          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-white/15 text-sky-200 text-xs font-bold mb-1">${safeWatt} Unbranded</span>
+          <span class="text-xs font-semibold text-white/95 line-clamp-2">${safeTitle}</span>
         </div>
       `;
     }
 
+    function handleBulbImageError(imgEl, wattage, title) {
+      imgEl.onerror = null;
+      if (imgEl.parentElement) {
+        imgEl.parentElement.innerHTML = buildBulbSvgFallback(wattage, title);
+      }
+    }
+
     // =========================================================================
-    // 3. CLEAN URL ROUTING WITHOUT '#' SYMBOL
+    // 2. 10 GENERIC UNBRANDED LED BULB PRODUCTS (5 WATT & 10 WATT ONLY)
     // =========================================================================
-    const VALID_ROUTES = [
-      '/', '/bills', '/pay-bill', '/blog', '/shop', '/account', '/cart', '/checkout',
-      '/contact', '/about', '/how-it-works', '/privacy-policy',
-      '/terms', '/disclaimer', '/shipping-policy', '/return-policy'
+    const LED_PRODUCTS = [
+      {
+        id: 'led-5w-01',
+        name: 'Generic 5 Watt Cool White LED Bulb — Pack of 1',
+        wattage: '5 Watt',
+        wattsNum: 5,
+        price: 4.50,
+        lumen: '450 lm',
+        colorTemp: '6500K Cool White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[0],
+        summary: 'Unbranded 5 Watt LED bulb with polycarbonate dome and aluminum heat sink for hallways and study corners.'
+      },
+      {
+        id: 'led-5w-02',
+        name: 'Generic 5 Watt Warm White LED Bulb — Pack of 1',
+        wattage: '5 Watt',
+        wattsNum: 5,
+        price: 4.50,
+        lumen: '430 lm',
+        colorTemp: '2700K Warm White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[1],
+        summary: 'Unbranded 5 Watt warm-tone LED bulb offering soft ambient illumination for bedrooms and lounges.'
+      },
+      {
+        id: 'led-5w-03',
+        name: 'Generic 5 Watt Daylight LED Bulb — Twin Pack',
+        wattage: '5 Watt',
+        wattsNum: 5,
+        price: 8.50,
+        lumen: '460 lm per bulb',
+        colorTemp: '5700K Daylight',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[2],
+        summary: 'Two unbranded 5 Watt daylight LED bulbs suited to utility closets, passages, and compact fixtures.'
+      },
+      {
+        id: 'led-5w-04',
+        name: 'Generic 5 Watt Low-Glare LED Bulb — Pack of 2',
+        wattage: '5 Watt',
+        wattsNum: 5,
+        price: 8.75,
+        lumen: '445 lm per bulb',
+        colorTemp: '4000K Neutral White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[3],
+        summary: 'Twin unbranded 5 Watt neutral white LED bulbs with diffused cover for balanced eye comfort.'
+      },
+      {
+        id: 'led-5w-05',
+        name: 'Generic 5 Watt Utility LED Bulb — Pack of 4',
+        wattage: '5 Watt',
+        wattsNum: 5,
+        price: 16.00,
+        lumen: '450 lm per bulb',
+        colorTemp: '6000K Cool Daylight',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[0],
+        summary: 'Four-bulb unbranded 5 Watt value set designed for consistent low-wattage home lighting.'
+      },
+      {
+        id: 'led-10w-06',
+        name: 'Generic 10 Watt Cool White LED Bulb — Pack of 1',
+        wattage: '10 Watt',
+        wattsNum: 10,
+        price: 6.50,
+        lumen: '950 lm',
+        colorTemp: '6500K Cool White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[1],
+        summary: 'Unbranded 10 Watt bright cool white LED bulb built for living rooms, kitchens, and workspaces.'
+      },
+      {
+        id: 'led-10w-07',
+        name: 'Generic 10 Watt Warm White LED Bulb — Pack of 1',
+        wattage: '10 Watt',
+        wattsNum: 10,
+        price: 6.50,
+        lumen: '920 lm',
+        colorTemp: '3000K Warm White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[2],
+        summary: 'Unbranded 10 Watt warm white LED bulb providing inviting, high-output light for family rooms.'
+      },
+      {
+        id: 'led-10w-08',
+        name: 'Generic 10 Watt Daylight LED Bulb — Twin Pack',
+        wattage: '10 Watt',
+        wattsNum: 10,
+        price: 12.25,
+        lumen: '960 lm per bulb',
+        colorTemp: '5700K Daylight',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[3],
+        summary: 'Two unbranded 10 Watt daylight LED bulbs delivering crisp wide-beam output for daily tasks.'
+      },
+      {
+        id: 'led-10w-09',
+        name: 'Generic 10 Watt Neutral White LED Bulb — Pack of 2',
+        wattage: '10 Watt',
+        wattsNum: 10,
+        price: 12.50,
+        lumen: '940 lm per bulb',
+        colorTemp: '4000K Neutral White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[0],
+        summary: 'Twin unbranded 10 Watt neutral white LED bulbs with thermal-dissipating body for steady output.'
+      },
+      {
+        id: 'led-10w-10',
+        name: 'Generic 10 Watt High-Output LED Bulb — Pack of 4',
+        wattage: '10 Watt',
+        wattsNum: 10,
+        price: 23.50,
+        lumen: '950 lm per bulb',
+        colorTemp: '6500K Cool White',
+        voltage: '110V–240V AC',
+        lifespan: '25,000 hrs',
+        image: BULB_PHOTOS[1],
+        summary: 'Four-bulb unbranded 10 Watt LED pack for multi-room brightness and dependable everyday operation.'
+      }
     ];
 
+    const FREE_DELIVERY_AREAS = [
+      { state: 'North Carolina', status: 'Free delivery', note: 'Standard no-extra-cost delivery coverage' },
+      { state: 'South Carolina', status: 'Free delivery', note: 'Standard no-extra-cost delivery coverage' },
+      { state: 'Florida', status: 'Free delivery', note: 'Standard no-extra-cost delivery coverage' },
+      { state: 'Indiana', status: 'Free delivery', note: 'Standard no-extra-cost delivery coverage' },
+      { state: 'Ohio', status: 'Free delivery', note: 'Standard no-extra-cost delivery coverage' },
+      { state: 'Kentucky', status: 'Free delivery', note: 'Standard no-extra-cost delivery coverage' }
+    ];
+
+    const HERO_SLIDES = [
+      {
+        badge: 'Generic Unbranded LED Lighting • 5W & 10W',
+        title: 'Clean 5 Watt & 10 Watt LED Bulbs Without Brand Markup',
+        subtitle: 'Ten generic unbranded LED bulb options engineered for everyday illumination, low power draw, and steady thermal performance.',
+        image: BULB_PHOTOS[0],
+        tag: '5W & 10W Generic Lineup',
+        ctaRoute: '/shop',
+        ctaLabel: 'Browse Shop'
+      },
+      {
+        badge: 'Service Areas Where We Deliver at No Extra Cost',
+        title: 'Free Delivery Across Six Dedicated Service Regions',
+        subtitle: 'North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky receive delivery without an additional delivery charge.',
+        image: BULB_PHOTOS[1],
+        tag: 'Zero Extra Delivery Fee',
+        ctaRoute: '/shipping-policy',
+        ctaLabel: 'View Shipping Policy'
+      },
+      {
+        badge: 'Informational Bill & Lighting Guides',
+        title: 'Clear Electricity Bill & LED Lighting Explanations',
+        subtitle: 'Explore the Duke Energy bill guide and practical 5W vs 10W lighting articles with zero payment buttons or forms.',
+        image: BULB_PHOTOS[2],
+        tag: 'Duke Energy Guide & Blog',
+        ctaRoute: '/bills',
+        ctaLabel: 'Read Bill Guide'
+      }
+    ];
+
+    // =========================================================================
+    // 3. APPLICATION STATE & CLEAN URL ROUTER (NO '#' EVER)
+    // =========================================================================
     const ROUTE_META = {
-      '/': { title: 'Home', label: 'Home Overview', group: 'Storefront' },
-      '/bills': { title: 'Bills & Dispatch Statements', label: 'Bills', group: 'Billing & Records' },
-      '/pay-bill': { title: 'Pay Bill Information', label: 'Pay Bill', group: 'Billing & Records' },
-      '/blog': { title: 'LED Lighting Guides & Technical Articles', label: 'Blog', group: 'Knowledge Base' },
-      '/shop': { title: 'Shop All Generic LED Bulbs', label: 'Shop', group: 'Catalog' },
-      '/account': { title: 'Account Profile', label: 'Account', group: 'Customer Portal' },
-      '/cart': { title: 'Shopping Cart', label: 'Cart', group: 'Order Flow' },
-      '/checkout': { title: 'Checkout Summary', label: 'Checkout', group: 'Order Flow' },
-      '/contact': { title: 'Contact Us', label: 'Contact Us', group: 'Company & Policies' },
-      '/about': { title: 'About Us', label: 'About Us', group: 'Company & Policies' },
-      '/how-it-works': { title: 'How It Works', label: 'How It Works', group: 'Company & Policies' },
-      '/privacy-policy': { title: 'Privacy Policy', label: 'Privacy Policy', group: 'Company & Policies' },
-      '/terms': { title: 'Terms & Conditions', label: 'Terms & Conditions', group: 'Company & Policies' },
-      '/disclaimer': { title: 'Disclaimer', label: 'Disclaimer', group: 'Company & Policies' },
-      '/shipping-policy': { title: 'Shipping Policy', label: 'Shipping Policy', group: 'Company & Policies' },
-      '/return-policy': { title: '30-Day Return Policy', label: '30-Day Return Policy', group: 'Company & Policies' }
+      '/': { title: 'Home', group: 'HARSH CHAUHAN', breadcrumb: 'Home' },
+      '/bills': { title: 'Bills', group: 'Utility Bill Guide', breadcrumb: 'Home / Guide / Bills' },
+      '/pay-bill': { title: 'Pay Bill', group: 'Utility Bill Guide', breadcrumb: 'Home / Guide / Pay Bill' },
+      '/blog': { title: 'Blog', group: 'Informational Articles', breadcrumb: 'Home / Blog' },
+      '/shop': { title: 'Shop', group: 'Generic 5W & 10W Bulbs', breadcrumb: 'Home / Shop All' },
+      '/account': { title: 'Account', group: 'Profile & Summary', breadcrumb: 'Home / Account' },
+      '/cart': { title: 'Cart', group: 'Selected Bulbs', breadcrumb: 'Home / Cart' },
+      '/checkout': { title: 'Checkout', group: 'Order Review', breadcrumb: 'Home / Checkout' },
+      '/contact': { title: 'Contact Us', group: 'HARSH CHAUHAN', breadcrumb: 'Home / Contact Us' },
+      '/about': { title: 'About Us', group: 'Company & Policies', breadcrumb: 'Home / About Us' },
+      '/how-it-works': { title: 'How It Works', group: 'Company & Policies', breadcrumb: 'Home / How It Works' },
+      '/privacy-policy': { title: 'Privacy Policy', group: 'Company & Policies', breadcrumb: 'Home / Privacy Policy' },
+      '/terms': { title: 'Terms & Conditions', group: 'Company & Policies', breadcrumb: 'Home / Terms & Conditions' },
+      '/disclaimer': { title: 'Disclaimer', group: 'Company & Policies', breadcrumb: 'Home / Disclaimer' },
+      '/shipping-policy': { title: 'Shipping Policy', group: 'Company & Policies', breadcrumb: 'Home / Shipping Policy' },
+      '/return-policy': { title: '30-Day Return Policy', group: 'Company & Policies', breadcrumb: 'Home / 30-Day Return Policy' }
     };
 
-    function renderDedicatedPageHeader(route) {
-      if (route === '/') return '';
-      const meta = ROUTE_META[route] || { title: 'Page View', label: route, group: 'HARSH CHAUHAN' };
-      const quickRoutes = ['/shop', '/bills', '/pay-bill', '/blog', '/cart', '/checkout', '/account', '/contact'];
+    const VALID_ROUTES = Object.keys(ROUTE_META);
 
-      return `
-        <section class="bg-gradient-to-r from-[#0B132B] via-[#1E3A8A] to-[#2563EB] text-white border-b border-blue-900/70">
-          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-              <div class="space-y-2.5">
-                <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs font-semibold text-blue-200">
-                  <a href="/" data-route="/" class="nav-link hover:text-sky-300 transition-colors">Home</a>
-                  <span class="text-sky-300">/</span>
-                  <span>${meta.group}</span>
-                  <span class="text-sky-300">/</span>
-                  <span class="text-sky-300">${route}</span>
-                </nav>
-                <div class="flex flex-wrap items-center gap-3">
-                  <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight">${meta.title}</h2>
-                  <span class="px-3 py-1 rounded-full bg-white/10 border border-white/20 text-sky-300 font-mono text-xs">${route}</span>
-                </div>
-              </div>
+    let appState = {
+      currentRoute: '/',
+      heroSlide: 0,
+      heroPaused: false,
+      shopFilter: 'All',
+      cart: [
+        { productId: 'led-5w-01', qty: 2 },
+        { productId: 'led-10w-06', qty: 1 }
+      ],
+      reviewConfirmed: false
+    };
 
-              <div class="flex flex-wrap items-center gap-2">
-                ${quickRoutes.map((qr) => {
-                  const qMeta = ROUTE_META[qr];
-                  const active = qr === route;
-                  return `
-                    <a href="${qr}" data-route="${qr}" class="nav-link px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${active ? 'bg-sky-400 text-[#0B132B] font-bold shadow' : 'bg-white/10 text-blue-100 hover:bg-white/20 border border-white/15'}">
-                      ${qMeta.label} (${qr})
-                    </a>
-                  `;
-                }).join('')}
-              </div>
-            </div>
-          </div>
-        </section>
-      `;
-    }
-
-    function normalizePath(path) {
-      if (!path || path === '') return '/';
-      let clean = String(path).split('#')[0].split('?')[0];
-      if (!clean.startsWith('/')) {
-        clean = '/' + clean;
+    function normalizeRoute(rawPath) {
+      if (!rawPath) return '/';
+      const stripped = String(rawPath).split('#')[0].split('?')[0];
+      if (!stripped || stripped === '/') return '/';
+      for (const route of VALID_ROUTES) {
+        if (route !== '/' && (stripped === route || stripped.endsWith(route))) {
+          return route;
+        }
       }
-      const matched = VALID_ROUTES.find((r) => r !== '/' && (clean === r || clean.endsWith(r)));
-      if (matched) return matched;
-      if (clean === '/' || clean.endsWith('/index.html')) return '/';
-      return clean;
+      if (stripped.endsWith('/index.html')) return '/';
+      return '/';
     }
 
     function navigateTo(route, pushHistory = true) {
-      const target = normalizePath(route);
-      state.currentRoute = VALID_ROUTES.includes(target) ? target : '/';
-      state.orderLogged = false;
+      const resolved = normalizeRoute(route);
+      appState.currentRoute = VALID_ROUTES.includes(resolved) ? resolved : '/';
 
       if (pushHistory && window.location.protocol !== 'file:') {
         try {
-          window.history.pushState({ route: state.currentRoute }, '', state.currentRoute);
+          window.history.pushState({ route: appState.currentRoute }, '', appState.currentRoute);
         } catch (err) {
-          // Safe in-memory fallback when pushState is restricted
+          // Safe in-memory fallback for sandboxed or restricted origins
         }
       }
 
@@ -590,389 +489,201 @@
         drawer.classList.add('hidden');
       }
 
-      updateActiveNavStyles();
-      renderCurrentPage();
+      updateHeaderActiveState();
+      updateCartBadges();
+      renderCurrentView();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     window.addEventListener('popstate', (event) => {
-      const route = (event.state && event.state.route) ? event.state.route : window.location.pathname;
-      navigateTo(route, false);
+      const nextRoute = (event.state && event.state.route) ? event.state.route : window.location.pathname;
+      navigateTo(nextRoute, false);
     });
 
-    function updateActiveNavStyles() {
+    function updateHeaderActiveState() {
       document.querySelectorAll('.nav-link').forEach((link) => {
-        const linkRoute = link.getAttribute('data-route');
-        if (linkRoute === state.currentRoute) {
-          link.classList.add('text-[#2563EB]', 'font-bold');
+        const targetRoute = link.getAttribute('data-route');
+        if (targetRoute === appState.currentRoute) {
+          link.classList.add('bg-[#2563EB]', 'text-white', 'font-bold');
         } else {
-          link.classList.remove('text-[#2563EB]', 'font-bold');
+          link.classList.remove('bg-[#2563EB]', 'text-white', 'font-bold');
         }
       });
     }
 
-    // =========================================================================
-    // 4. CART & MODAL HELPERS
-    // =========================================================================
     function getCartCount() {
-      return state.cart.reduce((sum, item) => sum + item.qty, 0);
-    }
-
-    function getCartSubtotal() {
-      return state.cart.reduce((sum, item) => {
-        const product = PRODUCTS.find((p) => p.id === item.productId);
-        return sum + (product ? product.price * item.qty : 0);
-      }, 0);
+      return appState.cart.reduce((sum, entry) => sum + entry.qty, 0);
     }
 
     function updateCartBadges() {
       const count = getCartCount();
-      const desktopBadge = document.getElementById('desktop-cart-badge');
-      const mobileBadge = document.getElementById('mobile-cart-badge');
-      if (desktopBadge) desktopBadge.textContent = count;
-      if (mobileBadge) mobileBadge.textContent = count;
+      const dBadge = document.getElementById('header-cart-badge');
+      const mBadge = document.getElementById('mobile-cart-badge');
+      if (dBadge) dBadge.textContent = String(count);
+      if (mBadge) mBadge.textContent = String(count);
     }
 
+    let toastTimer = null;
     function showToast(message) {
-      const container = document.getElementById('toast-container');
-      const toast = document.createElement('div');
-      toast.className = 'pointer-events-auto flex items-center gap-3 bg-[#0B132B] text-white px-4 py-3 rounded-2xl shadow-xl border border-blue-800 text-sm font-medium transform transition-all duration-300 translate-y-2 opacity-0';
-      toast.innerHTML = `
-        <span class="w-2.5 h-2.5 rounded-full bg-sky-400 shrink-0"></span>
-        <span>${message}</span>
-      `;
-      container.appendChild(toast);
-      requestAnimationFrame(() => {
-        toast.classList.remove('translate-y-2', 'opacity-0');
-      });
-      setTimeout(() => {
-        toast.classList.add('translate-y-2', 'opacity-0');
-        setTimeout(() => toast.remove(), 300);
-      }, 2500);
+      const box = document.getElementById('status-toast');
+      const textEl = document.getElementById('status-toast-text');
+      if (!box || !textEl) return;
+      textEl.textContent = message;
+      box.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => hideToast(), 3200);
     }
 
-    function addToCart(productId, quantity = 1) {
-      const product = PRODUCTS.find((p) => p.id === productId);
+    function hideToast() {
+      const box = document.getElementById('status-toast');
+      if (box) box.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 4. CART STATE OPERATIONS (NO FORMS, NO PAYMENT BUTTONS, NO COD)
+    // =========================================================================
+    function addBulbToCart(productId) {
+      const product = LED_PRODUCTS.find((p) => p.id === productId);
       if (!product) return;
-      const existing = state.cart.find((item) => item.productId === productId);
+      const existing = appState.cart.find((item) => item.productId === productId);
       if (existing) {
-        existing.qty += quantity;
+        existing.qty += 1;
       } else {
-        state.cart.push({ productId, qty: quantity });
+        appState.cart.push({ productId, qty: 1 });
       }
+      appState.reviewConfirmed = false;
       updateCartBadges();
-      showToast(`Added ${product.name} to Cart`);
-      if (state.currentRoute === '/cart' || state.currentRoute === '/checkout') {
-        renderCurrentPage();
-      }
+      showToast(`Added ${product.name} to cart.`);
     }
 
-    function updateCartQuantity(productId, delta) {
-      const idx = state.cart.findIndex((item) => item.productId === productId);
+    function adjustCartQty(productId, delta) {
+      const idx = appState.cart.findIndex((item) => item.productId === productId);
       if (idx === -1) return;
-      state.cart[idx].qty += delta;
-      if (state.cart[idx].qty <= 0) {
-        state.cart.splice(idx, 1);
+      const nextQty = appState.cart[idx].qty + delta;
+      if (nextQty <= 0) {
+        appState.cart.splice(idx, 1);
+      } else {
+        appState.cart[idx].qty = nextQty;
       }
+      appState.reviewConfirmed = false;
       updateCartBadges();
-      renderCurrentPage();
+      renderCurrentView();
     }
 
-    function removeFromCart(productId) {
-      state.cart = state.cart.filter((item) => item.productId !== productId);
+    function removeCartItem(productId) {
+      appState.cart = appState.cart.filter((item) => item.productId !== productId);
+      appState.reviewConfirmed = false;
       updateCartBadges();
-      renderCurrentPage();
-      showToast('Item removed from cart');
+      renderCurrentView();
     }
 
-    function openQuickView(productId) {
-      const product = PRODUCTS.find((p) => p.id === productId);
-      if (!product) return;
-      const modal = document.getElementById('quickview-modal');
-      const content = document.getElementById('quickview-content');
-      content.innerHTML = `
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-          <div class="rounded-2xl overflow-hidden border border-blue-100 shadow-inner">
-            ${renderBulbImageBox(product, 'h-64')}
-          </div>
-          <div class="space-y-4">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1E3A8A]">${product.wattage} Generic LED</span>
-            <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-900">${product.name}</h3>
-            <p class="text-2xl font-extrabold text-[#2563EB]">$${product.price.toFixed(2)}</p>
-            <p class="text-sm text-slate-600 leading-relaxed">${product.description}</p>
-            <div class="grid grid-cols-2 gap-2 pt-1 text-xs">
-              <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-100">
-                <span class="text-slate-400 block">Brightness</span>
-                <span class="font-semibold text-slate-800">${product.lumens}</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-100">
-                <span class="text-slate-400 block">Color Tone</span>
-                <span class="font-semibold text-slate-800">${product.colorTemp}</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-100">
-                <span class="text-slate-400 block">Socket Base</span>
-                <span class="font-semibold text-slate-800">${product.baseType}</span>
-              </div>
-              <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-100">
-                <span class="text-slate-400 block">Rated Life</span>
-                <span class="font-semibold text-slate-800">${product.lifespan}</span>
-              </div>
-            </div>
-            <button type="button" onclick="addToCart('${product.id}'); closeQuickView();" class="w-full py-3.5 px-6 rounded-xl bg-[#2563EB] hover:bg-[#1E3A8A] text-white font-bold text-sm transition-all shadow-md">
-              Add to Cart — $${product.price.toFixed(2)}
-            </button>
-          </div>
-        </div>
-      `;
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closeQuickView() {
-      const modal = document.getElementById('quickview-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    document.getElementById('close-modal-btn').addEventListener('click', closeQuickView);
-    document.getElementById('quickview-modal').addEventListener('click', (e) => {
-      if (e.target.id === 'quickview-modal') closeQuickView();
-    });
-
-    // Reusable Product Card Component
-    function renderProductCard(product) {
-      return `
-        <div class="group bg-white rounded-3xl border border-blue-100 p-4 sm:p-5 flex flex-col justify-between hover:shadow-xl hover:border-[#2563EB] transition-all duration-300">
-          <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="px-3 py-1 rounded-full text-xs font-bold ${product.wattage === '10 Watt' ? 'bg-[#0B132B] text-sky-300' : 'bg-blue-100 text-[#1E3A8A]'}">
-                ${product.wattage}
-              </span>
-              <span class="text-xs font-semibold text-[#2563EB] bg-blue-50 px-2.5 py-0.5 rounded-full">${product.lumens}</span>
-            </div>
-
-            <div onclick="openQuickView('${product.id}')" class="cursor-pointer relative overflow-hidden rounded-2xl">
-              ${renderBulbImageBox(product, 'h-48')}
-              <span class="absolute bottom-2.5 right-2.5 text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-white/95 text-[#0B132B] shadow-sm opacity-0 group-hover:opacity-100 transition-opacity">
-                Quick Specs
-              </span>
-            </div>
-
-            <div class="mt-4">
-              <p class="text-xs font-medium text-slate-400">${product.colorTemp} • ${product.baseType}</p>
-              <h3 class="font-display font-bold text-base text-slate-900 mt-1 group-hover:text-[#2563EB] transition-colors">
-                ${product.name}
-              </h3>
-            </div>
-          </div>
-
-          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
-            <div>
-              <span class="text-xs text-slate-400 block">Unit Price</span>
-              <span class="font-display font-extrabold text-xl text-slate-900">$${product.price.toFixed(2)}</span>
-            </div>
-            <button type="button" onclick="addToCart('${product.id}')" class="px-4 py-2.5 rounded-xl bg-[#2563EB] hover:bg-[#1E3A8A] text-white font-semibold text-xs sm:text-sm transition-all shadow-sm active:scale-95">
-              Add to Cart
-            </button>
-          </div>
-        </div>
-      `;
-    }
-
-    // Reusable Service Areas Section
-    function renderServiceAreasSection() {
-      return `
-        <section class="py-16 sm:py-20 bg-gradient-to-br from-[#0B132B] via-[#1E3A8A] to-[#0F172A] text-white relative overflow-hidden">
-          <div class="absolute -top-24 -right-24 w-96 h-96 bg-sky-400/15 rounded-full blur-3xl pointer-events-none"></div>
-          <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-[#2563EB]/25 rounded-full blur-3xl pointer-events-none"></div>
-
-          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="max-w-3xl mx-auto text-center mb-12">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-400/15 border border-sky-300/30 text-sky-300 text-xs font-bold uppercase tracking-wider mb-4">
-                Zero Additional Delivery Charge
-              </span>
-              <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
-                Service areas where we deliver at no extra cost
-              </h2>
-              <p class="mt-4 text-base sm:text-lg text-blue-100/90">
-                We deliver to customers in these service areas without an additional delivery charge.
-              </p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              ${SERVICE_AREAS.map((area) => `
-                <div class="bg-white/10 backdrop-blur-md border border-white/15 hover:border-sky-300/60 rounded-2xl p-6 flex items-center justify-between transition-all group">
-                  <div class="flex items-center gap-4">
-                    <div class="w-12 h-12 rounded-xl bg-[#2563EB]/50 border border-sky-400/30 flex items-center justify-center font-display font-extrabold text-sky-300 text-base group-hover:bg-sky-400 group-hover:text-[#0B132B] transition-colors">
-                      ${area.code}
-                    </div>
-                    <div>
-                      <h3 class="font-display font-bold text-lg text-white">${area.state}</h3>
-                      <p class="text-xs text-blue-200/80 mt-0.5">Transit Window: ${area.transit}</p>
-                    </div>
-                  </div>
-                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sky-400/20 border border-sky-300/40 text-sky-200 text-xs font-bold shrink-0">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                    </svg>
-                    ${area.tag}
-                  </span>
-                </div>
-              `).join('')}
-            </div>
-
-            <div class="mt-10 text-center">
-              <a href="/shop" data-route="/shop" class="nav-link inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-[#0B132B] font-bold text-sm transition-all shadow-lg">
-                <span>Explore Generic 5W &amp; 10W Bulbs</span>
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </a>
-            </div>
-          </div>
-        </section>
-      `;
+    function confirmOrderReview() {
+      appState.reviewConfirmed = true;
+      renderCurrentView();
+      showToast('Order summary noted for HARSH CHAUHAN.');
     }
 
     // =========================================================================
-    // 5. HERO AUTO-SLIDER CAROUSEL (3 Slides, 4.5s Automatic Timer)
+    // 5. HERO AUTO-SLIDER
     // =========================================================================
-    const HERO_SLIDES = [
-      {
-        badge: 'Unbranded Generic LED Collection',
-        title: 'Pure, Flicker-Free 5W & 10W LED Lighting for Every Room',
-        subtitle: 'Upgrade your residential and workspace lighting with unbranded generic 5 Watt and 10 Watt LED bulbs engineered for 25,000+ hours of dependable illumination.',
-        ctaPrimary: 'Shop All 10 Bulbs',
-        routePrimary: '/shop',
-        ctaSecondary: 'How It Works',
-        routeSecondary: '/how-it-works',
-        highlightWatt: '10W Daylight',
-        highlightLumen: '1020 Lumens',
-        productIndex: 5,
-        gradient: 'from-[#0B132B] via-[#1E3A8A] to-[#2563EB]'
-      },
-      {
-        badge: 'Zero Extra Delivery Charge in 6 States',
-        title: 'Direct Doorstep Delivery at No Extra Cost Across Key Regions',
-        subtitle: 'Enjoy free delivery across North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky on every generic LED bulb order.',
-        ctaPrimary: 'Browse LED Catalog',
-        routePrimary: '/shop',
-        ctaSecondary: 'Shipping Policy',
-        routeSecondary: '/shipping-policy',
-        highlightWatt: '5W Warm White',
-        highlightLumen: '450 Lumens',
-        productIndex: 1,
-        gradient: 'from-[#0F172A] via-[#0B132B] to-[#1E3A8A]'
-      },
-      {
-        badge: '85% Energy Efficiency & Surge Protection',
-        title: 'Consistent Brightness, Instant Start & Aluminum-Core Thermal Design',
-        subtitle: 'From warm 2700K bedroom ambiance to crisp 6500K cool daylight task illumination, our generic 5W and 10W bulbs fit standard B22, E27, and E14 sockets.',
-        ctaPrimary: 'Read Lighting Guides',
-        routePrimary: '/blog',
-        ctaSecondary: 'Contact Support',
-        routeSecondary: '/contact',
-        highlightWatt: '5W & 10W Series',
-        highlightLumen: '25,000 Hrs',
-        productIndex: 7,
-        gradient: 'from-[#1E3A8A] via-[#0B132B] to-[#0F172A]'
-      }
-    ];
-
     let heroInterval = null;
 
     function startHeroAutoSlider() {
       if (heroInterval) clearInterval(heroInterval);
       heroInterval = setInterval(() => {
-        if (state.currentRoute === '/') {
-          state.heroSlide = (state.heroSlide + 1) % HERO_SLIDES.length;
-          updateHeroSlideDOM();
+        if (appState.currentRoute === '/' && !appState.heroPaused) {
+          appState.heroSlide = (appState.heroSlide + 1) % HERO_SLIDES.length;
+          refreshHeroSliderDom();
         }
       }, 4500);
     }
 
     function setHeroSlide(index) {
-      state.heroSlide = (index + HERO_SLIDES.length) % HERO_SLIDES.length;
-      updateHeroSlideDOM();
+      appState.heroSlide = (index + HERO_SLIDES.length) % HERO_SLIDES.length;
+      refreshHeroSliderDom();
       startHeroAutoSlider();
     }
 
-    function updateHeroSlideDOM() {
-      const container = document.getElementById('hero-slider-container');
-      if (!container) return;
-      container.innerHTML = renderHeroSliderInner();
+    function refreshHeroSliderDom() {
+      const mount = document.getElementById('hero-slider-mount');
+      if (mount) {
+        mount.innerHTML = renderHeroSliderHtml();
+      }
     }
 
-    function renderHeroSliderInner() {
-      const slide = HERO_SLIDES[state.heroSlide];
-      const featuredBulb = PRODUCTS[slide.productIndex];
-
+    function renderHeroSliderHtml() {
+      const slide = HERO_SLIDES[appState.heroSlide];
       return `
-        <div class="bg-gradient-to-br ${slide.gradient} text-white rounded-3xl p-7 sm:p-12 lg:p-16 shadow-2xl border border-blue-800/80 relative overflow-hidden">
-          <div class="absolute top-0 right-0 w-96 h-96 bg-sky-400/20 rounded-full blur-3xl pointer-events-none"></div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
-            <div class="lg:col-span-7 space-y-6">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-400/15 border border-sky-300/30 text-sky-300 text-xs font-bold uppercase tracking-wider">
-                <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+        <div
+          onmouseenter="appState.heroPaused = true;"
+          onmouseleave="appState.heroPaused = false;"
+          class="bg-gradient-to-br from-[#060D1F] via-[#0B132B] to-[#1E3A8A] text-white rounded-3xl overflow-hidden shadow-2xl border border-blue-400/25"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7 p-7 sm:p-11 lg:p-14 space-y-5">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-sky-300/35 text-sky-200 text-xs font-bold tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-sky-300"></span>
                 ${slide.badge}
               </span>
 
-              <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[50px] leading-[1.12] tracking-tight text-white">
+              <h1 class="font-extrabold text-3xl sm:text-5xl leading-[1.12] text-white">
                 ${slide.title}
               </h1>
 
-              <p class="text-blue-100/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+              <p class="text-blue-100/90 text-sm sm:text-lg leading-relaxed max-w-2xl">
                 ${slide.subtitle}
               </p>
 
-              <div class="flex flex-wrap items-center gap-4 pt-2">
-                <a href="${slide.routePrimary}" data-route="${slide.routePrimary}" class="nav-link px-7 py-4 rounded-xl bg-sky-400 hover:bg-sky-300 text-[#0B132B] font-bold text-sm sm:text-base shadow-lg transition-all">
-                  ${slide.ctaPrimary}
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a href="${slide.ctaRoute}" data-route="${slide.ctaRoute}" class="nav-link px-6 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#3B82F6] text-white font-bold text-xs sm:text-sm shadow-lg transition-all">
+                  ${slide.ctaLabel}
                 </a>
-                <a href="${slide.routeSecondary}" data-route="${slide.routeSecondary}" class="nav-link px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm sm:text-base border border-white/20 transition-all">
-                  ${slide.ctaSecondary}
+                <a href="/shop" data-route="/shop" class="nav-link px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-xs sm:text-sm transition-all">
+                  All 10 LED Bulbs
                 </a>
               </div>
             </div>
 
-            <!-- Real Unbranded LED Bulb Photo Showcase Card -->
-            <div class="lg:col-span-5 flex flex-col items-center">
-              <div class="w-full max-w-sm bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 text-center relative shadow-xl">
-                <div class="flex justify-between items-center text-xs font-semibold text-blue-100 mb-4">
-                  <span class="px-3 py-1 rounded-full bg-[#0B132B]/90 text-sky-300 border border-blue-800">${slide.highlightWatt}</span>
-                  <span class="px-3 py-1 rounded-full bg-[#0B132B]/90 text-blue-200 border border-blue-800">${slide.highlightLumen}</span>
-                </div>
-                <div class="group cursor-pointer" onclick="openQuickView('${featuredBulb.id}')">
-                  ${renderBulbImageBox(featuredBulb, 'h-48')}
-                </div>
-                <h3 class="font-display font-bold text-lg text-white mt-4">${featuredBulb.name}</h3>
-                <p class="text-xs text-blue-200 mt-1">${featuredBulb.colorTemp} • ${featuredBulb.baseType}</p>
-                <div class="mt-5 flex items-center justify-between bg-[#0B132B]/80 rounded-2xl p-3 border border-blue-800/80">
-                  <span class="font-display font-extrabold text-xl text-sky-300 pl-2">$${featuredBulb.price.toFixed(2)}</span>
-                  <button type="button" onclick="addToCart('${featuredBulb.id}')" class="px-4 py-2 rounded-xl bg-sky-400 hover:bg-sky-300 text-[#0B132B] font-bold text-xs transition-colors">
-                    Add to Cart
-                  </button>
-                </div>
+            <div class="lg:col-span-5 relative h-72 sm:h-96 lg:h-full min-h-[330px] bg-[#101D42] overflow-hidden">
+              <img
+                src="${slide.image}"
+                alt="${slide.tag}"
+                onerror="handleBulbImageError(this, '5W / 10W', '${slide.tag}')"
+                class="w-full h-full object-cover object-center transition-all duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#060D1F]/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2">
+                <span class="px-3.5 py-1.5 rounded-xl bg-[#060D1F]/90 border border-sky-300/30 text-sky-200 text-xs font-bold">
+                  ${slide.tag}
+                </span>
+                <span class="px-3 py-1 rounded-xl bg-white/15 backdrop-blur-sm text-white text-xs font-semibold">
+                  ${appState.heroSlide + 1} / ${HERO_SLIDES.length}
+                </span>
               </div>
             </div>
           </div>
 
-          <!-- Slider Controls & Dot Indicators -->
-          <div class="mt-10 pt-6 border-t border-white/15 flex items-center justify-between relative z-10">
-            <div class="flex items-center gap-2.5">
+          <!-- Slider Dots & Prev/Next Buttons -->
+          <div class="px-7 sm:px-11 py-4 bg-[#060D1F] border-t border-blue-400/20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
               ${HERO_SLIDES.map((_, idx) => `
-                <button type="button" onclick="setHeroSlide(${idx})" aria-label="Slide ${idx + 1}" class="h-2.5 rounded-full transition-all ${idx === state.heroSlide ? 'w-10 bg-sky-400' : 'w-2.5 bg-white/30 hover:bg-white/50'}"></button>
+                <button
+                  type="button"
+                  onclick="setHeroSlide(${idx})"
+                  aria-label="Select slide ${idx + 1}"
+                  class="h-2.5 rounded-full transition-all ${idx === appState.heroSlide ? 'w-9 bg-sky-400' : 'w-2.5 bg-white/30 hover:bg-white/55'}"
+                ></button>
               `).join('')}
             </div>
+
             <div class="flex items-center gap-2">
-              <button type="button" onclick="setHeroSlide(${state.heroSlide - 1})" aria-label="Previous Slide" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <button type="button" onclick="setHeroSlide(appState.heroSlide - 1)" aria-label="Previous slide" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-sky-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
                 </svg>
               </button>
-              <button type="button" onclick="setHeroSlide(${state.heroSlide + 1})" aria-label="Next Slide" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <button type="button" onclick="setHeroSlide(appState.heroSlide + 1)" aria-label="Next slide" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-sky-200 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
                 </svg>
               </button>
@@ -983,962 +694,789 @@
     }
 
     // =========================================================================
-    // 6. DEDICATED PAGE VIEWS
+    // 6. SERVICE AREAS SECTION & GENERIC LED PRODUCT CARD
     // =========================================================================
-
-    // --- PAGE 1: LENGTHY HOME PAGE (7 Distinct Sections) ---
-    function renderHomePage() {
-      const featuredBulbs = PRODUCTS;
+    function renderServiceAreasSection() {
       return `
-        <!-- Section 1: Auto-Sliding Hero Carousel -->
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-12">
-          <div id="hero-slider-container">
-            ${renderHeroSliderInner()}
-          </div>
-        </section>
-
-        <!-- Section 2: Core Lighting Specifications & Quality Highlights -->
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <div class="bg-white rounded-2xl p-6 border border-blue-100 shadow-sm">
-              <div class="w-11 h-11 rounded-xl bg-blue-100 text-[#2563EB] flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-base text-slate-900">High Lumens Efficiency</h3>
-              <p class="text-sm text-slate-600 mt-1.5">Up to 105 lumens per watt output—5W and 10W generic LEDs replace 40W–75W traditional bulbs.</p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-6 border border-blue-100 shadow-sm">
-              <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-base text-slate-900">Built-In Surge Protection</h3>
-              <p class="text-sm text-slate-600 mt-1.5">Internal voltage spike protection safeguards diode longevity during household power fluctuations.</p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-6 border border-blue-100 shadow-sm">
-              <div class="w-11 h-11 rounded-xl bg-indigo-100 text-[#1E3A8A] flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-base text-slate-900">Flicker-Free IC Driver</h3>
-              <p class="text-sm text-slate-600 mt-1.5">Constant-current drivers eliminate invisible strobing, reducing eye strain in study and work spaces.</p>
-            </div>
-
-            <div class="bg-white rounded-2xl p-6 border border-blue-100 shadow-sm">
-              <div class="w-11 h-11 rounded-xl bg-blue-100 text-[#1E3A8A] flex items-center justify-center mb-4">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <h3 class="font-display font-bold text-base text-slate-900">25,000-Hour Lifespan</h3>
-              <p class="text-sm text-slate-600 mt-1.5">Aluminum-core thermal dissipation maintains steady lumen output over years of daily operation.</p>
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 3: Featured Generic 5W & 10W LED Bulbs Grid -->
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Unbranded Generic Lighting Catalog</span>
-              <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">
-                All 10 Generic 5W &amp; 10W LED Bulbs
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="bg-white rounded-3xl p-7 sm:p-10 border border-blue-200/80 shadow-sm space-y-6">
+            <div class="max-w-3xl space-y-2">
+              <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#1D4ED8] text-xs font-bold uppercase tracking-wider border border-blue-200">
+                Delivery Coverage
+              </span>
+              <h2 class="font-extrabold text-2xl sm:text-4xl text-[#0B132B]">
+                Service areas where we deliver at no extra cost
               </h2>
-              <p class="text-slate-600 mt-2 max-w-2xl">
-                Pure generic LED illumination without brand markups—engineered for standard B22, E27, and E14 sockets.
+              <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                We deliver to customers in these service areas without an additional delivery charge.
               </p>
             </div>
-            <a href="/shop" data-route="/shop" class="nav-link inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#2563EB] hover:bg-[#1E3A8A] text-white font-semibold text-sm transition-colors self-start sm:self-auto shadow-sm">
-              <span>Open Shop (/shop)</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              ${FREE_DELIVERY_AREAS.map((area) => `
+                <div class="rounded-2xl bg-gradient-to-br from-[#EFF6FF] to-white border border-blue-200 p-5 flex items-center justify-between gap-4 hover:border-[#2563EB] transition-colors">
+                  <div>
+                    <h3 class="font-bold text-lg text-[#0B132B]">${area.state}</h3>
+                    <p class="text-xs text-slate-600 mt-0.5">${area.note}</p>
+                  </div>
+                  <span class="shrink-0 px-3.5 py-1.5 rounded-xl bg-[#1D4ED8] text-white text-xs font-bold shadow-sm">
+                    ${area.status}
+                  </span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderBulbProductCard(product) {
+      return `
+        <div class="bg-white rounded-3xl border border-blue-200/80 overflow-hidden shadow-sm hover:shadow-xl hover:border-[#2563EB] transition-all flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 w-full bg-[#EFF6FF] overflow-hidden border-b border-blue-100">
+              <img
+                src="${product.image}"
+                alt="${product.name}"
+                loading="lazy"
+                onerror="handleBulbImageError(this, '${product.wattage}', '${product.name}')"
+                class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#0B132B]/90 text-sky-200 text-xs font-bold">
+                ${product.wattage}
+              </span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-white/95 text-[#1E3A8A] border border-blue-200 text-xs font-extrabold">
+                $${product.price.toFixed(2)}
+              </span>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-3">
+              <div class="flex items-center justify-between text-xs font-semibold text-[#1D4ED8]">
+                <span>${product.colorTemp}</span>
+                <span>${product.lumen}</span>
+              </div>
+              <h3 class="font-bold text-base sm:text-lg text-[#0B132B] leading-snug">
+                ${product.name}
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                ${product.summary}
+              </p>
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-medium text-slate-500">
+                <span>${product.voltage}</span>
+                <span>${product.lifespan}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 sm:px-6 pb-6 pt-2 flex items-center gap-2">
+            <button
+              type="button"
+              onclick="addBulbToCart('${product.id}')"
+              class="flex-1 py-2.5 px-4 rounded-xl bg-[#1D4ED8] hover:bg-[#2563EB] text-white font-bold text-xs sm:text-sm transition-colors shadow-sm"
+            >
+              Add to Cart
+            </button>
+            <a
+              href="/cart"
+              data-route="/cart"
+              class="nav-link py-2.5 px-3.5 rounded-xl bg-[#EFF6FF] hover:bg-[#DBEAFE] text-[#1E3A8A] font-bold text-xs sm:text-sm transition-colors"
+            >
+              View Cart
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 7. DUKE ENERGY BILL GUIDE BLOCK (FOR /bills AND /pay-bill)
+    // =========================================================================
+    function renderDukeEnergyGuideBlock(pageTitle, pageIntro) {
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="bg-white rounded-3xl p-7 sm:p-10 border border-blue-200/80 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#1D4ED8]">
+              <span>Home / Guide</span>
+              <span class="px-3 py-1 rounded-full bg-blue-50 border border-blue-200">Informational Guide Only • No Payment Processing</span>
+            </div>
+            <h3 class="font-extrabold text-2xl sm:text-4xl text-[#0B132B]">
+              ${pageTitle}
+            </h3>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed max-w-4xl">
+              ${pageIntro}
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-8 space-y-6">
+              <!-- Start with the billing period -->
+              <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm space-y-3">
+                <h4 class="font-extrabold text-xl sm:text-2xl text-[#0B132B]">Start with the billing period</h4>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Look at the beginning and ending dates shown on the bill. A billing period that is longer or shorter than the previous period can affect the total amount due even when your daily habits have not changed.
+                </p>
+                <div class="p-4 rounded-2xl bg-[#EFF6FF] border border-blue-200 text-xs sm:text-sm text-[#1E3A8A]">
+                  <strong>Tip:</strong> When comparing two bills, compare both the total dollars and the number of days in each billing period.
+                </div>
+              </article>
+
+              <!-- Understand kWh usage -->
+              <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm space-y-3">
+                <h4 class="font-extrabold text-xl sm:text-2xl text-[#0B132B]">Understand kWh usage</h4>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Electricity consumption is commonly expressed in kilowatt-hours (kWh). Your bill may show current usage alongside prior usage or historical comparisons. A larger kWh figure generally means the home used more electricity during that period.
+                </p>
+                <ul class="space-y-2 pt-1 text-sm text-slate-700 list-disc pl-5">
+                  <li>Compare current kWh with the previous bill.</li>
+                  <li>Look for seasonal patterns.</li>
+                  <li>Consider weather and HVAC operation.</li>
+                  <li>Check whether a new appliance or household change affected consumption.</li>
+                </ul>
+              </article>
+
+              <!-- Review charges and balances -->
+              <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm space-y-3">
+                <h4 class="font-extrabold text-xl sm:text-2xl text-[#0B132B]">Review charges and balances</h4>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Depending on the service area and bill format, you may see energy-related charges, delivery or distribution charges, taxes, fees, credits, adjustments, previous balances and payments. Read the bill line by line instead of assuming every change comes from electricity usage alone.
+                </p>
+              </article>
+
+              <!-- Check the due date -->
+              <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm space-y-3">
+                <h4 class="font-extrabold text-xl sm:text-2xl text-[#0B132B]">Check the due date</h4>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  The due date tells you when the amount shown is expected. If you anticipate difficulty paying on time, review available options early rather than waiting until after the account becomes past due.
+                </p>
+              </article>
+
+              <!-- If something looks wrong -->
+              <article class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm space-y-3">
+                <h4 class="font-extrabold text-xl sm:text-2xl text-[#0B132B]">If something looks wrong</h4>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                  Gather the bill, compare it with prior statements and review your usage. If the discrepancy remains unexplained, contact the official provider through a verified channel. Do not send account credentials to an informational website.
+                </p>
+              </article>
+            </div>
+
+            <!-- Sidebar: Quick bill-review checklist & HARSH CHAUHAN Info -->
+            <aside class="lg:col-span-4 space-y-6">
+              <div class="bg-[#0B132B] text-white rounded-3xl p-6 sm:p-7 border border-blue-500/30 shadow-lg space-y-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-blue-500/20 text-sky-300 text-xs font-bold uppercase tracking-wider">
+                  Reference Checklist
+                </span>
+                <h4 class="font-extrabold text-2xl text-white">Quick bill-review checklist</h4>
+                <ul class="space-y-2.5 text-sm text-blue-100 list-disc pl-5">
+                  <li>Billing start and end dates</li>
+                  <li>Current kWh usage</li>
+                  <li>Previous balance</li>
+                  <li>Payments and credits</li>
+                  <li>Current charges, taxes and adjustments</li>
+                  <li>Amount due and due date</li>
+                </ul>
+              </div>
+
+              <div class="bg-white rounded-3xl p-6 border border-blue-200/80 shadow-sm space-y-2.5 text-xs sm:text-sm text-slate-700">
+                <h4 class="font-bold text-base text-[#0B132B]">HARSH CHAUHAN Information Desk</h4>
+                <p><strong>Name:</strong> HARSH CHAUHAN</p>
+                <p><strong>Address:</strong> H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
+                <p><strong>Mobile Number:</strong> +91 90504 46640</p>
+                <p><strong>Email:</strong> support@kanhaandsons.com</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 8. DEDICATED PAGE VIEWS (ALL 16 ROUTES)
+    // =========================================================================
+    function renderRouteHeaderBar(route) {
+      if (route === '/') return '';
+      const meta = ROUTE_META[route] || { title: 'Page', group: 'HARSH CHAUHAN', breadcrumb: 'Home' };
+      return `
+        <section class="bg-gradient-to-r from-[#060D1F] via-[#0B132B] to-[#1E3A8A] text-white border-b border-blue-400/25">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+              <div class="space-y-2">
+                <p class="text-xs font-semibold text-sky-300">${meta.breadcrumb}</p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <h2 class="font-extrabold text-3xl sm:text-4xl text-white">${meta.title}</h2>
+                  <span class="px-3 py-1 rounded-full bg-white/10 border border-sky-300/30 text-sky-200 font-mono text-xs">${route}</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="/" data-route="/" class="nav-link px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white transition-colors">Home</a>
+                <a href="/shop" data-route="/shop" class="nav-link px-3.5 py-2 rounded-xl bg-[#2563EB] hover:bg-[#3B82F6] text-xs font-bold text-white transition-colors">Shop</a>
+                <a href="/bills" data-route="/bills" class="nav-link px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white transition-colors">Bills</a>
+                <a href="/blog" data-route="/blog" class="nav-link px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white transition-colors">Blog</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderHomeView() {
+      const featuredBulbs = LED_PRODUCTS.slice(0, 4);
+      return `
+        <!-- 1. Hero Section with Auto-Slider -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-6">
+          <div id="hero-slider-mount">
+            ${renderHeroSliderHtml()}
+          </div>
+        </section>
+
+        <!-- 2. Key Highlights Strip -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-blue-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Unbranded Generic</span>
+              <h3 class="font-extrabold text-xl text-[#0B132B] mt-1">5W &amp; 10W LED Bulbs</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Ten generic unbranded LED bulb listings with clean wattage specs and no brand markups.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-blue-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">No Extra Charge</span>
+              <h3 class="font-extrabold text-xl text-[#0B132B] mt-1">6 Free Delivery States</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky free delivery.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-blue-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Utility Reference</span>
+              <h3 class="font-extrabold text-xl text-[#0B132B] mt-1">Duke Energy Bill Guide</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Clear breakdown of billing periods, kWh usage, line charges, due dates, and checklists.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-5 border border-blue-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Lighting Articles</span>
+              <h3 class="font-extrabold text-xl text-[#0B132B] mt-1">Informational Blog</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Practical guides on matching 5W and 10W LED bulbs to room sizes and color temperatures.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Featured Generic 5W & 10W LED Bulbs -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Generic LED Catalog</span>
+              <h2 class="font-extrabold text-2xl sm:text-4xl text-[#0B132B] mt-1">Featured 5W &amp; 10W Generic Bulbs</h2>
+            </div>
+            <a href="/shop" data-route="/shop" class="nav-link px-5 py-2.5 rounded-xl bg-[#1D4ED8] hover:bg-[#2563EB] text-white text-xs sm:text-sm font-bold transition-colors self-start sm:self-auto">
+              View All 10 Products
             </a>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            ${featuredBulbs.map(renderProductCard).join('')}
+            ${featuredBulbs.map(renderBulbProductCard).join('')}
           </div>
         </section>
 
-        <!-- Section 4: Dedicated Free Delivery Service Areas Section -->
+        <!-- 4. Service Areas Where We Deliver at No Extra Cost -->
         ${renderServiceAreasSection()}
 
-        <!-- Section 5: 5W vs 10W LED Wattage & Color Temperature Comparison Table -->
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <div class="text-center max-w-3xl mx-auto mb-12">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Technical Specification Matrix</span>
-            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">
-              5W vs. 10W Generic LED Comparison
-            </h2>
-            <p class="text-slate-600 mt-3">
-              Compare brightness levels, Kelvin color temperatures, and ideal room placements across our two core wattage series.
-            </p>
-          </div>
-
-          <div class="bg-white rounded-3xl border border-blue-100 shadow-sm overflow-hidden">
-            <div class="overflow-x-auto">
-              <table class="w-full text-left border-collapse">
-                <thead>
-                  <tr class="bg-[#0B132B] text-white text-xs font-bold uppercase tracking-wider">
-                    <th class="py-4 px-6">Specification</th>
-                    <th class="py-4 px-6 text-sky-300">Generic 5 Watt Series</th>
-                    <th class="py-4 px-6 text-sky-300">Generic 10 Watt Series</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-blue-50 text-sm">
-                  <tr class="hover:bg-blue-50/40">
-                    <td class="py-4 px-6 font-display font-bold text-slate-900">Rated Lumen Output</td>
-                    <td class="py-4 px-6 text-slate-700">430 – 480 Lumens</td>
-                    <td class="py-4 px-6 text-slate-700">980 – 1,050 Lumens</td>
-                  </tr>
-                  <tr class="hover:bg-blue-50/40">
-                    <td class="py-4 px-6 font-display font-bold text-slate-900">Incandescent Equivalent</td>
-                    <td class="py-4 px-6 text-slate-700">40 Watt Traditional Bulb</td>
-                    <td class="py-4 px-6 text-slate-700">75 Watt Traditional Bulb</td>
-                  </tr>
-                  <tr class="hover:bg-blue-50/40">
-                    <td class="py-4 px-6 font-display font-bold text-slate-900">Color Temperatures</td>
-                    <td class="py-4 px-6 text-slate-700">Warm White (2700K), Neutral White (4000K), Cool Daylight (6500K)</td>
-                    <td class="py-4 px-6 text-slate-700">Warm White (2700K), Neutral White (4000K), Cool Daylight (6500K)</td>
-                  </tr>
-                  <tr class="hover:bg-blue-50/40">
-                    <td class="py-4 px-6 font-display font-bold text-slate-900">Available Socket Bases</td>
-                    <td class="py-4 px-6 text-slate-700">B22 Bayonet, E27 Standard Screw, E14 Candle Screw</td>
-                    <td class="py-4 px-6 text-slate-700">B22 Bayonet, E27 Standard Screw</td>
-                  </tr>
-                  <tr class="hover:bg-blue-50/40">
-                    <td class="py-4 px-6 font-display font-bold text-slate-900">Recommended Rooms</td>
-                    <td class="py-4 px-6 text-slate-700">Bedrooms, Nightstands, Hallways, Stairwells &amp; Accent Sconces</td>
-                    <td class="py-4 px-6 text-slate-700">Living Rooms, Kitchens, Home Offices, Studios &amp; Utility Spaces</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 6: How Ordering & Free Regional Dispatch Works (4-Step Visual Guide) -->
-        <section class="bg-white border-y border-blue-100 py-16">
-          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Streamlined Fulfillment</span>
-              <h2 class="font-display font-extrabold text-3xl text-slate-900 mt-1">How Ordering &amp; Free Regional Dispatch Works</h2>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              <div class="p-6 rounded-2xl bg-blue-50/60 border border-blue-100">
-                <div class="w-10 h-10 rounded-xl bg-[#1E3A8A] text-sky-300 font-display font-extrabold flex items-center justify-center mb-4">01</div>
-                <h3 class="font-display font-bold text-base text-slate-900">Choose 5W or 10W Bulbs</h3>
-                <p class="text-sm text-slate-600 mt-2">Select from 10 unbranded generic LED bulbs matched to your socket cap and Kelvin preference.</p>
-              </div>
-              <div class="p-6 rounded-2xl bg-blue-50/60 border border-blue-100">
-                <div class="w-10 h-10 rounded-xl bg-[#1E3A8A] text-sky-300 font-display font-extrabold flex items-center justify-center mb-4">02</div>
-                <h3 class="font-display font-bold text-base text-slate-900">Review Cart Quantities</h3>
-                <p class="text-sm text-slate-600 mt-2">Adjust item counts in your shopping cart with clear unit totals and zero hidden surcharges.</p>
-              </div>
-              <div class="p-6 rounded-2xl bg-blue-50/60 border border-blue-100">
-                <div class="w-10 h-10 rounded-xl bg-[#1E3A8A] text-sky-300 font-display font-extrabold flex items-center justify-center mb-4">03</div>
-                <h3 class="font-display font-bold text-base text-slate-900">Confirm Delivery Region</h3>
-                <p class="text-sm text-slate-600 mt-2">Select your destination state in Checkout and generate your order reference summary.</p>
-              </div>
-              <div class="p-6 rounded-2xl bg-blue-50/60 border border-blue-100">
-                <div class="w-10 h-10 rounded-xl bg-[#1E3A8A] text-sky-300 font-display font-extrabold flex items-center justify-center mb-4">04</div>
-                <h3 class="font-display font-bold text-base text-slate-900">Zero-Cost Delivery</h3>
-                <p class="text-sm text-slate-600 mt-2">Orders in NC, SC, FL, IN, OH, and KY ship in shock-resistant cartons at no extra charge.</p>
+        <!-- 5. 5W vs 10W Technical Comparison & Guide Links -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+            <div class="bg-white rounded-3xl p-7 sm:p-8 border border-blue-200/80 shadow-sm space-y-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Wattage Selection</span>
+              <h3 class="font-extrabold text-2xl text-[#0B132B]">5 Watt vs. 10 Watt Generic LED Bulbs</h3>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                <strong>5 Watt LED bulbs</strong> provide focused, energy-light illumination suited to closets, hallways, entryways, and secondary accent lamps. <strong>10 Watt LED bulbs</strong> deliver higher lumen output for active living spaces, kitchens, study tables, and wider rooms.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-3">
+                <a href="/shop" data-route="/shop" class="nav-link px-4 py-2.5 rounded-xl bg-[#0B132B] hover:bg-[#1E3A8A] text-white text-xs font-bold transition-colors">
+                  Compare All 10 Bulbs
+                </a>
+                <a href="/blog" data-route="/blog" class="nav-link px-4 py-2.5 rounded-xl bg-[#EFF6FF] hover:bg-[#DBEAFE] text-[#1E3A8A] text-xs font-bold transition-colors">
+                  Read Lighting Blog
+                </a>
               </div>
             </div>
-          </div>
-        </section>
 
-        <!-- Section 7: Informational Lighting Knowledge Preview Cards Linking to /blog -->
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Informational Lighting Guides</span>
-              <h2 class="font-display font-extrabold text-3xl text-slate-900 mt-1">LED Technical Knowledge Base</h2>
+            <div class="bg-gradient-to-br from-[#0B132B] to-[#1E3A8A] text-white rounded-3xl p-7 sm:p-8 border border-blue-400/25 shadow-lg space-y-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Electricity Bill Literacy</span>
+              <h3 class="font-extrabold text-2xl text-white">Duke Energy Guide: Understanding Your Bill</h3>
+              <p class="text-sm text-blue-100/90 leading-relaxed">
+                Learn how billing period day counts, kilowatt-hour (kWh) usage, line-item charges, and due dates fit together when reviewing an electricity statement.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-3">
+                <a href="/bills" data-route="/bills" class="nav-link px-4 py-2.5 rounded-xl bg-[#2563EB] hover:bg-[#3B82F6] text-white text-xs font-bold transition-colors">
+                  Open Bills Guide
+                </a>
+                <a href="/pay-bill" data-route="/pay-bill" class="nav-link px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors">
+                  Open Pay Bill Guide
+                </a>
+              </div>
             </div>
-            <a href="/blog" data-route="/blog" class="nav-link text-sm font-bold text-[#2563EB] hover:text-[#1E3A8A]">
-              Read All Lighting Guides &rarr;
-            </a>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            ${BLOG_ARTICLES.slice(0, 2).map((article) => `
-              <article class="bg-white rounded-3xl p-7 border border-blue-100 shadow-sm flex flex-col justify-between">
-                <div>
-                  <div class="flex items-center gap-3 text-xs font-bold text-[#2563EB] mb-3">
-                    <span class="px-3 py-1 rounded-full bg-blue-50">${article.category}</span>
-                    <span class="text-slate-400 font-medium">${article.readTime}</span>
-                  </div>
-                  <h3 class="font-display font-bold text-xl text-slate-900">${article.title}</h3>
-                  <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">${article.summary}</p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-slate-100">
-                  <a href="/blog" data-route="/blog" class="nav-link text-sm font-bold text-[#2563EB] hover:text-[#1E3A8A]">
-                    Read Full Guide &rarr;
-                  </a>
-                </div>
-              </article>
-            `).join('')}
           </div>
         </section>
       `;
     }
 
-    // --- PAGE 2: SHOP ALL (/shop) ---
-    function renderShopPage() {
-      const filteredProducts = state.shopFilter === 'ALL'
-        ? PRODUCTS
-        : PRODUCTS.filter((p) => p.wattage === state.shopFilter);
+    function setShopFilter(filterVal) {
+      appState.shopFilter = filterVal;
+      renderCurrentView();
+    }
+
+    function renderShopView() {
+      const filteredProducts = LED_PRODUCTS.filter((item) => {
+        if (appState.shopFilter === '5W') return item.wattsNum === 5;
+        if (appState.shopFilter === '10W') return item.wattsNum === 10;
+        return true;
+      });
 
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-blue-100">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Complete Generic Catalog</span>
-              <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Shop All Generic LED Bulbs</h1>
-              <p class="text-slate-600 mt-2">Showing ${filteredProducts.length} of 10 unbranded 5 Watt &amp; 10 Watt LED bulbs.</p>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="space-y-1.5 max-w-2xl">
+              <h3 class="font-extrabold text-2xl sm:text-3xl text-[#0B132B]">Generic Unbranded LED Bulbs (5W &amp; 10W)</h3>
+              <p class="text-sm text-slate-600">
+                Showing ${filteredProducts.length} of ${LED_PRODUCTS.length} generic unbranded LED bulb products without company/brand names.
+              </p>
             </div>
-
-            <!-- Interactive Wattage Tabs -->
-            <div class="flex flex-wrap items-center gap-2">
-              <button type="button" onclick="setShopFilter('ALL')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all ${state.shopFilter === 'ALL' ? 'bg-[#2563EB] text-white shadow-sm' : 'bg-white text-slate-700 border border-blue-200 hover:bg-blue-50'}">
-                All 10 Bulbs
-              </button>
-              <button type="button" onclick="setShopFilter('5 Watt')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all ${state.shopFilter === '5 Watt' ? 'bg-[#2563EB] text-white shadow-sm' : 'bg-white text-slate-700 border border-blue-200 hover:bg-blue-50'}">
-                5 Watt Series (5)
-              </button>
-              <button type="button" onclick="setShopFilter('10 Watt')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all ${state.shopFilter === '10 Watt' ? 'bg-[#2563EB] text-white shadow-sm' : 'bg-white text-slate-700 border border-blue-200 hover:bg-blue-50'}">
-                10 Watt Series (5)
-              </button>
+            <div class="flex flex-wrap gap-2">
+              ${['All', '5W', '10W'].map((tab) => `
+                <button
+                  type="button"
+                  onclick="setShopFilter('${tab}')"
+                  class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all ${appState.shopFilter === tab ? 'bg-[#1D4ED8] text-white shadow' : 'bg-[#EFF6FF] text-[#1E3A8A] hover:bg-[#DBEAFE]'}"
+                >
+                  ${tab === 'All' ? 'All 10 Bulbs' : `${tab} Watt Bulbs`}
+                </button>
+              `).join('')}
             </div>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
-            ${filteredProducts.map(renderProductCard).join('')}
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+            ${filteredProducts.map(renderBulbProductCard).join('')}
+          </div>
+        </div>
+        ${renderServiceAreasSection()}
+      `;
+    }
+
+    function renderBlogView() {
+      const articles = [
+        {
+          category: 'Wattage Guide',
+          title: 'Choosing Between 5 Watt and 10 Watt Generic LED Bulbs',
+          body: 'A 5 Watt LED bulb works well where gentle, compact light is needed—such as corridors, small closets, or bedside lamps. A 10 Watt LED bulb produces roughly double the lumen output of a 5 Watt unit, making it practical for main seating areas, kitchens, and everyday study desks.'
+        },
+        {
+          category: 'Color Temperature',
+          title: 'Warm White vs. Neutral & Cool White Kelvin Ratings',
+          body: 'Lower Kelvin values (around 2700K–3000K) emit a warm, relaxing glow suitable for rest areas, while neutral white (4000K) and cool/daylight tones (5700K–6500K) offer crisp visibility for reading, organizing, and utility spaces.'
+        },
+        {
+          category: 'Energy Efficiency',
+          title: 'Why LED Wattage Does Not Equal Brightness Alone',
+          body: 'Wattage measures electrical power drawn from the circuit, whereas lumens measure visible light output. Generic LED bulbs convert a higher share of electrical power into light rather than waste heat compared to older incandescent lamps.'
+        },
+        {
+          category: 'Home Maintenance',
+          title: 'Ventilation and Fixture Care for Longer Bulb Service Life',
+          body: 'Allowing enclosed fixtures to breathe and keeping bulb domes clean helps maintain steady light output over time. Always switch off power at the wall switch or breaker before inspecting or replacing any bulb.'
+        }
+      ];
+
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="bg-white rounded-3xl p-7 sm:p-9 border border-blue-200/80 shadow-sm space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Informational Blog</span>
+            <h3 class="font-extrabold text-2xl sm:text-3xl text-[#0B132B]">LED Lighting &amp; Energy Information Articles</h3>
+            <p class="text-sm sm:text-base text-slate-600 max-w-3xl">
+              Educational reference notes covering 5W and 10W generic LED bulbs, Kelvin color temperatures, and everyday lighting practices.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+            ${articles.map((art) => `
+              <article class="bg-white rounded-3xl p-7 border border-blue-200/80 shadow-sm space-y-3">
+                <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#1D4ED8] text-xs font-bold">${art.category}</span>
+                <h4 class="font-extrabold text-xl sm:text-2xl text-[#0B132B]">${art.title}</h4>
+                <p class="text-sm text-slate-700 leading-relaxed">${art.body}</p>
+              </article>
+            `).join('')}
           </div>
         </div>
       `;
     }
 
-    function setShopFilter(filter) {
-      state.shopFilter = filter;
-      renderCurrentPage();
+    function renderAccountView() {
+      const totalItems = getCartCount();
+      return `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+            <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-9 border border-blue-200/80 shadow-sm space-y-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Registered Contact Profile</span>
+              <h3 class="font-extrabold text-2xl sm:text-3xl text-[#0B132B]">HARSH CHAUHAN</h3>
+              <div class="space-y-2.5 text-sm text-slate-700 pt-1">
+                <p><strong>Name:</strong> HARSH CHAUHAN</p>
+                <p><strong>Address:</strong> H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
+                <p><strong>Mobile Number:</strong> <a href="tel:+919050446640" class="text-[#1D4ED8] font-semibold hover:underline">+91 90504 46640</a></p>
+                <p><strong>Email:</strong> <a href="mailto:support@kanhaandsons.com" class="text-[#1D4ED8] font-semibold hover:underline">support@kanhaandsons.com</a></p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-[#0B132B] text-white rounded-3xl p-7 sm:p-9 border border-blue-500/30 shadow-lg flex flex-col justify-between space-y-6">
+              <div class="space-y-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Session Cart Summary</span>
+                <h3 class="font-extrabold text-2xl text-white">Selected Bulbs: ${totalItems}</h3>
+                <p class="text-xs sm:text-sm text-blue-100/85 leading-relaxed">
+                  Review items in your Cart or inspect your selection summary on Checkout.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <a href="/cart" data-route="/cart" class="nav-link px-5 py-3 rounded-xl bg-[#2563EB] hover:bg-[#3B82F6] text-white font-bold text-xs sm:text-sm transition-colors">
+                  Go to Cart
+                </a>
+                <a href="/checkout" data-route="/checkout" class="nav-link px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm transition-colors">
+                  Go to Checkout
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
     }
 
-    // --- PAGE 3: CART (/cart — Only shows added items, never unsolicited products) ---
-    function renderCartPage() {
-      const subtotal = getCartSubtotal();
-      const totalItems = getCartCount();
+    function renderCartView() {
+      const cartRows = appState.cart
+        .map((entry) => {
+          const prod = LED_PRODUCTS.find((p) => p.id === entry.productId);
+          if (!prod) return null;
+          return { ...prod, qty: entry.qty, lineTotal: prod.price * entry.qty };
+        })
+        .filter(Boolean);
 
-      if (state.cart.length === 0) {
-        return `
-          <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
-            <div class="w-20 h-20 rounded-3xl bg-blue-100 text-[#2563EB] flex items-center justify-center mx-auto mb-6">
-              <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-              </svg>
-            </div>
-            <h1 class="font-display font-extrabold text-3xl text-slate-900">Your Shopping Cart is Empty</h1>
-            <p class="text-slate-600 mt-2">Browse our Shop page to add generic 5W or 10W LED bulbs to your cart.</p>
-            <a href="/shop" data-route="/shop" class="nav-link inline-block mt-8 px-8 py-4 rounded-xl bg-[#2563EB] hover:bg-[#1E3A8A] text-white font-bold text-sm transition-all">
-              Go to Shop
-            </a>
-          </div>
-        `;
-      }
+      const subtotal = cartRows.reduce((acc, r) => acc + r.lineTotal, 0);
 
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div class="mb-8">
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">Shopping Cart</h1>
-            <p class="text-slate-600 mt-1">${totalItems} generic LED bulb${totalItems === 1 ? '' : 's'} currently in your cart.</p>
-          </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="bg-white rounded-3xl p-7 sm:p-9 border border-blue-200/80 shadow-sm space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+              <div>
+                <h3 class="font-extrabold text-2xl sm:text-3xl text-[#0B132B]">Shopping Cart</h3>
+                <p class="text-sm text-slate-600 mt-1">Manage quantities of your selected generic 5W &amp; 10W LED bulbs.</p>
+              </div>
+              <a href="/shop" data-route="/shop" class="nav-link px-4 py-2.5 rounded-xl bg-[#EFF6FF] hover:bg-[#DBEAFE] text-[#1E3A8A] text-xs sm:text-sm font-bold self-start sm:self-auto">
+                Back to Shop
+              </a>
+            </div>
 
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <!-- Cart Items List -->
-            <div class="lg:col-span-8 space-y-4">
-              ${state.cart.map((item) => {
-                const product = PRODUCTS.find((p) => p.id === item.productId);
-                if (!product) return '';
-                return `
-                  <div class="bg-white rounded-2xl p-5 border border-blue-100 flex flex-col sm:flex-row items-center justify-between gap-4">
-                    <div class="flex items-center gap-4 w-full sm:w-auto">
-                      <div class="w-20 h-20 rounded-xl overflow-hidden shrink-0 border border-blue-100 bg-blue-950/10">
-                        <img src="${product.image}" alt="${product.name}" onerror="handleBulbImgError(this, '${product.wattage}')" class="w-full h-full object-cover" />
+            ${cartRows.length === 0 ? `
+              <div class="py-10 text-center space-y-4">
+                <p class="text-slate-600 text-sm sm:text-base font-medium">Your cart is currently empty.</p>
+                <a href="/shop" data-route="/shop" class="nav-link inline-block px-6 py-3 rounded-xl bg-[#1D4ED8] hover:bg-[#2563EB] text-white text-sm font-bold">
+                  Browse Shop
+                </a>
+              </div>
+            ` : `
+              <div class="space-y-4">
+                ${cartRows.map((row) => `
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-2xl bg-[#F8FAFC] border border-blue-100">
+                    <div class="flex items-center gap-4">
+                      <div class="w-16 h-16 rounded-xl overflow-hidden bg-blue-100 shrink-0">
+                        <img
+                          src="${row.image}"
+                          alt="${row.name}"
+                          onerror="handleBulbImageError(this, '${row.wattage}', '${row.name}')"
+                          class="w-full h-full object-cover"
+                        />
                       </div>
                       <div>
-                        <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-[#1E3A8A]">${product.wattage}</span>
-                        <h3 class="font-display font-bold text-base text-slate-900 mt-1">${product.name}</h3>
-                        <p class="text-xs text-slate-500">${product.colorTemp} • ${product.baseType}</p>
-                        <p class="text-sm font-bold text-[#2563EB] mt-1">$${product.price.toFixed(2)} each</p>
+                        <span class="text-xs font-bold text-[#1D4ED8]">${row.wattage} • $${row.price.toFixed(2)} each</span>
+                        <h4 class="font-bold text-sm sm:text-base text-[#0B132B]">${row.name}</h4>
                       </div>
                     </div>
 
-                    <div class="flex items-center justify-between sm:justify-end gap-4 w-full sm:w-auto pt-3 sm:pt-0 border-t sm:border-t-0 border-slate-100">
-                      <div class="inline-flex items-center rounded-xl border border-blue-200 bg-blue-50/60 p-1">
-                        <button type="button" onclick="updateCartQuantity('${product.id}', -1)" class="w-8 h-8 rounded-lg hover:bg-white font-bold text-[#1E3A8A] transition-colors">-</button>
-                        <span class="px-3.5 text-sm font-bold text-slate-900">${item.qty}</span>
-                        <button type="button" onclick="updateCartQuantity('${product.id}', 1)" class="w-8 h-8 rounded-lg hover:bg-white font-bold text-[#1E3A8A] transition-colors">+</button>
+                    <div class="flex items-center justify-between sm:justify-end gap-4">
+                      <div class="inline-flex items-center gap-2 bg-white border border-blue-200 rounded-xl px-2 py-1">
+                        <button type="button" onclick="adjustCartQty('${row.id}', -1)" class="w-7 h-7 rounded-lg bg-blue-50 hover:bg-blue-100 text-[#1E3A8A] font-bold">−</button>
+                        <span class="px-2 text-sm font-bold text-[#0B132B]">${row.qty}</span>
+                        <button type="button" onclick="adjustCartQty('${row.id}', 1)" class="w-7 h-7 rounded-lg bg-blue-50 hover:bg-blue-100 text-[#1E3A8A] font-bold">+</button>
                       </div>
-
-                      <div class="text-right min-w-[75px]">
-                        <span class="font-display font-extrabold text-base text-slate-900">$${(product.price * item.qty).toFixed(2)}</span>
-                      </div>
-
-                      <button type="button" onclick="removeFromCart('${product.id}')" class="p-2 rounded-lg text-slate-400 hover:text-red-600 hover:bg-red-50 transition-colors" aria-label="Remove item">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                          <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-                        </svg>
+                      <span class="font-extrabold text-sm sm:text-base text-[#0B132B] min-w-[72px] text-right">$${row.lineTotal.toFixed(2)}</span>
+                      <button type="button" onclick="removeCartItem('${row.id}')" class="px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold">
+                        Remove
                       </button>
                     </div>
                   </div>
-                `;
-              }).join('')}
-            </div>
+                `).join('')}
+              </div>
 
-            <!-- Cart Summary Sidebar -->
-            <div class="lg:col-span-4 bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 shadow-sm space-y-5">
-              <h2 class="font-display font-bold text-xl text-slate-900">Cart Summary</h2>
-              <div class="space-y-3 text-sm border-b border-slate-100 pb-5">
-                <div class="flex justify-between text-slate-600">
-                  <span>Items Subtotal (${totalItems})</span>
-                  <span class="font-semibold text-slate-900">$${subtotal.toFixed(2)}</span>
+              <div class="pt-6 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs uppercase font-bold text-slate-500">Cart Subtotal</span>
+                  <p class="font-extrabold text-2xl text-[#0B132B]">$${subtotal.toFixed(2)}</p>
                 </div>
-                <div class="flex justify-between text-slate-600">
-                  <span>Eligible Service Area Delivery</span>
-                  <span class="font-bold text-[#2563EB]">Free ($0.00)</span>
-                </div>
+                <a href="/checkout" data-route="/checkout" class="nav-link px-6 py-3.5 rounded-xl bg-[#1D4ED8] hover:bg-[#2563EB] text-white font-bold text-sm text-center shadow-md">
+                  Proceed to Checkout
+                </a>
               </div>
-              <div class="flex justify-between items-center">
-                <span class="font-display font-bold text-base text-slate-900">Estimated Total</span>
-                <span class="font-display font-extrabold text-2xl text-[#2563EB]">$${subtotal.toFixed(2)}</span>
-              </div>
-              <a href="/checkout" data-route="/checkout" class="nav-link block w-full text-center py-4 px-6 rounded-xl bg-[#2563EB] hover:bg-[#1E3A8A] text-white font-bold text-sm transition-all shadow-md">
-                Continue to Checkout Summary
-              </a>
-              <a href="/shop" data-route="/shop" class="nav-link block w-full text-center py-3 px-6 rounded-xl bg-blue-50 hover:bg-blue-100 text-[#1E3A8A] font-semibold text-xs transition-colors">
-                Continue Shopping
-              </a>
-            </div>
+            `}
           </div>
         </div>
       `;
     }
 
-    // --- PAGE 4: CHECKOUT (/checkout — Informational Order Review & Regional Delivery Confirmation, Zero Forms, Zero Payment Buttons, Zero COD) ---
-    function renderCheckoutPage() {
-      const subtotal = getCartSubtotal();
-      const totalItems = getCartCount();
+    function renderCheckoutView() {
+      const cartRows = appState.cart
+        .map((entry) => {
+          const prod = LED_PRODUCTS.find((p) => p.id === entry.productId);
+          if (!prod) return null;
+          return { ...prod, qty: entry.qty, lineTotal: prod.price * entry.qty };
+        })
+        .filter(Boolean);
 
-      if (state.orderLogged) {
-        return `
-          <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
-            <div class="bg-white rounded-3xl p-8 sm:p-12 border border-blue-100 shadow-lg space-y-5">
-              <div class="w-16 h-16 rounded-full bg-blue-100 text-[#2563EB] flex items-center justify-center mx-auto">
-                <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-              </div>
-              <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-[#1E3A8A] text-xs font-bold">Order Reference #${state.lastReferenceCode}</span>
-              <h1 class="font-display font-extrabold text-3xl text-slate-900">Order Summary Confirmed</h1>
-              <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto leading-relaxed">
-                Your generic LED bulb selection has been logged for free-delivery dispatch to <strong>${state.selectedDeliveryState}</strong>. To finalize dispatch coordination with <strong>HARSH CHAUHAN</strong>, please reference code <strong>#${state.lastReferenceCode}</strong> via phone at <strong>+91 90504 46640</strong> or email at <strong>support@kanhaandsons.com</strong>.
-              </p>
-              <div class="pt-4 flex flex-wrap justify-center gap-3">
-                <a href="/bills" data-route="/bills" class="nav-link px-6 py-3.5 rounded-xl bg-[#2563EB] text-white hover:bg-[#1E3A8A] font-bold text-sm transition-colors">
-                  View Bills Archive
-                </a>
-                <a href="/contact" data-route="/contact" class="nav-link px-6 py-3.5 rounded-xl bg-blue-50 text-[#1E3A8A] hover:bg-blue-100 font-bold text-sm transition-colors">
-                  Contact Details
-                </a>
-              </div>
-            </div>
-          </div>
-        `;
-      }
-
-      if (state.cart.length === 0) {
-        return renderCartPage();
-      }
+      const subtotal = cartRows.reduce((acc, r) => acc + r.lineTotal, 0);
 
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div class="mb-8">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Informational Order Review</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Checkout Summary</h1>
-            <p class="text-slate-600 mt-1">Verify your free-delivery state and review your selected generic LED items below.</p>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div class="lg:col-span-7 space-y-6">
-              <!-- Free-Delivery Service Area Selector -->
-              <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 space-y-4">
-                <h2 class="font-display font-bold text-lg text-slate-900">1. Eligible Free-Delivery Service Area</h2>
-                <p class="text-xs text-slate-500">We deliver to customers in these service areas without an additional delivery charge.</p>
-                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                  ${SERVICE_AREAS.map((area) => `
-                    <button type="button" onclick="selectDeliveryState('${area.state}')" class="p-3.5 rounded-2xl border text-left transition-all ${state.selectedDeliveryState === area.state ? 'border-[#2563EB] bg-blue-50/90 ring-2 ring-blue-500/20' : 'border-slate-200 hover:border-blue-300'}">
-                      <span class="font-display font-bold text-sm text-slate-900 block">${area.state}</span>
-                      <span class="text-xs font-semibold text-[#2563EB] mt-0.5 block">${area.tag}</span>
-                    </button>
-                  `).join('')}
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-9 border border-blue-200/80 shadow-sm space-y-5">
+              <h3 class="font-extrabold text-2xl text-[#0B132B]">Checkout Selection Review</h3>
+              ${cartRows.length === 0 ? `
+                <div class="py-8 space-y-3">
+                  <p class="text-sm text-slate-600">No items currently selected in cart.</p>
+                  <a href="/shop" data-route="/shop" class="nav-link inline-block px-5 py-2.5 rounded-xl bg-[#1D4ED8] text-white text-xs font-bold">Browse Shop</a>
                 </div>
-              </div>
-
-              <!-- Direct Order Coordination Info -->
-              <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 space-y-3">
-                <h2 class="font-display font-bold text-lg text-slate-900">2. Direct Dispatch Coordination</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Online payment processing is not enabled on this portal. Confirm your order summary below to generate an official reference number and coordinate dispatch directly with <strong>HARSH CHAUHAN</strong> at <strong>+91 90504 46640</strong> or <strong>support@kanhaandsons.com</strong>.
-                </p>
-              </div>
-            </div>
-
-            <!-- Selected Items Summary -->
-            <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 shadow-sm space-y-5">
-              <h2 class="font-display font-bold text-xl text-slate-900">Selected Items (${totalItems})</h2>
-              <div class="divide-y divide-slate-100 max-h-64 overflow-y-auto pr-1">
-                ${state.cart.map((item) => {
-                  const p = PRODUCTS.find((prod) => prod.id === item.productId);
-                  if (!p) return '';
-                  return `
-                    <div class="py-3 flex items-center justify-between text-sm">
+              ` : `
+                <div class="divide-y divide-slate-100">
+                  ${cartRows.map((row) => `
+                    <div class="py-3.5 flex items-center justify-between gap-4 text-sm">
                       <div>
-                        <p class="font-semibold text-slate-900">${p.name}</p>
-                        <p class="text-xs text-slate-500">Qty: ${item.qty} &times; $${p.price.toFixed(2)}</p>
+                        <p class="font-bold text-[#0B132B]">${row.name}</p>
+                        <p class="text-xs text-slate-500">${row.wattage} × ${row.qty}</p>
                       </div>
-                      <span class="font-bold text-slate-900">$${(p.price * item.qty).toFixed(2)}</span>
+                      <span class="font-bold text-[#0B132B]">$${row.lineTotal.toFixed(2)}</span>
                     </div>
-                  `;
-                }).join('')}
-              </div>
-
-              <div class="border-t border-slate-200 pt-4 space-y-2 text-sm">
-                <div class="flex justify-between text-slate-600">
-                  <span>Destination State</span>
-                  <span class="font-semibold text-slate-900">${state.selectedDeliveryState}</span>
-                </div>
-                <div class="flex justify-between text-slate-600">
-                  <span>Delivery Charge</span>
-                  <span class="font-bold text-[#2563EB]">Free delivery ($0.00)</span>
-                </div>
-                <div class="flex justify-between items-center pt-3 border-t border-slate-100">
-                  <span class="font-display font-bold text-base text-slate-900">Summary Total</span>
-                  <span class="font-display font-extrabold text-2xl text-[#2563EB]">$${subtotal.toFixed(2)}</span>
-                </div>
-              </div>
-
-              <button type="button" onclick="confirmOrderSummary()" class="w-full py-4 px-6 rounded-xl bg-[#2563EB] hover:bg-[#1E3A8A] text-white font-extrabold text-sm transition-all shadow-lg">
-                Confirm Order Summary
-              </button>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    function selectDeliveryState(stateName) {
-      state.selectedDeliveryState = stateName;
-      renderCurrentPage();
-    }
-
-    function confirmOrderSummary() {
-      const refCode = 'HC-' + Math.floor(100000 + Math.random() * 900000);
-      const total = getCartSubtotal();
-      const summary = state.cart.map((i) => {
-        const p = PRODUCTS.find((prod) => prod.id === i.productId);
-        return p ? `${i.qty}x ${p.name}` : '';
-      }).filter(Boolean).join(', ');
-
-      REFERENCE_BILLS.unshift({
-        id: refCode,
-        date: 'Dec 10, 2026',
-        items: summary,
-        region: state.selectedDeliveryState,
-        total: total,
-        status: 'Confirmed'
-      });
-
-      state.lastReferenceCode = refCode;
-      state.cart = [];
-      state.orderLogged = true;
-      updateCartBadges();
-      renderCurrentPage();
-      showToast('Order summary confirmed!');
-    }
-
-    // --- PAGE 5: BILLS (/bills — Informational Archive Only, Zero Pay Buttons) ---
-    function renderBillsPage() {
-      return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div class="mb-8">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Informational Statement Records</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Bills &amp; Dispatch Statements</h1>
-            <p class="text-slate-600 mt-1">Read-only archive of reference invoice statements and regional free-delivery statuses.</p>
-          </div>
-
-          <div class="bg-white rounded-3xl border border-blue-100 overflow-hidden shadow-sm">
-            <div class="overflow-x-auto">
-              <table class="w-full text-left border-collapse">
-                <thead>
-                  <tr class="bg-[#0B132B] text-white text-xs font-bold uppercase tracking-wider">
-                    <th class="py-4 px-6">Reference ID</th>
-                    <th class="py-4 px-6">Date</th>
-                    <th class="py-4 px-6">Generic LED Items</th>
-                    <th class="py-4 px-6">Service Area</th>
-                    <th class="py-4 px-6">Summary Amount</th>
-                    <th class="py-4 px-6">Dispatch Status</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-blue-50 text-sm">
-                  ${REFERENCE_BILLS.map((bill) => `
-                    <tr class="hover:bg-blue-50/40 transition-colors">
-                      <td class="py-4 px-6 font-display font-bold text-slate-900">${bill.id}</td>
-                      <td class="py-4 px-6 text-slate-600">${bill.date}</td>
-                      <td class="py-4 px-6 text-slate-700 max-w-xs">${bill.items}</td>
-                      <td class="py-4 px-6 text-slate-700 font-medium">${bill.region} (Free delivery)</td>
-                      <td class="py-4 px-6 font-bold text-[#2563EB]">$${bill.total.toFixed(2)}</td>
-                      <td class="py-4 px-6">
-                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-[#1E3A8A]">
-                          ${bill.status}
-                        </span>
-                      </td>
-                    </tr>
                   `).join('')}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    // --- PAGE 5B: PAY BILL (/pay-bill — Purely Informational Notice, Zero Payment Buttons/Gateways/Forms) ---
-    function renderPayBillPage() {
-      return `
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-8">
-          <div class="bg-white rounded-3xl p-8 sm:p-12 border border-blue-100 shadow-sm space-y-6">
-            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-[#1E3A8A] text-xs font-bold uppercase tracking-wider">
-              Informational Billing Notice
-            </span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
-              Pay Bill Information
-            </h1>
-            <p class="text-slate-600 text-base leading-relaxed">
-              This website provides informational billing statements and order reference summaries only. No online payment checkout, payment gateway, or in-page payment button is operated on this portal.
-            </p>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-              <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100 space-y-2">
-                <h2 class="font-display font-bold text-lg text-slate-900">How Statement References Work</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Review itemized reference records on the <strong>Bills</strong> page or verify your selected generic 5W and 10W LED bulbs on the <strong>Checkout</strong> summary page.
-                </p>
-                <div class="pt-2 flex flex-wrap gap-3">
-                  <a href="/bills" data-route="/bills" class="nav-link text-xs font-bold text-[#2563EB] hover:text-[#1E3A8A]">View Bills Archive &rarr;</a>
-                  <a href="/checkout" data-route="/checkout" class="nav-link text-xs font-bold text-[#2563EB] hover:text-[#1E3A8A]">Review Checkout Summary &rarr;</a>
                 </div>
-              </div>
-
-              <div class="p-6 rounded-2xl bg-blue-50/70 border border-blue-100 space-y-2">
-                <h2 class="font-display font-bold text-lg text-slate-900">Direct Billing &amp; Dispatch Contact</h2>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  For statement clarification or direct coordination regarding your order reference, contact <strong>HARSH CHAUHAN</strong>:
-                </p>
-                <p class="text-sm font-semibold text-slate-800 pt-1">Phone: <a href="tel:+919050446640" class="text-[#2563EB] hover:underline">+91 90504 46640</a></p>
-                <p class="text-sm font-semibold text-slate-800">Email: <a href="mailto:support@kanhaandsons.com" class="text-[#2563EB] hover:underline">support@kanhaandsons.com</a></p>
-              </div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    // --- PAGE 6: BLOG (/blog — Purely Informational LED Lighting Guides & Technical Articles, Zero Forms) ---
-    function renderBlogPage() {
-      return `
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
-          <div class="max-w-3xl mb-12">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Informational Lighting Knowledge Base</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-900 mt-1">LED Lighting Guides &amp; Technical Articles</h1>
-            <p class="text-slate-600 text-base sm:text-lg mt-3">
-              Educational reference articles covering 5W vs. 10W wattage sizing, Kelvin color temperatures, socket cap compatibility, and thermal LED engineering.
-            </p>
-          </div>
-
-          <div class="space-y-8">
-            ${BLOG_ARTICLES.map((article) => `
-              <article class="bg-white rounded-3xl p-8 sm:p-10 border border-blue-100 shadow-sm space-y-5">
-                <div class="flex flex-wrap items-center gap-3 text-xs font-bold">
-                  <span class="px-3.5 py-1 rounded-full bg-blue-100 text-[#1E3A8A]">${article.category}</span>
-                  <span class="text-slate-400">${article.date}</span>
-                  <span class="text-slate-300">&bull;</span>
-                  <span class="text-[#2563EB]">${article.readTime}</span>
+                <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+                  <span class="font-bold text-slate-700">Estimated Items Total</span>
+                  <span class="font-extrabold text-2xl text-[#0B132B]">$${subtotal.toFixed(2)}</span>
                 </div>
-                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 leading-snug">
-                  ${article.title}
-                </h2>
-                <p class="text-slate-700 font-medium text-base leading-relaxed">
-                  ${article.summary}
-                </p>
-                <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed pt-2 border-t border-slate-100">
-                  ${article.paragraphs.map((p) => `<p>${p}</p>`).join('')}
+              `}
+            </div>
+
+            <div class="lg:col-span-5 bg-white rounded-3xl p-7 sm:p-9 border border-blue-200/80 shadow-sm space-y-5">
+              <h3 class="font-extrabold text-2xl text-[#0B132B]">Contact &amp; Desk Details</h3>
+              <div class="text-xs sm:text-sm text-slate-700 space-y-2 bg-[#F8FAFC] p-4 rounded-2xl border border-blue-100">
+                <p><strong>Name:</strong> HARSH CHAUHAN</p>
+                <p><strong>Address:</strong> H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
+                <p><strong>Mobile Number:</strong> +91 90504 46640</p>
+                <p><strong>Email:</strong> support@kanhaandsons.com</p>
+              </div>
+
+              ${appState.reviewConfirmed ? `
+                <div class="p-4 rounded-2xl bg-blue-50 border border-[#2563EB] text-xs sm:text-sm text-[#1E3A8A] font-semibold">
+                  Order review recorded for HARSH CHAUHAN. Contact +91 90504 46640 or support@kanhaandsons.com for coordination.
                 </div>
-              </article>
-            `).join('')}
+              ` : ''}
+
+              <div class="flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onclick="confirmOrderReview()"
+                  class="px-5 py-3 rounded-xl bg-[#1D4ED8] hover:bg-[#2563EB] text-white font-bold text-xs sm:text-sm transition-colors"
+                >
+                  Confirm Review
+                </button>
+                <a
+                  href="/cart"
+                  data-route="/cart"
+                  class="nav-link px-5 py-3 rounded-xl bg-[#EFF6FF] hover:bg-[#DBEAFE] text-[#1E3A8A] font-bold text-xs sm:text-sm transition-colors"
+                >
+                  Edit Cart
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       `;
     }
 
-    // --- PAGE 7: ACCOUNT (/account — Read-Only Informational Customer Profile & Saved Delivery Region Summary, Zero Forms) ---
-    function renderAccountPage() {
+    function renderContactView() {
       return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div class="mb-8">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Informational Portal View</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">Account Profile</h1>
-            <p class="text-slate-600 mt-1">Read-only overview of registered contact profile, saved delivery region, and active cart summary.</p>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 shadow-sm">
-              <span class="text-xs font-bold uppercase text-slate-400">Registered Profile</span>
-              <h2 class="font-display font-extrabold text-xl text-slate-900 mt-2">HARSH CHAUHAN</h2>
-              <p class="text-sm text-slate-600 mt-2">Email: support@kanhaandsons.com</p>
-              <p class="text-sm text-slate-600 mt-1">Mobile: +91 90504 46640</p>
-            </div>
-
-            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 shadow-sm">
-              <span class="text-xs font-bold uppercase text-slate-400">Saved Delivery Region</span>
-              <p class="font-display font-extrabold text-2xl text-[#2563EB] mt-2">${state.selectedDeliveryState}</p>
-              <p class="text-sm text-slate-600 mt-2">Eligible for Free delivery without additional delivery charge.</p>
-              <a href="/shipping-policy" data-route="/shipping-policy" class="nav-link inline-block mt-3 text-xs font-bold text-[#2563EB] hover:text-[#1E3A8A]">View All 6 Free Areas &rarr;</a>
-            </div>
-
-            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 shadow-sm">
-              <span class="text-xs font-bold uppercase text-slate-400">Current Cart &amp; Archive</span>
-              <p class="font-display font-extrabold text-2xl text-slate-900 mt-2">${getCartCount()} Bulbs in Cart</p>
-              <p class="text-sm text-slate-600 mt-2">${REFERENCE_BILLS.length} informational billing statements on record.</p>
-              <a href="/bills" data-route="/bills" class="nav-link inline-block mt-3 text-xs font-bold text-[#2563EB] hover:text-[#1E3A8A]">Open Bills Archive &rarr;</a>
-            </div>
-          </div>
-
-          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-blue-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div>
-              <h3 class="font-display font-bold text-lg text-slate-900">Registered Address</h3>
-              <p class="text-sm text-slate-600 mt-1">H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
-            </div>
-            <a href="/shop" data-route="/shop" class="nav-link px-6 py-3 rounded-xl bg-[#2563EB] text-white hover:bg-[#1E3A8A] font-bold text-sm transition-colors shrink-0">
-              Browse LED Shop
-            </a>
-          </div>
-        </div>
-      `;
-    }
-
-    // --- PAGE 8: CONTACT US (/contact — Direct Contact Cards Only, Zero Forms) ---
-    function renderContactPage() {
-      return `
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
-          <div class="max-w-3xl mb-12">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Direct Contact Information</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-slate-900 mt-1">Contact Us</h1>
-            <p class="text-slate-600 text-base sm:text-lg mt-3">
-              Reach out directly to HARSH CHAUHAN by phone or email for generic LED bulb specifications, order reference verification, and regional delivery support.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Phone Card -->
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 shadow-sm space-y-4">
-              <div class="w-12 h-12 rounded-2xl bg-blue-100 text-[#2563EB] flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                </svg>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-10 border border-blue-200/80 shadow-sm space-y-5">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#1D4ED8]">Direct Contact Details</span>
+              <h3 class="font-extrabold text-2xl sm:text-3xl text-[#0B132B]">Reach HARSH CHAUHAN</h3>
+              <div class="space-y-3 text-sm sm:text-base text-slate-700">
+                <p><strong>Name:</strong> HARSH CHAUHAN</p>
+                <p><strong>Address:</strong> H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
+                <p><strong>Mobile Number:</strong> <a href="tel:+919050446640" class="text-[#1D4ED8] font-bold hover:underline">+91 90504 46640</a></p>
+                <p><strong>Email:</strong> <a href="mailto:support@kanhaandsons.com" class="text-[#1D4ED8] font-bold hover:underline">support@kanhaandsons.com</a></p>
               </div>
-              <h2 class="font-display font-bold text-xl text-slate-900">Mobile Number</h2>
-              <p class="text-sm text-slate-500">Direct phone assistance with HARSH CHAUHAN</p>
-              <a href="tel:+919050446640" class="block font-display font-extrabold text-xl text-[#2563EB] hover:text-[#1E3A8A] pt-1">
-                +91 90504 46640
-              </a>
+              <div class="pt-3 flex flex-wrap gap-3">
+                <a href="tel:+919050446640" class="px-5 py-3 rounded-xl bg-[#1D4ED8] hover:bg-[#2563EB] text-white font-bold text-xs sm:text-sm">
+                  Call +91 90504 46640
+                </a>
+                <a href="mailto:support@kanhaandsons.com" class="px-5 py-3 rounded-xl bg-[#EFF6FF] hover:bg-[#DBEAFE] text-[#1E3A8A] font-bold text-xs sm:text-sm">
+                  Email support@kanhaandsons.com
+                </a>
+              </div>
             </div>
 
-            <!-- Email Card -->
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 shadow-sm space-y-4">
-              <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-              </div>
-              <h2 class="font-display font-bold text-xl text-slate-900">Email Support</h2>
-              <p class="text-sm text-slate-500">Product details &amp; order reference inquiries</p>
-              <a href="mailto:support@kanhaandsons.com" class="block font-display font-bold text-lg text-slate-900 hover:text-[#2563EB] break-all pt-1">
-                support@kanhaandsons.com
-              </a>
-            </div>
-
-            <!-- Address Card -->
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 shadow-sm space-y-4">
-              <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-[#1E3A8A] flex items-center justify-center">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-              </div>
-              <h2 class="font-display font-bold text-xl text-slate-900">Office Address</h2>
-              <p class="text-sm text-slate-700 leading-relaxed font-medium">
-                HARSH CHAUHAN<br />
-                H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India
+            <div class="lg:col-span-5 bg-[#0B132B] text-white rounded-3xl p-7 sm:p-10 border border-blue-500/30 shadow-lg space-y-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-300">Free Delivery Regions</span>
+              <h3 class="font-extrabold text-2xl text-white">No Extra Delivery Charge</h3>
+              <p class="text-xs sm:text-sm text-blue-100/85 leading-relaxed">
+                We deliver to customers in these service areas without an additional delivery charge: North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky.
               </p>
+              <a href="/shipping-policy" data-route="/shipping-policy" class="nav-link inline-block px-4 py-2.5 rounded-xl bg-[#2563EB] text-white text-xs font-bold">
+                View Shipping Policy
+              </a>
             </div>
           </div>
         </div>
       `;
     }
 
-    // --- PAGE 9: ABOUT US (/about-us) ---
-    function renderAboutPage() {
+    function renderPolicyPageView(heading, paragraphs) {
       return `
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-          <div class="bg-white rounded-3xl p-8 sm:p-12 border border-blue-100 shadow-sm space-y-6">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">About HARSH CHAUHAN</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
-              Unbranded Generic 5W &amp; 10W LED Lighting Solutions
-            </h1>
-            <p class="text-slate-600 text-base leading-relaxed">
-              Operated by <strong>HARSH CHAUHAN</strong>, our storefront is dedicated exclusively to unbranded generic 5 Watt and 10 Watt LED light bulbs. By eliminating brand licensing markups and decorative retail packaging overhead, we focus strictly on lumen efficiency, thermal durability, and everyday affordability.
-            </p>
-            <p class="text-slate-600 text-base leading-relaxed">
-              Every generic LED bulb in our 10-product lineup is built with flicker-free constant-current drivers, surge protection, and standard B22, E27, or E14 caps for immediate drop-in installation across residential and workspace fixtures.
-            </p>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
-              <div class="p-5 rounded-2xl bg-blue-50/80 border border-blue-100">
-                <span class="font-display font-extrabold text-2xl text-[#1E3A8A]">10 Bulbs</span>
-                <p class="text-xs text-slate-500 mt-1">Generic 5W &amp; 10W Configurations</p>
-              </div>
-              <div class="p-5 rounded-2xl bg-blue-50/80 border border-blue-100">
-                <span class="font-display font-extrabold text-2xl text-[#1E3A8A]">6 States</span>
-                <p class="text-xs text-slate-500 mt-1">Free Delivery Service Areas</p>
-              </div>
-              <div class="p-5 rounded-2xl bg-blue-50/80 border border-blue-100">
-                <span class="font-display font-extrabold text-2xl text-[#1E3A8A]">25,000 Hrs</span>
-                <p class="text-xs text-slate-500 mt-1">Rated Diode Lifespan</p>
-              </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="bg-white rounded-3xl p-7 sm:p-10 border border-blue-200/80 shadow-sm space-y-4 max-w-4xl">
+            <h3 class="font-extrabold text-2xl sm:text-3xl text-[#0B132B]">${heading}</h3>
+            ${paragraphs.map((p) => `<p class="text-sm sm:text-base text-slate-700 leading-relaxed">${p}</p>`).join('')}
+            <div class="pt-4 border-t border-slate-100 text-xs sm:text-sm text-slate-600 space-y-1">
+              <p><strong>HARSH CHAUHAN</strong></p>
+              <p>H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India</p>
+              <p>Mobile: +91 90504 46640 • Email: support@kanhaandsons.com</p>
             </div>
           </div>
+          ${appState.currentRoute === '/shipping-policy' ? renderServiceAreasSection() : ''}
         </div>
       `;
     }
 
-    // --- PAGE 10: HOW IT WORKS (/how-it-works) ---
-    function renderHowItWorksPage() {
-      return `
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-10">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Step-by-Step Overview</span>
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">How It Works</h1>
-            <p class="text-slate-600 mt-2">How to select generic 5W and 10W LED bulbs and confirm no-cost regional delivery.</p>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 space-y-3">
-              <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-[#1E3A8A] font-bold text-xs">Step 1</span>
-              <h2 class="font-display font-bold text-xl text-slate-900">Browse 5W &amp; 10W Generic Bulbs</h2>
-              <p class="text-sm text-slate-600 leading-relaxed">Explore our 10 unbranded LED bulb models in Cool Daylight (6500K), Neutral White (4000K), and Warm White (2700K) across B22, E27, and E14 bases.</p>
-            </div>
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 space-y-3">
-              <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-[#1E3A8A] font-bold text-xs">Step 2</span>
-              <h2 class="font-display font-bold text-xl text-slate-900">Build Your Cart</h2>
-              <p class="text-sm text-slate-600 leading-relaxed">Add your required bulb quantities to the shopping cart and adjust unit counts anytime before reviewing your order summary.</p>
-            </div>
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 space-y-3">
-              <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-[#1E3A8A] font-bold text-xs">Step 3</span>
-              <h2 class="font-display font-bold text-xl text-slate-900">Select Free-Delivery State</h2>
-              <p class="text-sm text-slate-600 leading-relaxed">Choose your service area (North Carolina, South Carolina, Florida, Indiana, Ohio, or Kentucky) on the Checkout Summary page.</p>
-            </div>
-            <div class="bg-white rounded-3xl p-8 border border-blue-100 space-y-3">
-              <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-[#1E3A8A] font-bold text-xs">Step 4</span>
-              <h2 class="font-display font-bold text-xl text-slate-900">Coordinate Direct Dispatch</h2>
-              <p class="text-sm text-slate-600 leading-relaxed">Use your generated reference code to coordinate direct doorstep delivery with HARSH CHAUHAN at no extra delivery charge.</p>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    // --- PAGES 11–15: POLICY PAGES ---
-    function renderPolicyPage(title, subtitle, sections) {
-      return `
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-          <div class="bg-white rounded-3xl p-8 sm:p-12 border border-blue-100 shadow-sm space-y-8">
-            <div class="border-b border-blue-50 pb-6">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">HARSH CHAUHAN Official Policy</span>
-              <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">${title}</h1>
-              <p class="text-slate-500 text-sm mt-2">${subtitle}</p>
-            </div>
-
-            <div class="space-y-6 text-slate-700 text-sm sm:text-base leading-relaxed">
-              ${sections.map((sec) => `
-                <div class="space-y-2">
-                  <h2 class="font-display font-bold text-lg text-slate-900">${sec.heading}</h2>
-                  <p class="text-slate-600">${sec.body}</p>
-                </div>
-              `).join('')}
-            </div>
-
-            <div class="pt-6 border-t border-blue-50 text-xs text-slate-500">
-              For policy inquiries, contact HARSH CHAUHAN at <strong>support@kanhaandsons.com</strong> or <strong>+91 90504 46640</strong>.
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    // =========================================================================
-    // 7. MAIN ROUTER SWITCHER
-    // =========================================================================
-    function renderCurrentPage() {
+    function renderCurrentView() {
       const root = document.getElementById('app-root');
-      const route = state.currentRoute;
-      const pageHeader = renderDedicatedPageHeader(route);
-      let viewHtml = '';
+      if (!root) return;
+      const route = appState.currentRoute;
+      const topBar = renderRouteHeaderBar(route);
+      let body = '';
 
       switch (route) {
-        case '/':
-          viewHtml = renderHomePage();
-          break;
-        case '/shop':
-          viewHtml = renderShopPage();
-          break;
-        case '/cart':
-          viewHtml = renderCartPage();
-          break;
-        case '/checkout':
-          viewHtml = renderCheckoutPage();
-          break;
         case '/bills':
-          viewHtml = renderBillsPage();
+          body = renderDukeEnergyGuideBlock(
+            'Duke Energy Guide — Understanding Your Duke Energy Bill',
+            'Learn what common sections of an electricity bill mean, how to compare usage and what to check when the total changes.'
+          );
           break;
         case '/pay-bill':
-          viewHtml = renderPayBillPage();
+          body = renderDukeEnergyGuideBlock(
+            'Duke Energy Guide — Understanding Your Duke Energy Bill',
+            'Learn what common sections of an electricity bill mean, how to compare usage and what to check when the total changes.'
+          );
           break;
         case '/blog':
-          viewHtml = renderBlogPage();
+          body = renderBlogView();
+          break;
+        case '/shop':
+          body = renderShopView();
           break;
         case '/account':
-          viewHtml = renderAccountPage();
+          body = renderAccountView();
+          break;
+        case '/cart':
+          body = renderCartView();
+          break;
+        case '/checkout':
+          body = renderCheckoutView();
           break;
         case '/contact':
-          viewHtml = renderContactPage();
+          body = renderContactView();
           break;
         case '/about':
-          viewHtml = renderAboutPage();
+          body = renderPolicyPageView('About HARSH CHAUHAN', [
+            'HARSH CHAUHAN provides ten generic unbranded 5 Watt and 10 Watt LED bulb options alongside clear educational guides on electricity bill reading and everyday lighting selection.',
+            'All lighting listings are generic unbranded products without company or brand logos stamped on the product presentation.'
+          ]);
           break;
         case '/how-it-works':
-          viewHtml = renderHowItWorksPage();
+          body = renderPolicyPageView('How It Works', [
+            'Browse the generic 5W and 10W LED bulbs on the Shop page, add preferred items to your Cart, review your selection on Checkout, and read informational guides on Bills, Pay Bill, and Blog.',
+            'For direct inquiries, reach HARSH CHAUHAN at +91 90504 46640 or support@kanhaandsons.com.'
+          ]);
           break;
         case '/privacy-policy':
-          viewHtml = renderPolicyPage(
-            'Privacy Policy',
-            'Effective Date: December 2026 • Operated by HARSH CHAUHAN',
-            [
-              { heading: '1. Information Usage', body: 'HARSH CHAUHAN collects only essential order reference and delivery state details required to coordinate generic LED bulb fulfillment.' },
-              { heading: '2. Confidentiality', body: 'Customer contact and order reference records are never sold, traded, or shared with third-party marketers.' },
-              { heading: '3. Direct Communication', body: 'All order verification and support communication occurs directly via support@kanhaandsons.com or +91 90504 46640.' }
-            ]
-          );
+          body = renderPolicyPageView('Privacy Policy', [
+            'HARSH CHAUHAN respects visitor privacy and does not request sensitive account credentials through informational guides or pages.',
+            'Contact support@kanhaandsons.com or +91 90504 46640 for privacy-related questions.'
+          ]);
           break;
         case '/terms':
-          viewHtml = renderPolicyPage(
-            'Terms & Conditions',
-            'Governing terms for HARSH CHAUHAN Generic LED Lighting',
-            [
-              { heading: '1. Generic LED Specifications', body: 'All 10 LED bulb models listed on this site are unbranded generic 5 Watt and 10 Watt lighting products built for standard B22, E27, and E14 sockets.' },
-              { heading: '2. Order Reference Confirmation', body: 'Order summaries generated on the Checkout page serve as itemized reference records for direct dispatch coordination with HARSH CHAUHAN.' },
-              { heading: '3. Regional Free Delivery', body: 'Complimentary delivery applies to orders delivered within North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky.' }
-            ]
-          );
+          body = renderPolicyPageView('Terms & Conditions', [
+            'By browsing this website for HARSH CHAUHAN, you agree to use product specifications and informational bill/lighting guides strictly for reference and personal planning.',
+            'Specifications for generic 5 Watt and 10 Watt LED bulbs may vary slightly by production batch.'
+          ]);
           break;
         case '/disclaimer':
-          viewHtml = renderPolicyPage(
-            'Disclaimer',
-            'Product & Illumination Specification Notice',
-            [
-              { heading: '1. Unbranded Generic Products', body: 'All bulbs listed on HARSH CHAUHAN are unbranded generic 5W and 10W LED bulbs and are not associated with any third-party lighting trademark.' },
-              { heading: '2. Performance Ratings', body: 'Lumen outputs (430–1,050 lm) and 25,000-hour rated lifespans are measured under standard indoor voltage and ambient room temperatures.' }
-            ]
-          );
+          body = renderPolicyPageView('Disclaimer', [
+            'Electricity bill explanations and the Duke Energy Guide sections on this site are provided for general educational reference only. Always verify statement details directly with your utility provider and never share account credentials on informational pages.',
+            'All LED bulbs listed are unbranded generic 5W and 10W products.'
+          ]);
           break;
         case '/shipping-policy':
-          viewHtml = renderPolicyPage(
-            'Shipping Policy',
-            'Service Areas Where We Deliver at No Extra Cost',
-            [
-              { heading: '1. Eligible Free-Delivery Service Areas', body: 'We deliver to customers in North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky without an additional delivery charge.' },
-              { heading: '2. Protective Packaging & Transit', body: 'Every 5W and 10W generic LED bulb is cushioned in shock-resistant packaging and dispatched within 1–3 business days depending on destination state.' }
-            ]
-          );
+          body = renderPolicyPageView('Shipping Policy', [
+            'Service areas where we deliver at no extra cost: We deliver to customers in these service areas without an additional delivery charge across North Carolina, South Carolina, Florida, Indiana, Ohio, and Kentucky.',
+            'For dispatch inquiries, contact HARSH CHAUHAN at H.NO-A-10/24 GALINO-10DAYALPUR KARAWAL NAGAR NORTH EAST NEW DELHI, Delhi 110094 India, +91 90504 46640, or support@kanhaandsons.com.'
+          ]);
           break;
         case '/return-policy':
-          viewHtml = renderPolicyPage(
-            '30-Day Return Policy',
-            '30-Day Replacement & Return Window',
-            [
-              { heading: '1. 30-Day Return Eligibility', body: 'Customers may request a replacement or return within 30 days of delivery for any unused generic LED bulb or any unit exhibiting a manufacturing defect.' },
-              { heading: '2. Return Coordination', body: 'To initiate a 30-day return or replacement, contact HARSH CHAUHAN at support@kanhaandsons.com or +91 90504 46640 with your order reference ID.' }
-            ]
-          );
+          body = renderPolicyPageView('30-Day Return Policy', [
+            'Eligible generic 5 Watt and 10 Watt LED bulb items may be reviewed for return within 30 days in accordance with inspection and packaging terms.',
+            'Contact HARSH CHAUHAN at +91 90504 46640 or support@kanhaandsons.com for return guidance.'
+          ]);
           break;
+        case '/':
         default:
-          viewHtml = renderHomePage();
+          body = renderHomeView();
           break;
       }
 
-      root.innerHTML = pageHeader + viewHtml;
+      root.innerHTML = topBar + body;
+      updateHeaderActiveState();
     }
 
     // =========================================================================
-    // 8. GLOBAL EVENT LISTENERS & INITIALIZATION
+    // 9. EVENT DELEGATION & INITIALIZATION
     // =========================================================================
-    document.addEventListener('click', (e) => {
-      const link = e.target.closest('.nav-link');
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('.nav-link');
       if (link) {
-        e.preventDefault();
-        const route = link.getAttribute('data-route') || link.getAttribute('href');
-        navigateTo(route, true);
+        event.preventDefault();
+        const routeAttr = link.getAttribute('data-route') || link.getAttribute('href');
+        navigateTo(routeAttr, true);
       }
     });
 
-    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-      const drawer = document.getElementById('mobile-drawer');
-      drawer.classList.toggle('hidden');
-    });
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const drawer = document.getElementById('mobile-drawer');
+        if (drawer) drawer.classList.toggle('hidden');
+      });
+    }
 
     window.addEventListener('DOMContentLoaded', () => {
-      const initialPath = normalizePath(window.location.pathname);
-      state.currentRoute = VALID_ROUTES.includes(initialPath) ? initialPath : '/';
-      if (window.location.protocol !== 'file:' && window.location.pathname !== state.currentRoute) {
+      const initialRoute = normalizeRoute(window.location.pathname);
+      appState.currentRoute = VALID_ROUTES.includes(initialRoute) ? initialRoute : '/';
+      if (window.location.protocol !== 'file:' && window.location.pathname !== appState.currentRoute) {
         try {
-          window.history.replaceState({ route: state.currentRoute }, '', state.currentRoute);
+          window.history.replaceState({ route: appState.currentRoute }, '', appState.currentRoute);
         } catch (err) {
-          // Safe fallback if replaceState is restricted
+          // Safe fallback in restricted contexts
         }
       }
+      updateHeaderActiveState();
       updateCartBadges();
-      updateActiveNavStyles();
-      renderCurrentPage();
+      renderCurrentView();
       startHeroAutoSlider();
     });
   </script>
 </body>
-</html></selection-tag>
+</html>
