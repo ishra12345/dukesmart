@@ -95,12 +95,12 @@
             <span class="text-[11px] font-semibold tracking-wider uppercase text-sky-300 mt-1 block">5W &amp; 10W Generic LED</span>
           </div>
         </a>
-
-        <!-- Desktop Header Menu: Home, Bills, Pay Bill, Blog, Shop, Account, Cart -->
+        <!-- Desktop Header Menu: Home, Bills, Pay Bill, Pay Now, Blog, Shop, Account, Cart -->
         <nav class="hidden xl:flex items-center gap-1" aria-label="Primary Header Menu">
           <a href="/" data-route="/" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Home</a>
           <a href="/bills" data-route="/bills" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Bills</a>
           <a href="/pay-bill" data-route="/pay-bill" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Pay Bill</a>
+          <a href="/pay-now" data-route="/pay-now" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Pay Now</a>
           <a href="/blog" data-route="/blog" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Blog</a>
           <a href="/shop" data-route="/shop" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Shop</a>
           <a href="/account" data-route="/account" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-blue-100 hover:text-white hover:bg-blue-800/60 transition-colors">Account</a>
@@ -133,6 +133,7 @@
       <a href="/" data-route="/" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Home</a>
       <a href="/bills" data-route="/bills" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Bills</a>
       <a href="/pay-bill" data-route="/pay-bill" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Pay Bill</a>
+      <a href="/pay-now" data-route="/pay-now" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Pay Now</a>
       <a href="/blog" data-route="/blog" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Blog</a>
       <a href="/shop" data-route="/shop" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Shop</a>
       <a href="/account" data-route="/account" class="nav-link block px-4 py-3 rounded-xl text-sm font-medium text-blue-100 hover:bg-blue-900/60 hover:text-white">Account</a>
@@ -430,6 +431,7 @@
       '/': { title: 'Home', group: 'HARSH CHAUHAN', breadcrumb: 'Home' },
       '/bills': { title: 'Bills', group: 'Utility Bill Guide', breadcrumb: 'Home / Guide / Bills' },
       '/pay-bill': { title: 'Pay Bill', group: 'Utility Bill Guide', breadcrumb: 'Home / Guide / Pay Bill' },
+      '/pay-now': { title: 'Pay Now', group: 'Generic 5W & 10W Bulbs', breadcrumb: 'Home / Pay Now' },
       '/blog': { title: 'Blog', group: 'Informational Articles', breadcrumb: 'Home / Blog' },
       '/shop': { title: 'Shop', group: 'Generic 5W & 10W Bulbs', breadcrumb: 'Home / Shop All' },
       '/account': { title: 'Account', group: 'Profile & Summary', breadcrumb: 'Home / Account' },
@@ -1375,6 +1377,7 @@
         case '/blog':
           body = renderBlogView();
           break;
+        case '/pay-now':
         case '/shop':
           body = renderShopView();
           break;
